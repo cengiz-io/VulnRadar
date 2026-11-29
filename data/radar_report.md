@@ -1,6 +1,6 @@
 # VulnRadar Report
 
-Generated: `2026-11-28T18:57:18+00:00`
+Generated: `2026-11-29T00:35:06+00:00`
 
 ## Executive Summary
 
