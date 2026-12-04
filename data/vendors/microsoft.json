@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T17:01:44+00:00",
+  "generated_at": "2026-12-04T23:55:36+00:00",
   "vendor": "microsoft",
-  "count": 142,
+  "count": 143,
   "items": [
     {
       "cve_id": "CVE-2022-21882",
@@ -26825,6 +26825,55 @@
         ],
         "cpe_count": 6,
         "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-139934",
+      "description": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+      "affected": [
+        {
+          "vendor": "microsoft",
+          "product": "azure api management (apim)",
+          "versions": [
+            {
+              "version": "-",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.01499,
+      "kev": {
+        "cveID": "CVE-2026-139934",
+        "vendorProject": "Microsoft",
+        "product": "Azure API Management (APIM)",
+        "vulnerabilityName": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+        "dateAdded": "2026-12-04",
+        "shortDescription": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-07",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-863"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
       }
     },
     {
