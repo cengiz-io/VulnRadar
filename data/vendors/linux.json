@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T23:55:36+00:00",
+  "generated_at": "2026-12-05T07:37:37+00:00",
   "vendor": "linux",
-  "count": 20001,
+  "count": 20000,
   "items": [
     {
       "cve_id": "CVE-2022-0742",
@@ -1292794,129 +1292794,6 @@
         "cwe_ids": null,
         "cpe_count": 0,
         "reference_count": 3
-      }
-    },
-    {
-      "cve_id": "CVE-2026-143295",
-      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nblock: partitions: reject GPT entries with starting_lba > ending_lba\n\nA GPT entry whose starting_lba is greater than its ending_lba is accepted,\nand the kernel creates a partition with a bogus size. The bogus sector\ncount defeats the end-of-device check, so I/O through that partition is not\nconfined to it and can access sectors outside the partition on the same\ndisk.\n\nis_pte_valid() only rejects an entry when its type is NULL or when\nstarting_lba or ending_lba is greater than lastlba; it never checks that\nstarting_lba <= ending_lba. For a reversed entry both field checks still\npass, but efi_partition() computes size = ending_lba - starting_lba + 1 in\nu64, which underflows to a huge value. That value also wraps in the\nend-of-device check in blk_add_partition() (from + size) and does not fit\nthe signed i_size, which turns negative.\n\nReject entries with starting_lba > ending_lba in is_pte_valid(), matching\nthe head-level check against last_usable_lba < first_usable_lba.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
-      "affected": [
-        {
-          "vendor": "linux",
-          "product": "linux",
-          "versions": [
-            {
-              "version": "1da177e4c3f41524e886b7f1b8a0c1fc7321cac2",
-              "lessThan": "8dd4d1f8f052ae5156c19c552285aaec92557626",
-              "status": "affected",
-              "versionType": "git"
-            },
-            {
-              "version": "1da177e4c3f41524e886b7f1b8a0c1fc7321cac2",
-              "lessThan": "c39f4ac239381969140fc4e115c9ede418846ebe",
-              "status": "affected",
-              "versionType": "git"
-            },
-            {
-              "version": "1da177e4c3f41524e886b7f1b8a0c1fc7321cac2",
-              "lessThan": "4e8faf6e16e77854ff6c594565387d5ed1ff3fb2",
-              "status": "affected",
-              "versionType": "git"
-            },
-            {
-              "version": "1da177e4c3f41524e886b7f1b8a0c1fc7321cac2",
-              "lessThan": "01a81e1de660c69e8ec699c5cce16984ce8bc940",
-              "status": "affected",
-              "versionType": "git"
-            },
-            {
-              "version": "1da177e4c3f41524e886b7f1b8a0c1fc7321cac2",
-              "lessThan": "c48b839c32a3f45e1cdfe86ab21be2585f3420bd",
-              "status": "affected",
-              "versionType": "git"
-            },
-            {
-              "version": "1da177e4c3f41524e886b7f1b8a0c1fc7321cac2",
-              "lessThan": "7e3801d12ebabaa3db6e2685ccc80b6e6f6d1ff7",
-              "status": "affected",
-              "versionType": "git"
-            }
-          ]
-        },
-        {
-          "vendor": "linux",
-          "product": "linux",
-          "versions": [
-            {
-              "version": "2.6.12",
-              "status": "affected"
-            },
-            {
-              "version": "0",
-              "lessThan": "2.6.12",
-              "status": "unaffected",
-              "versionType": "semver"
-            },
-            {
-              "version": "5.10.276",
-              "lessThanOrEqual": "5.10.*",
-              "status": "unaffected",
-              "versionType": "semver"
-            },
-            {
-              "version": "5.15.227",
-              "lessThanOrEqual": "5.15.*",
-              "status": "unaffected",
-              "versionType": "semver"
-            },
-            {
-              "version": "6.12.120",
-              "lessThanOrEqual": "6.12.*",
-              "status": "unaffected",
-              "versionType": "semver"
-            },
-            {
-              "version": "6.18.66",
-              "lessThanOrEqual": "6.18.*",
-              "status": "unaffected",
-              "versionType": "semver"
-            },
-            {
-              "version": "7.3.7",
-              "lessThanOrEqual": "7.3.*",
-              "status": "unaffected",
-              "versionType": "semver"
-            },
-            {
-              "version": "7.4-rc2",
-              "lessThanOrEqual": "*",
-              "status": "unaffected",
-              "versionType": "original_commit_for_fix"
-            }
-          ]
-        }
-      ],
-      "watchlist_hit": true,
-      "in_watchlist": true,
-      "in_patchthis": false,
-      "is_critical": false,
-      "priority_label": "",
-      "matched_terms": [
-        "product:linux",
-        "vendor:linux"
-      ],
-      "active_threat": false,
-      "probability_score": 0.00173,
-      "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
-        "cvss_v2_score": null,
-        "cvss_v2_severity": null,
-        "cwe_ids": null,
-        "cpe_count": 0,
-        "reference_count": 6
       }
     },
     {
