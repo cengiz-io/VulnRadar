@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T07:22:34+00:00",
+  "generated_at": "2026-12-06T17:05:48+00:00",
   "vendor": "google",
   "count": 51,
   "items": [
@@ -1819,7 +1819,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.00657,
+      "probability_score": 0.00639,
       "kev": {
         "cveID": "CVE-2025-48543",
         "vendorProject": "Android",
@@ -2217,7 +2217,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.99987,
+      "probability_score": 0.99998,
       "kev": {
         "cveID": "CVE-2026-111497",
         "vendorProject": "Google",
@@ -2423,7 +2423,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.02559,
+      "probability_score": 0.02521,
       "kev": {
         "cveID": "CVE-2026-3909",
         "vendorProject": "Google",
@@ -2474,7 +2474,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.02997,
+      "probability_score": 0.02953,
       "kev": {
         "cveID": "CVE-2026-3910",
         "vendorProject": "Google",
