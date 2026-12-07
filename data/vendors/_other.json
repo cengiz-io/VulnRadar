@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:59:05+00:00",
+  "generated_at": "2026-12-07T21:53:28+00:00",
   "vendor": "_other",
   "count": 1345,
   "items": [
@@ -50982,7 +50982,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.0734,
+      "probability_score": 0.07621,
       "kev": {
         "cveID": "CVE-2026-34621",
         "vendorProject": "Adobe",
@@ -52340,7 +52340,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.66633,
+      "probability_score": 0.70714,
       "kev": {
         "cveID": "CVE-2026-90436",
         "vendorProject": "Apache",
@@ -81105,7 +81105,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00362
     },
     {
       "cve_id": "CVE-2026-136795",
@@ -81670,7 +81670,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00316
     },
     {
       "cve_id": "CVE-2026-14380",
@@ -88698,7 +88698,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.02184,
+      "probability_score": 0.02202,
       "kev": {
         "cveID": "CVE-2023-25914",
         "vendorProject": "Danfoss",
@@ -90800,7 +90800,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.98639,
+      "probability_score": 0.9906,
       "kev": {
         "cveID": "CVE-2026-1340",
         "vendorProject": "Ivanti",
@@ -93494,7 +93494,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.50447,
+      "probability_score": 0.51233,
       "kev": {
         "cveID": "CVE-2023-49897",
         "vendorProject": "FXC",
