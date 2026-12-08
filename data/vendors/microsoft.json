@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:43:39+00:00",
+  "generated_at": "2026-12-08T20:21:58+00:00",
   "vendor": "microsoft",
   "count": 144,
   "items": [
@@ -3732,7 +3732,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.78142,
+      "probability_score": 0.77625,
       "kev": {
         "cveID": "CVE-2022-34713",
         "vendorProject": "Microsoft",
@@ -26852,7 +26852,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.02827,
+      "probability_score": 0.04036,
       "kev": {
         "cveID": "CVE-2026-139934",
         "vendorProject": "Microsoft",
@@ -26896,12 +26896,12 @@
       ],
       "watchlist_hit": false,
       "in_watchlist": false,
-      "in_patchthis": false,
+      "in_patchthis": true,
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": null,
+      "probability_score": 0.03058,
       "kev": {
         "cveID": "CVE-2026-145693",
         "vendorProject": "Microsoft",
@@ -26912,6 +26912,17 @@
         "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
         "dueDate": "2026-12-10",
         "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.3,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 39,
+        "reference_count": 2
       }
     },
     {
@@ -29446,7 +29457,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.77377,
+      "probability_score": 0.78001,
       "kev": {
         "cveID": "CVE-2026-33824",
         "vendorProject": "Microsoft",
