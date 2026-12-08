@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T21:53:28+00:00",
-  "total_count": 22233,
+  "generated_at": "2026-12-08T07:43:39+00:00",
+  "total_count": 22584,
   "vendor_count": 6,
   "vendors": {
     "_other": {
@@ -17,11 +17,11 @@
     },
     "linux": {
       "file": "vendors/linux.json",
-      "count": 20064
+      "count": 20414
     },
     "microsoft": {
       "file": "vendors/microsoft.json",
-      "count": 143
+      "count": 144
     },
     "red_hat": {
       "file": "vendors/red_hat.json",
