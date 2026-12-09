@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T20:21:58+00:00",
+  "generated_at": "2026-12-09T05:41:14+00:00",
   "vendor": "_other",
-  "count": 1345,
+  "count": 1354,
   "items": [
     {
       "cve_id": "CVE-2022-0028",
@@ -77836,6 +77836,35 @@
       }
     },
     {
+      "cve_id": "CVE-2026-123771",
+      "description": "EV::ClickHouse versions before 0.09 for Perl allow a ClickHouse server to block the event loop via the timezone of a DateTime column type.\n\nEV::ClickHouse is an asynchronous ClickHouse client for the EV event loop.\n\nOver the native protocol, the client copies the timezone named in a server-sent DateTime or DateTime64 column type into the TZ environment variable without validation and calls tzset. glibc treats a TZ value starting with / or : as a file path and opens it, so a value naming a FIFO or a device that never returns data hangs the process inside tzset. SELECT results reach this when decode_datetime is enabled. From 0.07, a native INSERT also reaches it, as the encoders take column types from the server.\n\nA malicious server, or an attacker on the path of a connection without TLS, can stop every connection and timer in the process.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.09",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-123776",
       "description": "RRD::CGI::Image versions through 0.01 for Perl pass CGI query parameters containting \"tz\" to tzset(), , so a FIFO or device path blocks the CGI process.\n\nThe normalize_params method sends any query key matching /tz/i to tz(), which sets $ENV{TZ} to that value, with no validation. It then calls tzset(). glibc treats a TZ value starting with / or : as a file path and opens it, so a value naming a FIFO or a blocking device stalls the process inside tzset().",
       "cvss_score": 9.8,
@@ -81653,6 +81682,244 @@
         "cpe_count": 0,
         "reference_count": 5
       }
+    },
+    {
+      "cve_id": "CVE-2026-144506",
+      "description": "CPAN::InGit::Server versions from 0.007 before 0.011 for Perl allow unauthenticated clients to exhaust memory by browsing a highly compressed distribution archive.\n\nCPAN::InGit::Server is a Mojolicious controller that serves CPAN trees from a git repository.\n\nBrowsing a distribution on a mirror branch downloads its archive from the upstream and unpacks every member into memory, with no limit on expanded size, member size or member count. An archive that fails to unpack is not remembered, so each repeated request unpacks it again.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.011",
+              "status": "affected",
+              "version": "0.007",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-144507",
+      "description": "CPAN::InGit versions before 0.011 for Perl allow an upstream mirror to overwrite files outside the working tree via a .. path in its package index.\n\nCPAN::InGit manages custom CPAN trees in git to pin versions for projects.\n\nWhen cpangit-add imports a distribution, the path column of the upstream's 02packages.details.txt becomes the file name unchecked. With the target branch checked out, set_path creates each directory and writes the file in the working tree before libgit2 rejects the path, so a path such as ../../.git/config replaces that file with bytes the upstream serves.\n\nA malicious upstream, or an attacker on the network path to an http:// upstream, can overwrite any file the operator can write, including .git/config, where a planted setting runs commands on the next git command.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.011",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-144508",
+      "description": "CPAN::InGit::Server versions from 0.006 before 0.011 for Perl allow unauthenticated clients to exhaust memory via letter-case variants of a commit id in the tree cache.\n\nCPAN::InGit::Server is a Mojolicious controller that serves CPAN trees from a git repository.\n\nThe server caches one tree with its parsed package index per URL. A ~commit URL matches the commit id in any letter case, and the cache is keyed by the URL text, so each casing of one id adds an entry. The cache was meant to be a 20-entry LRU, but the check for Tree::RB::XS always fails, so no entry is ever evicted.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.011",
+              "status": "affected",
+              "version": "0.006",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-144514",
+      "description": "AWS::S3 versions before 3.01 for Perl loop forever listing a bucket that holds a key of \"0\", as FileIterator drops a marker that is false in Perl.\n\nAWS::S3 is a lightweight interface to Amazon S3.\n\nFileIterator continues a listing from the last key of the previous page, but sends that key as the marker only when it is true in Perl. When a page ends with the key \"0\", the next request carries no marker and S3 returns the first page again, so the iteration restarts without end and never reaches the keys after \"0\".\n\nAn attacker who can choose object names in a bucket can make every full listing of it run forever, issuing one ListObjects request per page.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.01",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-144515",
+      "description": "AWS::S3 versions from 0.040 before 0.17, from 0.18 before 3.01 for Perl upload a key with a leading slash to a different object than the one they read and delete.\n\nAWS::S3 is a lightweight interface to Amazon S3.\n\nRequests that read or delete an object drop a leading slash from its key, so \"/report.pdf\" addresses the object \"report.pdf\". The upload request builds its URL separately and keeps the slash, so it writes the object \"/report.pdf\". Since 0.18 the honor_leading_slashes option keeps the slash on every request, but it is off by default.\n\nIn an application that stores uploads under user-chosen names and checks ownership by name, a user who uploads \"/report.pdf\" can then read or delete another user's \"report.pdf\".",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.17",
+              "status": "affected",
+              "version": "0.040",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "3.01",
+              "status": "affected",
+              "version": "0.18",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-144516",
+      "description": "AWS::S3 versions before 3.00 for Perl allow an object key to turn an upload into a bucket policy or ACL change, as the key goes into the request URL unescaped.\n\nAWS::S3 is a lightweight interface to Amazon S3.\n\nThe upload request appends the key to its URL as is and signs the request as parsed, so a \"?\" in the key starts a query string that selects another S3 operation. A key of \"?policy\" sends a signed PutBucketPolicy carrying the file contents, and \"name?acl\" writes the contents as the ACL of the object \"name\".\n\nAn attacker who chooses the name of an uploaded file can replace the bucket policy, for example to make every object public, or set the ACL of another object.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.00",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-144517",
+      "description": "AWS::S3 versions before 3.00 for Perl send requests and presigned URLs over plain HTTP by default.\n\nAWS::S3 is a lightweight interface to Amazon S3.\n\nThe secure attribute defaults to false, and every request URL and presigned URL takes its scheme from it. A client constructed as the documentation shows, without secure, uses http for everything.\n\nAn attacker on the network path can read and modify object contents and listings, and capture the session token, signed requests and presigned URLs.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.00",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-144518",
+      "description": "AWS::S3 versions before 3.00 for Perl allow an object key to add other objects to a delete_multi request, as keys go into the request XML unescaped.\n\nAWS::S3 is a lightweight interface to Amazon S3.\n\ndelete_multi places each key between Key tags in the Multi-Object Delete body without XML escaping. A key containing \"</Key></Object><Object><Key>\" closes its own entry and opens another naming an object of its choosing.\n\nAn attacker who controls part of a key passed to delete_multi can delete any object the application's credentials allow, including objects outside a per-user prefix.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.00",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-145760",
@@ -114634,17 +114901,17 @@
     },
     {
       "cve_id": "CVE-2026-64849",
-      "description": "MLflow is an open source AI engineering platform for agents, large language models, and machine learning models. Starting in 3.3.0 and prior to 3.15.0, the POST /api/2.0/mlflow/webhooks/{id}/test endpoint (accessible without credentials when server authentication is not enabled) calls _validate_webhook_url() in mlflow/utils/validation.py only for the original URL while mlflow/webhooks/delivery.py follows redirects and re-resolves the hostname without pinning the validated address, allowing attackers to reach internal or cloud metadata services and receive response_status and response_body. The unauthenticated attack scenario described here applies to deployments without authentication. With MLflow\u2019s built-in basic authentication enabled, requests to this endpoint require valid credentials; this issue does not itself bypass authentication. This issue is fixed in version 3.15.0.",
-      "cvss_score": 9.3,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:L/A:N",
+      "description": "MLflow is an open source AI engineering platform for agents, large language models, and machine learning models. Starting in 3.10.0 and prior to 3.15.0, the POST /api/2.0/mlflow/webhooks/{id}/test endpoint (accessible without credentials when server authentication is not enabled) calls _validate_webhook_url() in mlflow/utils/validation.py only for the original URL while mlflow/webhooks/delivery.py follows redirects and re-resolves the hostname without pinning the validated address, allowing attackers to reach internal or cloud metadata services and receive response_status and response_body. The unauthenticated attack scenario described here applies to deployments without authentication. With MLflow\u2019s built-in basic authentication enabled, requests to this endpoint require valid credentials; this issue does not itself bypass authentication. This issue is fixed in version 3.15.0.",
+      "cvss_score": 8.6,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
       "affected": [
         {
           "vendor": "mlflow",
           "product": "mlflow",
           "versions": [
             {
-              "version": ">= 3.3.0, < 3.15.0",
+              "version": ">= 3.10.0, < 3.15.0",
               "status": "affected"
             }
           ]
