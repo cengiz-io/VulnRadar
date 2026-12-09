@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T05:41:14+00:00",
+  "generated_at": "2026-12-09T20:46:23+00:00",
   "vendor": "microsoft",
-  "count": 144,
+  "count": 145,
   "items": [
     {
       "cve_id": "CVE-2022-21882",
@@ -1047,7 +1047,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.41007,
+      "probability_score": 0.38972,
       "kev": {
         "cveID": "CVE-2022-21999",
         "vendorProject": "Microsoft",
@@ -26852,7 +26852,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.04036,
+      "probability_score": 0.09728,
       "kev": {
         "cveID": "CVE-2026-139934",
         "vendorProject": "Microsoft",
@@ -26874,6 +26874,118 @@
         ],
         "cpe_count": 1,
         "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-142748",
+      "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+      "affected": [
+        {
+          "vendor": "microsoft",
+          "product": "microsoft .net framework 3.5",
+          "versions": [
+            {
+              "version": "3.5.0",
+              "lessThan": "2.0.50727.9192",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "microsoft .net framework 3.5 and 4.6.2/4.7/4.7.1/4.7.2",
+          "versions": [
+            {
+              "version": "3.0.0.0",
+              "lessThan": "2.0.50727.8990 AND 4.7.4152.0",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "microsoft .net framework 3.5 and 4.7.2",
+          "versions": [
+            {
+              "version": "4.7.0",
+              "lessThan": "2.0.50727.9077 AND 4.7.4152.0",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "microsoft .net framework 3.5 and 4.8",
+          "versions": [
+            {
+              "version": "4.8.0",
+              "lessThan": "2.0.50727.9077 AND 4.8.4813.0",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "microsoft .net framework 3.5 and 4.8.1",
+          "versions": [
+            {
+              "version": "4.8.1",
+              "lessThan": "2.0.50727.9192 AND 4.8.9366.0",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "microsoft .net framework 4.8",
+          "versions": [
+            {
+              "version": "4.8.0",
+              "lessThan": "4.8.4813.0",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "microsoft .net framework 4.8.1",
+          "versions": [
+            {
+              "version": "4.8.0.0",
+              "lessThan": "4.8.9366.0",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.09176,
+      "kev": {
+        "cveID": "CVE-2026-142748",
+        "vendorProject": "Microsoft",
+        "product": ".NET Framework",
+        "vulnerabilityName": "Microsoft .NET Framework Code Injection Vulnerability",
+        "dateAdded": "2026-12-09",
+        "shortDescription": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-12",
+        "knownRansomwareCampaignUse": "Unknown"
       }
     },
     {

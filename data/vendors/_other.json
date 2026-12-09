@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T05:41:14+00:00",
+  "generated_at": "2026-12-09T20:46:23+00:00",
   "vendor": "_other",
   "count": 1354,
   "items": [
@@ -128,7 +128,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.0269,
+      "probability_score": 0.02689,
       "kev": {
         "cveID": "CVE-2022-0028",
         "vendorProject": "Palo Alto Networks",
@@ -2355,7 +2355,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.08329,
+      "probability_score": 0.08397,
       "kev": {
         "cveID": "CVE-2022-23748",
         "vendorProject": "Audinate",
@@ -3528,7 +3528,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.37217,
+      "probability_score": 0.37788,
       "kev": {
         "cveID": "CVE-2022-39197",
         "vendorProject": "Fortra",
@@ -6518,7 +6518,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.01016,
+      "probability_score": 0.01018,
       "kev": {
         "cveID": "CVE-2025-22225",
         "vendorProject": "VMware",
@@ -6636,7 +6636,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.02367,
+      "probability_score": 0.02371,
       "kev": {
         "cveID": "CVE-2025-22226",
         "vendorProject": "VMware",
@@ -45702,7 +45702,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.00672,
+      "probability_score": 0.00591,
       "kev": {
         "cveID": "CVE-2023-33063",
         "vendorProject": "Qualcomm",
@@ -46359,7 +46359,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.00788,
+      "probability_score": 0.00692,
       "kev": {
         "cveID": "CVE-2023-33106",
         "vendorProject": "Qualcomm",
@@ -54507,7 +54507,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.74521,
+      "probability_score": 0.75738,
       "kev": {
         "cveID": "CVE-2023-47565",
         "vendorProject": "QNAP",
@@ -77862,7 +77862,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00407
     },
     {
       "cve_id": "CVE-2026-123776",
@@ -81710,7 +81710,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.0019
     },
     {
       "cve_id": "CVE-2026-144507",
@@ -81739,7 +81739,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00311
     },
     {
       "cve_id": "CVE-2026-144508",
@@ -81768,7 +81768,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.0019
     },
     {
       "cve_id": "CVE-2026-144514",
@@ -81797,7 +81797,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00158
     },
     {
       "cve_id": "CVE-2026-144515",
@@ -81832,7 +81832,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00158
     },
     {
       "cve_id": "CVE-2026-144516",
@@ -81861,7 +81861,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00158
     },
     {
       "cve_id": "CVE-2026-144517",
@@ -81890,7 +81890,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00104
     },
     {
       "cve_id": "CVE-2026-144518",
@@ -81919,7 +81919,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00172
     },
     {
       "cve_id": "CVE-2026-145760",
@@ -82727,7 +82727,7 @@
         "product:re gallery"
       ],
       "active_threat": false,
-      "probability_score": 0.00293,
+      "probability_score": 0.00314,
       "nvd": {
         "cvss_v3_score": 5.3,
         "cvss_v3_severity": "MEDIUM",
@@ -87520,7 +87520,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.99836,
+      "probability_score": 0.99829,
       "kev": {
         "cveID": "CVE-2025-10035",
         "vendorProject": "Fortra",
@@ -88294,7 +88294,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.02415,
+      "probability_score": 0.02419,
       "kev": {
         "cveID": "CVE-2025-22224",
         "vendorProject": "VMware",
@@ -93128,7 +93128,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.76468,
+      "probability_score": 0.78749,
       "kev": {
         "cveID": "CVE-2026-83548",
         "vendorProject": "SonicWall",
@@ -93655,7 +93655,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.01841,
+      "probability_score": 0.04833,
       "kev": {
         "cveID": "CVE-2026-87887",
         "vendorProject": "Acronis",
@@ -95125,7 +95125,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.94913,
+      "probability_score": 0.95094,
       "kev": {
         "cveID": "CVE-2023-7028",
         "vendorProject": "GitLab",
@@ -98127,7 +98127,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.94356,
+      "probability_score": 0.95789,
       "kev": {
         "cveID": "CVE-2024-48248",
         "vendorProject": "NAKIVO",
@@ -100506,7 +100506,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.96318,
+      "probability_score": 0.96344,
       "kev": {
         "cveID": "CVE-2025-11371",
         "vendorProject": "Gladinet",
@@ -101590,7 +101590,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.74482,
+      "probability_score": 0.74342,
       "kev": {
         "cveID": "CVE-2025-1316",
         "vendorProject": "Edimax",
@@ -109333,7 +109333,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.14952,
+      "probability_score": 0.16849,
       "kev": {
         "cveID": "CVE-2026-132165",
         "vendorProject": "Drupal",
@@ -109396,7 +109396,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.54725,
+      "probability_score": 0.55343,
       "kev": {
         "cveID": "CVE-2026-136716",
         "vendorProject": "Drupal",
@@ -113220,7 +113220,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.03278,
+      "probability_score": 0.03335,
       "kev": {
         "cveID": "CVE-2026-45321",
         "vendorProject": "TanStack",
@@ -114924,7 +114924,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.53744,
+      "probability_score": 0.47371,
       "kev": {
         "cveID": "CVE-2026-64849",
         "vendorProject": "MLflow",

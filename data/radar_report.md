@@ -1,6 +1,6 @@
 # VulnRadar Report
 
-Generated: `2026-12-09T05:41:17+00:00`
+Generated: `2026-12-09T20:46:26+00:00`
 
 ## Executive Summary
 
@@ -38,10 +38,10 @@ Top critical items:
 
 ## Summary
 
-- Total items: **22593**
+- Total items: **22594**
 - Watchlist hits: **21715**
-- CISA KEVs: **895**
-- Exploit Intel (PoC): **915**
+- CISA KEVs: **896**
+- Exploit Intel (PoC): **916**
 - Exploit Intel + Watchlist (CRITICAL): **37**
 
 ## Top Findings (max 200)
@@ -187,9 +187,9 @@ Top critical items:
 | [CVE-2025-2747](https://www.cve.org/CVERecord?id=CVE-2025-2747) |  | KEV | ✅ | ✅ | 2025-11-10 | 0.972 | 9.8 |  | An authentication bypass vulnerability in Kentico Xperience allows authentication bypass via the Staging Sync Server component password handling for the server… |
 | [CVE-2023-23397](https://www.cve.org/CVERecord?id=CVE-2023-23397) |  | KEV | ✅ | ✅ | 2023-04-04 | 0.972 | 9.8 |  | Microsoft Outlook Elevation of Privilege Vulnerability |
 | [CVE-2024-20439](https://www.cve.org/CVERecord?id=CVE-2024-20439) |  | KEV | ✅ | ✅ | 2025-04-21 | 0.971 | 9.8 |  | A vulnerability in Cisco Smart Licensing Utility (CSLU) could allow an unauthenticated, remote attacker to log into an affected system by using a static admini… |
+| [CVE-2023-7028](https://www.cve.org/CVERecord?id=CVE-2023-7028) |  | KEV | ✅ | ✅ | 2024-05-22 | 0.951 | 10.0 |  | An issue has been discovered in GitLab CE/EE affecting all versions from 16.1 prior to 16.1.6, 16.2 prior to 16.2.9, 16.3 prior to 16.3.7, 16.4 prior to 16.4.5… |
 | [CVE-2023-38203](https://www.cve.org/CVERecord?id=CVE-2023-38203) |  | KEV | ✅ | ✅ | 2024-01-29 | 0.971 | 9.8 |  | Adobe ColdFusion versions 2018u17 (and earlier), 2021u7 (and earlier) and 2023u1 (and earlier) are affected by a Deserialization of Untrusted Data vulnerabilit… |
 | [CVE-2026-20253](https://www.cve.org/CVERecord?id=CVE-2026-20253) |  | KEV | ✅ | ✅ | 2026-06-21 | 0.969 | 9.8 |  | In Splunk Enterprise 10.2 versions below 10.2.4 and 10 versions below 10.0.7, an unauthenticated user could create or truncate arbitrary files through a Postgr… |
-| [CVE-2023-7028](https://www.cve.org/CVERecord?id=CVE-2023-7028) |  | KEV | ✅ | ✅ | 2024-05-22 | 0.949 | 10.0 |  | An issue has been discovered in GitLab CE/EE affecting all versions from 16.1 prior to 16.1.6, 16.2 prior to 16.2.9, 16.3 prior to 16.3.7, 16.4 prior to 16.4.5… |
 | [CVE-2023-46747](https://www.cve.org/CVERecord?id=CVE-2023-46747) |  | KEV | ✅ | ✅ | 2023-11-21 | 0.967 | 9.8 |  | Undisclosed requests may bypass configuration utility authentication, allowing an attacker with network access to the BIG-IP system through the management port… |
 | [CVE-2023-33246](https://www.cve.org/CVERecord?id=CVE-2023-33246) |  | KEV | ✅ | ✅ | 2023-09-27 | 0.966 | 9.8 |  | For RocketMQ versions 5.1.0 and below, under certain conditions, there is a risk of remote command execution.   Several components of RocketMQ, including NameS… |
 | [CVE-2026-20131](https://www.cve.org/CVERecord?id=CVE-2026-20131) |  | KEV | ✅ | ✅ | 2026-03-22 | 0.945 | 10.0 |  | A vulnerability in the web-based management interface of Cisco Secure Firewall Management Center (FMC) Software could allow an unauthenticated, remote attacker… |
@@ -253,6 +253,15 @@ Top critical items:
 
 | Date | CVE | Status |
 |------|-----|--------|
+| Dec 09 | [CVE-2026-123771](https://www.cve.org/CVERecord?id=CVE-2026-123771) | 🆕 New |
+| Dec 09 | [CVE-2026-144506](https://www.cve.org/CVERecord?id=CVE-2026-144506) | 🆕 New |
+| Dec 09 | [CVE-2026-144507](https://www.cve.org/CVERecord?id=CVE-2026-144507) | 🆕 New |
+| Dec 09 | [CVE-2026-144508](https://www.cve.org/CVERecord?id=CVE-2026-144508) | 🆕 New |
+| Dec 09 | [CVE-2026-144514](https://www.cve.org/CVERecord?id=CVE-2026-144514) | 🆕 New |
+| Dec 09 | [CVE-2026-144515](https://www.cve.org/CVERecord?id=CVE-2026-144515) | 🆕 New |
+| Dec 09 | [CVE-2026-144516](https://www.cve.org/CVERecord?id=CVE-2026-144516) | 🆕 New |
+| Dec 09 | [CVE-2026-144517](https://www.cve.org/CVERecord?id=CVE-2026-144517) | 🆕 New |
+| Dec 09 | [CVE-2026-144518](https://www.cve.org/CVERecord?id=CVE-2026-144518) | 🆕 New |
 | Dec 08 | [CVE-2026-143466](https://www.cve.org/CVERecord?id=CVE-2026-143466) | 🆕 New |
 | Dec 08 | [CVE-2026-143467](https://www.cve.org/CVERecord?id=CVE-2026-143467) | 🆕 New |
 | Dec 08 | [CVE-2026-143468](https://www.cve.org/CVERecord?id=CVE-2026-143468) | 🆕 New |
@@ -294,13 +303,4 @@ Top critical items:
 | Dec 08 | [CVE-2026-143504](https://www.cve.org/CVERecord?id=CVE-2026-143504) | 🆕 New |
 | Dec 08 | [CVE-2026-143505](https://www.cve.org/CVERecord?id=CVE-2026-143505) | 🆕 New |
 | Dec 08 | [CVE-2026-143506](https://www.cve.org/CVERecord?id=CVE-2026-143506) | 🆕 New |
-| Dec 08 | [CVE-2026-143507](https://www.cve.org/CVERecord?id=CVE-2026-143507) | 🆕 New |
-| Dec 08 | [CVE-2026-143508](https://www.cve.org/CVERecord?id=CVE-2026-143508) | 🆕 New |
-| Dec 08 | [CVE-2026-143509](https://www.cve.org/CVERecord?id=CVE-2026-143509) | 🆕 New |
-| Dec 08 | [CVE-2026-143510](https://www.cve.org/CVERecord?id=CVE-2026-143510) | 🆕 New |
-| Dec 08 | [CVE-2026-143511](https://www.cve.org/CVERecord?id=CVE-2026-143511) | 🆕 New |
-| Dec 08 | [CVE-2026-143512](https://www.cve.org/CVERecord?id=CVE-2026-143512) | 🆕 New |
-| Dec 08 | [CVE-2026-143513](https://www.cve.org/CVERecord?id=CVE-2026-143513) | 🆕 New |
-| Dec 08 | [CVE-2026-143514](https://www.cve.org/CVERecord?id=CVE-2026-143514) | 🆕 New |
-| Dec 08 | [CVE-2026-143515](https://www.cve.org/CVERecord?id=CVE-2026-143515) | 🆕 New |
-| ... | | _and 1006 more_ |
+| ... | | _and 1014 more_ |
