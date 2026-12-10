@@ -1,6 +1,6 @@
 # VulnRadar Report
 
-Generated: `2026-12-09T20:46:26+00:00`
+Generated: `2026-12-10T09:30:45+00:00`
 
 ## Executive Summary
 
@@ -24,6 +24,7 @@ Top critical items:
 | [CVE-2025-39964](https://www.cve.org/CVERecord?id=CVE-2025-39964) | 0.016 | 7.8 | 2026-09-21 | In the Linux kernel, the following vulnerability has been resolved:  crypto: af_alg - Disallow concurrent writes in af_… |
 | [CVE-2025-38352](https://www.cve.org/CVERecord?id=CVE-2025-38352) | 0.014 | 7.8 | 2025-09-25 | In the Linux kernel, the following vulnerability has been resolved:  posix-cpu-timers: fix race between handle_posix_cp… |
 | [CVE-2026-53362](https://www.cve.org/CVERecord?id=CVE-2026-53362) | 0.013 | 7.8 | 2026-08-30 | In the Linux kernel, the following vulnerability has been resolved:  ipv6: account for fraggap on the paged allocation … |
+| [CVE-2026-52910](https://www.cve.org/CVERecord?id=CVE-2026-52910) | 0.002 | 7.8 | 2026-12-12 | In the Linux kernel, the following vulnerability has been resolved:  bpf: Free reuseport cBPF prog after RCU grace peri… |
 | [CVE-2024-53150](https://www.cve.org/CVERecord?id=CVE-2024-53150) | 0.014 | 7.1 | 2025-04-30 | In the Linux kernel, the following vulnerability has been resolved:  ALSA: usb-audio: Fix out of bounds reads when find… |
 | [CVE-2022-2586](https://www.cve.org/CVERecord?id=CVE-2022-2586) | 0.102 | 5.3 | 2024-07-17 | It was discovered that a nft object or expression could reference a nft set on a different nft table, leading to a use-… |
 | [CVE-2024-50302](https://www.cve.org/CVERecord?id=CVE-2024-50302) | 0.008 | 5.5 | 2025-03-25 | In the Linux kernel, the following vulnerability has been resolved:  HID: core: zero-initialize the report buffer  Sinc… |
@@ -34,13 +35,12 @@ Top critical items:
 | [CVE-2024-43425](https://www.cve.org/CVERecord?id=CVE-2024-43425) | 0.875 | 8.1 |  | A flaw was found in Moodle. Additional restrictions are required to avoid a remote code execution risk in calculated qu… |
 | [CVE-2023-6360](https://www.cve.org/CVERecord?id=CVE-2023-6360) | 0.646 | 8.6 |  | The 'My Calendar' WordPress Plugin, version < 3.4.22 is affected by an unauthenticated SQL injection vulnerability in t… |
 | [CVE-2026-4631](https://www.cve.org/CVERecord?id=CVE-2026-4631) | 0.221 | 9.8 |  | Cockpit's remote login feature passes user-supplied hostnames and usernames from the web interface to the SSH client wi… |
-| [CVE-2026-99362](https://www.cve.org/CVERecord?id=CVE-2026-99362) | 0.048 | 9.8 |  | In the Linux kernel, the following vulnerability has been resolved:  nfsd: preflight SEQUENCE replies before accepting … |
 
 ## Summary
 
-- Total items: **22594**
-- Watchlist hits: **21715**
-- CISA KEVs: **896**
+- Total items: **22626**
+- Watchlist hits: **21743**
+- CISA KEVs: **901**
 - Exploit Intel (PoC): **916**
 - Exploit Intel + Watchlist (CRITICAL): **37**
 
@@ -62,6 +62,7 @@ Top critical items:
 | [CVE-2025-39964](https://www.cve.org/CVERecord?id=CVE-2025-39964) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-09-21 | 0.016 | 7.8 | ✅ | In the Linux kernel, the following vulnerability has been resolved:  crypto: af_alg - Disallow concurrent writes in af_alg_sendmsg  Issuing two writes to the s… |
 | [CVE-2025-38352](https://www.cve.org/CVERecord?id=CVE-2025-38352) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-09-25 | 0.014 | 7.8 | ✅ | In the Linux kernel, the following vulnerability has been resolved:  posix-cpu-timers: fix race between handle_posix_cpu_timers() and posix_cpu_timer_del()  If… |
 | [CVE-2026-53362](https://www.cve.org/CVERecord?id=CVE-2026-53362) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-08-30 | 0.013 | 7.8 | ✅ | In the Linux kernel, the following vulnerability has been resolved:  ipv6: account for fraggap on the paged allocation path  In __ip6_append_data(), when the p… |
+| [CVE-2026-52910](https://www.cve.org/CVERecord?id=CVE-2026-52910) | CRITICAL (CISA KEV + Watchlist) | CRITICAL |  | ✅ | 2026-12-12 | 0.002 | 7.8 | ✅ | In the Linux kernel, the following vulnerability has been resolved:  bpf: Free reuseport cBPF prog after RCU grace period.  Eulgyu Kim reported the splat below… |
 | [CVE-2024-53150](https://www.cve.org/CVERecord?id=CVE-2024-53150) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-04-30 | 0.014 | 7.1 | ✅ | In the Linux kernel, the following vulnerability has been resolved:  ALSA: usb-audio: Fix out of bounds reads when finding clock sources  The current USB-audio… |
 | [CVE-2022-2586](https://www.cve.org/CVERecord?id=CVE-2022-2586) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-07-17 | 0.102 | 5.3 | ✅ | It was discovered that a nft object or expression could reference a nft set on a different nft table, leading to a use-after-free once that table was deleted. |
 | [CVE-2024-50302](https://www.cve.org/CVERecord?id=CVE-2024-50302) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-03-25 | 0.008 | 5.5 | ✅ | In the Linux kernel, the following vulnerability has been resolved:  HID: core: zero-initialize the report buffer  Since the report buffer is used by all kinds… |
@@ -247,7 +248,6 @@ Top critical items:
 | [CVE-2026-93616](https://www.cve.org/CVERecord?id=CVE-2026-93616) |  | KEV | ✅ | ✅ | 2026-09-25 | 0.916 | 9.8 |  | A directory traversal and file upload vulnerability allows an unauthenticated attacker to upload and execute arbitrary scripts on Check Point Management Server. |
 | [CVE-2022-26352](https://www.cve.org/CVERecord?id=CVE-2022-26352) |  | KEV | ✅ | ✅ | 2022-09-15 | 0.912 | 9.8 |  | An issue was discovered in the ContentResource API in dotCMS 3.0 through 22.02. Attackers can craft a multipart form request to post a file whose filename is n… |
 | [CVE-2024-13160](https://www.cve.org/CVERecord?id=CVE-2024-13160) |  | KEV | ✅ | ✅ | 2025-03-31 | 0.910 | 9.8 |  | Absolute path traversal in Ivanti EPM before the 2024 January-2025 Security Update and 2022 SU6 January-2025 Security Update allows a remote unauthenticated at… |
-| [CVE-2026-34908](https://www.cve.org/CVERecord?id=CVE-2026-34908) |  | KEV | ✅ | ✅ | 2026-06-26 | 0.889 | 10.0 |  | A malicious actor with access to the network could exploit an Improper Access Control vulnerability found in UniFi OS devices to make unauthorized changes to t… |
 
 ## Recent Changes (Last 7 Days)
 
@@ -262,6 +262,7 @@ Top critical items:
 | Dec 09 | [CVE-2026-144516](https://www.cve.org/CVERecord?id=CVE-2026-144516) | 🆕 New |
 | Dec 09 | [CVE-2026-144517](https://www.cve.org/CVERecord?id=CVE-2026-144517) | 🆕 New |
 | Dec 09 | [CVE-2026-144518](https://www.cve.org/CVERecord?id=CVE-2026-144518) | 🆕 New |
+| Dec 09 | [CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748) | 🔴 In CISA KEV |
 | Dec 08 | [CVE-2026-143466](https://www.cve.org/CVERecord?id=CVE-2026-143466) | 🆕 New |
 | Dec 08 | [CVE-2026-143467](https://www.cve.org/CVERecord?id=CVE-2026-143467) | 🆕 New |
 | Dec 08 | [CVE-2026-143468](https://www.cve.org/CVERecord?id=CVE-2026-143468) | 🆕 New |
@@ -302,5 +303,4 @@ Top critical items:
 | Dec 08 | [CVE-2026-143503](https://www.cve.org/CVERecord?id=CVE-2026-143503) | 🆕 New |
 | Dec 08 | [CVE-2026-143504](https://www.cve.org/CVERecord?id=CVE-2026-143504) | 🆕 New |
 | Dec 08 | [CVE-2026-143505](https://www.cve.org/CVERecord?id=CVE-2026-143505) | 🆕 New |
-| Dec 08 | [CVE-2026-143506](https://www.cve.org/CVERecord?id=CVE-2026-143506) | 🆕 New |
-| ... | | _and 1014 more_ |
+| ... | | _and 1015 more_ |

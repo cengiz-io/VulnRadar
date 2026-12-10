@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:46:23+00:00",
+  "generated_at": "2026-12-10T09:30:43+00:00",
   "vendor": "linux",
   "count": 20414,
   "items": [
@@ -1581898,7 +1581898,7 @@
           "CWE-20"
         ],
         "cpe_count": 9,
-        "reference_count": 6
+        "reference_count": 7
       }
     },
     {
@@ -1590922,14 +1590922,25 @@
       "watchlist_hit": true,
       "in_watchlist": true,
       "in_patchthis": false,
-      "is_critical": false,
-      "priority_label": "",
+      "is_critical": true,
+      "priority_label": "CRITICAL (CISA KEV + Watchlist)",
       "matched_terms": [
         "product:linux",
         "vendor:linux"
       ],
-      "active_threat": false,
+      "active_threat": true,
       "probability_score": 0.00157,
+      "kev": {
+        "cveID": "CVE-2026-52910",
+        "vendorProject": "Linux",
+        "product": "Kernel",
+        "vulnerabilityName": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+        "dateAdded": "2026-12-09",
+        "shortDescription": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-12",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1590937,11 +1590948,12 @@
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-125",
+          "CWE-362",
           "CWE-416",
           "CWE-364"
         ],
         "cpe_count": 9,
-        "reference_count": 14
+        "reference_count": 16
       }
     },
     {
@@ -1646665,7 +1646677,7 @@
           "CWE-362"
         ],
         "cpe_count": 7,
-        "reference_count": 5
+        "reference_count": 6
       }
     },
     {
@@ -1710806,7 +1710818,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 6,
-        "reference_count": 7
+        "reference_count": 8
       }
     },
     {
@@ -1746552,7 +1746564,7 @@
           "CWE-416"
         ],
         "cpe_count": 11,
-        "reference_count": 8
+        "reference_count": 9
       }
     },
     {
@@ -1748661,7 +1748673,7 @@
           "CWE-125"
         ],
         "cpe_count": 10,
-        "reference_count": 8
+        "reference_count": 9
       }
     },
     {
@@ -1748831,7 +1748843,7 @@
           "CWE-415"
         ],
         "cpe_count": 19,
-        "reference_count": 6
+        "reference_count": 7
       }
     },
     {
@@ -1749047,7 +1749059,7 @@
           "CWE-362"
         ],
         "cpe_count": 18,
-        "reference_count": 8
+        "reference_count": 9
       }
     },
     {
@@ -1758459,7 +1758471,7 @@
           "CWE-667"
         ],
         "cpe_count": 11,
-        "reference_count": 8
+        "reference_count": 9
       }
     },
     {
@@ -1758948,7 +1758960,7 @@
           "CWE-476"
         ],
         "cpe_count": 11,
-        "reference_count": 8
+        "reference_count": 9
       }
     },
     {
@@ -1765524,7 +1765536,7 @@
           "CWE-476"
         ],
         "cpe_count": 11,
-        "reference_count": 8
+        "reference_count": 9
       }
     },
     {
@@ -1784090,7 +1784102,7 @@
           "CWE-362"
         ],
         "cpe_count": 0,
-        "reference_count": 8
+        "reference_count": 9
       }
     },
     {
@@ -1810405,7 +1810417,7 @@
           "CWE-416"
         ],
         "cpe_count": 0,
-        "reference_count": 7
+        "reference_count": 8
       }
     },
     {
@@ -1833171,7 +1833183,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 7
+        "reference_count": 8
       }
     },
     {
@@ -1833318,7 +1833330,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 8
+        "reference_count": 9
       }
     },
     {
@@ -1841963,7 +1841975,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 8
+        "reference_count": 9
       }
     },
     {
@@ -1889550,7 +1889562,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 8
+        "reference_count": 9
       }
     },
     {
@@ -1890189,7 +1890201,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 8
+        "reference_count": 9
       }
     },
     {
@@ -1890453,7 +1890465,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 8
+        "reference_count": 9
       }
     },
     {
@@ -1898207,7 +1898219,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 6
+        "reference_count": 7
       }
     },
     {
@@ -1899833,7 +1899845,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 8
+        "reference_count": 9
       }
     },
     {
@@ -1900496,7 +1900508,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 8
+        "reference_count": 9
       }
     },
     {
@@ -1901729,7 +1901741,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 8
+        "reference_count": 9
       }
     },
     {
@@ -1902237,7 +1902249,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 8
+        "reference_count": 9
       }
     },
     {
@@ -1907777,7 +1907789,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 6
+        "reference_count": 7
       }
     },
     {
@@ -1908539,7 +1908551,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 8
+        "reference_count": 9
       }
     },
     {
@@ -1909578,7 +1909590,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 8
+        "reference_count": 9
       }
     },
     {
@@ -1911879,7 +1911891,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 8
+        "reference_count": 9
       }
     },
     {
@@ -1912026,7 +1912038,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 8
+        "reference_count": 9
       }
     },
     {
@@ -1912239,7 +1912251,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 8
+        "reference_count": 9
       }
     },
     {
@@ -1912790,7 +1912802,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 8
+        "reference_count": 9
       }
     },
     {
@@ -1913330,7 +1913342,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 8
+        "reference_count": 9
       }
     },
     {
@@ -1913477,7 +1913489,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 8
+        "reference_count": 9
       }
     },
     {
@@ -1913624,7 +1913636,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 8
+        "reference_count": 9
       }
     },
     {
@@ -1914736,7 +1914748,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 8
+        "reference_count": 9
       }
     },
     {
@@ -1917389,7 +1917401,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 7
+        "reference_count": 8
       }
     },
     {
@@ -1918436,7 +1918448,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 8
+        "reference_count": 9
       }
     },
     {
@@ -1932511,7 +1932523,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 6
+        "reference_count": 7
       }
     },
     {
@@ -1932670,7 +1932682,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 9
+        "reference_count": 10
       }
     },
     {
@@ -1948503,7 +1948515,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 5
+        "reference_count": 6
       }
     },
     {
@@ -1949127,7 +1949139,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 9
+        "reference_count": 10
       }
     },
     {
@@ -1949454,7 +1949466,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 8
+        "reference_count": 9
       }
     },
     {
@@ -1950470,7 +1950482,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 8
+        "reference_count": 9
       }
     },
     {
@@ -1950764,7 +1950776,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 8
+        "reference_count": 9
       }
     },
     {
@@ -1956869,7 +1956881,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 9
+        "reference_count": 10
       }
     },
     {
@@ -1959266,7 +1959278,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 9
+        "reference_count": 10
       }
     },
     {
@@ -1963978,7 +1963990,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 9
+        "reference_count": 10
       }
     },
     {
@@ -1971690,7 +1971702,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 8
+        "reference_count": 9
       }
     },
     {
@@ -2234674,7 +2234686,7 @@
           "CWE-416"
         ],
         "cpe_count": 13,
-        "reference_count": 13
+        "reference_count": 14
       }
     },
     {
@@ -2344620,7 +2344632,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 10
+        "reference_count": 12
       }
     },
     {
