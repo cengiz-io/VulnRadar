@@ -1,6 +1,6 @@
 # VulnRadar Report
 
-Generated: `2026-12-10T09:30:45+00:00`
+Generated: `2026-12-11T03:26:18+00:00`
 
 ## Executive Summary
 
@@ -24,7 +24,7 @@ Top critical items:
 | [CVE-2025-39964](https://www.cve.org/CVERecord?id=CVE-2025-39964) | 0.016 | 7.8 | 2026-09-21 | In the Linux kernel, the following vulnerability has been resolved:  crypto: af_alg - Disallow concurrent writes in af_… |
 | [CVE-2025-38352](https://www.cve.org/CVERecord?id=CVE-2025-38352) | 0.014 | 7.8 | 2025-09-25 | In the Linux kernel, the following vulnerability has been resolved:  posix-cpu-timers: fix race between handle_posix_cp… |
 | [CVE-2026-53362](https://www.cve.org/CVERecord?id=CVE-2026-53362) | 0.013 | 7.8 | 2026-08-30 | In the Linux kernel, the following vulnerability has been resolved:  ipv6: account for fraggap on the paged allocation … |
-| [CVE-2026-52910](https://www.cve.org/CVERecord?id=CVE-2026-52910) | 0.002 | 7.8 | 2026-12-12 | In the Linux kernel, the following vulnerability has been resolved:  bpf: Free reuseport cBPF prog after RCU grace peri… |
+| [CVE-2026-52910](https://www.cve.org/CVERecord?id=CVE-2026-52910) | 0.004 | 7.8 | 2026-12-12 | In the Linux kernel, the following vulnerability has been resolved:  bpf: Free reuseport cBPF prog after RCU grace peri… |
 | [CVE-2024-53150](https://www.cve.org/CVERecord?id=CVE-2024-53150) | 0.014 | 7.1 | 2025-04-30 | In the Linux kernel, the following vulnerability has been resolved:  ALSA: usb-audio: Fix out of bounds reads when find… |
 | [CVE-2022-2586](https://www.cve.org/CVERecord?id=CVE-2022-2586) | 0.102 | 5.3 | 2024-07-17 | It was discovered that a nft object or expression could reference a nft set on a different nft table, leading to a use-… |
 | [CVE-2024-50302](https://www.cve.org/CVERecord?id=CVE-2024-50302) | 0.008 | 5.5 | 2025-03-25 | In the Linux kernel, the following vulnerability has been resolved:  HID: core: zero-initialize the report buffer  Sinc… |
@@ -38,11 +38,11 @@ Top critical items:
 
 ## Summary
 
-- Total items: **22626**
-- Watchlist hits: **21743**
-- CISA KEVs: **901**
-- Exploit Intel (PoC): **916**
-- Exploit Intel + Watchlist (CRITICAL): **37**
+- Total items: **22637**
+- Watchlist hits: **21750**
+- CISA KEVs: **905**
+- Exploit Intel (PoC): **918**
+- Exploit Intel + Watchlist (CRITICAL): **38**
 
 ## Top Findings (max 200)
 
@@ -62,7 +62,7 @@ Top critical items:
 | [CVE-2025-39964](https://www.cve.org/CVERecord?id=CVE-2025-39964) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-09-21 | 0.016 | 7.8 | ✅ | In the Linux kernel, the following vulnerability has been resolved:  crypto: af_alg - Disallow concurrent writes in af_alg_sendmsg  Issuing two writes to the s… |
 | [CVE-2025-38352](https://www.cve.org/CVERecord?id=CVE-2025-38352) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-09-25 | 0.014 | 7.8 | ✅ | In the Linux kernel, the following vulnerability has been resolved:  posix-cpu-timers: fix race between handle_posix_cpu_timers() and posix_cpu_timer_del()  If… |
 | [CVE-2026-53362](https://www.cve.org/CVERecord?id=CVE-2026-53362) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-08-30 | 0.013 | 7.8 | ✅ | In the Linux kernel, the following vulnerability has been resolved:  ipv6: account for fraggap on the paged allocation path  In __ip6_append_data(), when the p… |
-| [CVE-2026-52910](https://www.cve.org/CVERecord?id=CVE-2026-52910) | CRITICAL (CISA KEV + Watchlist) | CRITICAL |  | ✅ | 2026-12-12 | 0.002 | 7.8 | ✅ | In the Linux kernel, the following vulnerability has been resolved:  bpf: Free reuseport cBPF prog after RCU grace period.  Eulgyu Kim reported the splat below… |
+| [CVE-2026-52910](https://www.cve.org/CVERecord?id=CVE-2026-52910) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2026-12-12 | 0.004 | 7.8 | ✅ | In the Linux kernel, the following vulnerability has been resolved:  bpf: Free reuseport cBPF prog after RCU grace period.  Eulgyu Kim reported the splat below… |
 | [CVE-2024-53150](https://www.cve.org/CVERecord?id=CVE-2024-53150) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-04-30 | 0.014 | 7.1 | ✅ | In the Linux kernel, the following vulnerability has been resolved:  ALSA: usb-audio: Fix out of bounds reads when finding clock sources  The current USB-audio… |
 | [CVE-2022-2586](https://www.cve.org/CVERecord?id=CVE-2022-2586) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2024-07-17 | 0.102 | 5.3 | ✅ | It was discovered that a nft object or expression could reference a nft set on a different nft table, leading to a use-after-free once that table was deleted. |
 | [CVE-2024-50302](https://www.cve.org/CVERecord?id=CVE-2024-50302) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ | ✅ | 2025-03-25 | 0.008 | 5.5 | ✅ | In the Linux kernel, the following vulnerability has been resolved:  HID: core: zero-initialize the report buffer  Since the report buffer is used by all kinds… |
@@ -162,11 +162,12 @@ Top critical items:
 | [CVE-2024-27348](https://www.cve.org/CVERecord?id=CVE-2024-27348) |  | KEV | ✅ | ✅ | 2024-10-09 | 0.992 | 9.8 |  | RCE-Remote Command Execution vulnerability in Apache HugeGraph-Server.This issue affects Apache HugeGraph-Server: from 1.0.0 before 1.3.0 in Java8 & Java11  Us… |
 | [CVE-2022-24086](https://www.cve.org/CVERecord?id=CVE-2022-24086) |  | KEV | ✅ | ✅ | 2022-03-01 | 0.992 | 9.8 |  | Adobe Commerce versions 2.4.3-p1 (and earlier) and 2.3.7-p2 (and earlier) are affected by an improper input validation vulnerability during the checkout proces… |
 | [CVE-2026-50522](https://www.cve.org/CVERecord?id=CVE-2026-50522) |  | KEV | ✅ | ✅ | 2026-07-25 | 0.992 | 9.8 |  | Deserialization of untrusted data in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network. |
+| [CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748) |  | KEV | ✅ | ✅ | 2026-12-12 | 0.991 | 9.8 |  | Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network. |
 | [CVE-2026-1340](https://www.cve.org/CVERecord?id=CVE-2026-1340) |  | KEV | ✅ | ✅ | 2026-04-11 | 0.991 | 9.8 |  | A code injection in Ivanti Endpoint Manager Mobile allowing attackers to achieve unauthenticated remote code execution. |
 | [CVE-2026-60004](https://www.cve.org/CVERecord?id=CVE-2026-60004) |  | KEV | ✅ | ✅ | 2026-08-28 | 0.990 | 9.8 |  | Gitea before 1.27.1 allows remote code execution via the diffpatch API through Git hook installation. |
 | [CVE-2022-0543](https://www.cve.org/CVERecord?id=CVE-2022-0543) |  | KEV | ✅ | ✅ | 2022-04-18 | 0.970 | 10.0 |  | It was discovered, that redis, a persistent key-value database, due to a packaging issue, is prone to a (Debian-specific) Lua sandbox escape, which could resul… |
 | [CVE-2023-47246](https://www.cve.org/CVERecord?id=CVE-2023-47246) |  | KEV | ✅ | ✅ | 2023-12-04 | 0.990 | 9.8 |  | In SysAid On-Premise before 23.3.36, a path traversal vulnerability leads to code execution after an attacker writes a file to the Tomcat webroot, as exploited… |
-| [CVE-2022-3236](https://www.cve.org/CVERecord?id=CVE-2022-3236) |  | KEV | ✅ | ✅ | 2022-10-14 | 0.989 | 9.8 |  | A code injection vulnerability in the User Portal and Webadmin allows a remote attacker to execute code in Sophos Firewall version v19.0 MR1 and older. |
+| [CVE-2022-3236](https://www.cve.org/CVERecord?id=CVE-2022-3236) |  | KEV | ✅ | ✅ | 2022-10-14 | 0.988 | 9.8 |  | A code injection vulnerability in the User Portal and Webadmin allows a remote attacker to execute code in Sophos Firewall version v19.0 MR1 and older. |
 | [CVE-2026-1281](https://www.cve.org/CVERecord?id=CVE-2026-1281) |  | KEV | ✅ | ✅ | 2026-02-01 | 0.987 | 9.8 |  | A code injection in Ivanti Endpoint Manager Mobile allowing attackers to achieve unauthenticated remote code execution. |
 | [CVE-2023-36845](https://www.cve.org/CVERecord?id=CVE-2023-36845) |  | KEV | ✅ | ✅ | 2023-11-17 | 0.987 | 9.8 |  | A PHP External Variable Modification vulnerability in J-Web of Juniper Networks Junos OS on EX Series   and SRX Series   allows an unauthenticated, network-bas… |
 | [CVE-2024-50623](https://www.cve.org/CVERecord?id=CVE-2024-50623) |  | KEV | ✅ | ✅ | 2025-01-03 | 0.986 | 9.8 |  | In Cleo Harmony before 5.8.0.21, VLTrader before 5.8.0.21, and LexiCom before 5.8.0.21, there is an unrestricted file upload and download that could lead to re… |
@@ -180,7 +181,7 @@ Top critical items:
 | [CVE-2023-25280](https://www.cve.org/CVERecord?id=CVE-2023-25280) |  | KEV | ✅ | ✅ | 2024-10-21 | 0.979 | 9.8 |  | OS Command injection vulnerability in D-Link DIR820LA1_FW105B03 allows attackers to escalate privileges to root via a crafted payload with the ping_addr parame… |
 | [CVE-2024-40711](https://www.cve.org/CVERecord?id=CVE-2024-40711) |  | KEV | ✅ | ✅ | 2024-11-07 | 0.978 | 9.8 |  | A deserialization of untrusted data vulnerability with a malicious payload can allow an unauthenticated remote code execution (RCE). |
 | [CVE-2023-20887](https://www.cve.org/CVERecord?id=CVE-2023-20887) |  | KEV | ✅ | ✅ | 2023-07-13 | 0.978 | 9.8 |  | Aria Operations for Networks contains a command injection vulnerability. A malicious actor with network access to VMware Aria Operations for Networks may be ab… |
-| [CVE-2026-8037](https://www.cve.org/CVERecord?id=CVE-2026-8037) |  | KEV | ✅ | ✅ | 2026-08-10 | 0.996 | 9.6 |  | OS Command Injection Remote Code Execution Vulnerability in API in Progress ADC Products allows an un-authenticated attacker to execute arbitrary commands on t… |
+| [CVE-2026-8037](https://www.cve.org/CVERecord?id=CVE-2026-8037) |  | KEV | ✅ | ✅ | 2026-08-10 | 0.998 | 9.6 |  | OS Command Injection Remote Code Execution Vulnerability in API in Progress ADC Products allows an un-authenticated attacker to execute arbitrary commands on t… |
 | [CVE-2024-4358](https://www.cve.org/CVERecord?id=CVE-2024-4358) |  | KEV | ✅ | ✅ | 2024-07-04 | 0.975 | 9.8 |  | In Progress Telerik Report Server, version 2024 Q1 (10.0.24.305) or earlier, on IIS, an unauthenticated attacker can gain access to Telerik Report Server restr… |
 | [CVE-2026-35273](https://www.cve.org/CVERecord?id=CVE-2026-35273) |  | KEV | ✅ | ✅ | 2026-06-15 | 0.975 | 9.8 |  | Vulnerability in the PeopleSoft Enterprise PeopleTools product of Oracle PeopleSoft (component: Updates Environment Management). Supported versions that are af… |
 | [CVE-2024-1212](https://www.cve.org/CVERecord?id=CVE-2024-1212) |  | KEV | ✅ | ✅ | 2024-12-09 | 0.954 | 10.0 |  | Unauthenticated remote attackers can access the system through the LoadMaster management interface, enabling arbitrary system command execution. |
@@ -247,12 +248,43 @@ Top critical items:
 | [CVE-2022-26258](https://www.cve.org/CVERecord?id=CVE-2022-26258) |  | KEV | ✅ | ✅ | 2022-09-29 | 0.916 | 9.8 |  | D-Link DIR-820L 1.05B03 was discovered to contain remote command execution (RCE) vulnerability via HTTP POST to get set ccp. |
 | [CVE-2026-93616](https://www.cve.org/CVERecord?id=CVE-2026-93616) |  | KEV | ✅ | ✅ | 2026-09-25 | 0.916 | 9.8 |  | A directory traversal and file upload vulnerability allows an unauthenticated attacker to upload and execute arbitrary scripts on Check Point Management Server. |
 | [CVE-2022-26352](https://www.cve.org/CVERecord?id=CVE-2022-26352) |  | KEV | ✅ | ✅ | 2022-09-15 | 0.912 | 9.8 |  | An issue was discovered in the ContentResource API in dotCMS 3.0 through 22.02. Attackers can craft a multipart form request to post a file whose filename is n… |
-| [CVE-2024-13160](https://www.cve.org/CVERecord?id=CVE-2024-13160) |  | KEV | ✅ | ✅ | 2025-03-31 | 0.910 | 9.8 |  | Absolute path traversal in Ivanti EPM before the 2024 January-2025 Security Update and 2022 SU6 January-2025 Security Update allows a remote unauthenticated at… |
 
 ## Recent Changes (Last 7 Days)
 
 | Date | CVE | Status |
 |------|-----|--------|
+| Dec 10 | [CVE-2026-144435](https://www.cve.org/CVERecord?id=CVE-2026-144435) | 🔴 In CISA KEV |
+| Dec 10 | [CVE-2026-145717](https://www.cve.org/CVERecord?id=CVE-2026-145717) | 🔴 In CISA KEV |
+| Dec 10 | [CVE-2026-131530](https://www.cve.org/CVERecord?id=CVE-2026-131530) | 🔴 In CISA KEV |
+| Dec 10 | [CVE-2026-123098](https://www.cve.org/CVERecord?id=CVE-2026-123098) | 🆕 New |
+| Dec 10 | [CVE-2026-145688](https://www.cve.org/CVERecord?id=CVE-2026-145688) | 🆕 New |
+| Dec 10 | [CVE-2026-145689](https://www.cve.org/CVERecord?id=CVE-2026-145689) | 🆕 New |
+| Dec 10 | [CVE-2026-147192](https://www.cve.org/CVERecord?id=CVE-2026-147192) | 🆕 New |
+| Dec 10 | [CVE-2026-147373](https://www.cve.org/CVERecord?id=CVE-2026-147373) | 🆕 New |
+| Dec 10 | [CVE-2026-147787](https://www.cve.org/CVERecord?id=CVE-2026-147787) | 🆕 New |
+| Dec 10 | [CVE-2026-147788](https://www.cve.org/CVERecord?id=CVE-2026-147788) | 🆕 New |
+| Dec 10 | [CVE-2026-148636](https://www.cve.org/CVERecord?id=CVE-2026-148636) | 🆕 New |
+| Dec 10 | [CVE-2026-19496](https://www.cve.org/CVERecord?id=CVE-2026-19496) | 🆕 New |
+| Dec 10 | [CVE-2026-76594](https://www.cve.org/CVERecord?id=CVE-2026-76594) | 🆕 New |
+| Dec 10 | [CVE-2026-87049](https://www.cve.org/CVERecord?id=CVE-2026-87049) | 🆕 New |
+| Dec 10 | [CVE-2026-87050](https://www.cve.org/CVERecord?id=CVE-2026-87050) | 🆕 New |
+| Dec 10 | [CVE-2026-87051](https://www.cve.org/CVERecord?id=CVE-2026-87051) | 🆕 New |
+| Dec 10 | [CVE-2026-87052](https://www.cve.org/CVERecord?id=CVE-2026-87052) | 🆕 New |
+| Dec 10 | [CVE-2026-87053](https://www.cve.org/CVERecord?id=CVE-2026-87053) | 🆕 New |
+| Dec 10 | [CVE-2026-87054](https://www.cve.org/CVERecord?id=CVE-2026-87054) | 🆕 New |
+| Dec 10 | [CVE-2026-87055](https://www.cve.org/CVERecord?id=CVE-2026-87055) | 🆕 New |
+| Dec 10 | [CVE-2026-87056](https://www.cve.org/CVERecord?id=CVE-2026-87056) | 🆕 New |
+| Dec 10 | [CVE-2026-87057](https://www.cve.org/CVERecord?id=CVE-2026-87057) | 🆕 New |
+| Dec 10 | [CVE-2026-87058](https://www.cve.org/CVERecord?id=CVE-2026-87058) | 🆕 New |
+| Dec 10 | [CVE-2026-87059](https://www.cve.org/CVERecord?id=CVE-2026-87059) | 🆕 New |
+| Dec 10 | [CVE-2026-87060](https://www.cve.org/CVERecord?id=CVE-2026-87060) | 🆕 New |
+| Dec 10 | [CVE-2026-87061](https://www.cve.org/CVERecord?id=CVE-2026-87061) | 🆕 New |
+| Dec 10 | [CVE-2026-87062](https://www.cve.org/CVERecord?id=CVE-2026-87062) | 🆕 New |
+| Dec 10 | [CVE-2026-87063](https://www.cve.org/CVERecord?id=CVE-2026-87063) | 🆕 New |
+| Dec 10 | [CVE-2026-87064](https://www.cve.org/CVERecord?id=CVE-2026-87064) | 🆕 New |
+| Dec 10 | [CVE-2026-87065](https://www.cve.org/CVERecord?id=CVE-2026-87065) | 🆕 New |
+| Dec 10 | [CVE-2026-92218](https://www.cve.org/CVERecord?id=CVE-2026-92218) | 🆕 New |
+| Dec 10 | [CVE-2026-23871](https://www.cve.org/CVERecord?id=CVE-2026-23871) | 🔴 In CISA KEV |
 | Dec 09 | [CVE-2026-123771](https://www.cve.org/CVERecord?id=CVE-2026-123771) | 🆕 New |
 | Dec 09 | [CVE-2026-144506](https://www.cve.org/CVERecord?id=CVE-2026-144506) | 🆕 New |
 | Dec 09 | [CVE-2026-144507](https://www.cve.org/CVERecord?id=CVE-2026-144507) | 🆕 New |
@@ -271,36 +303,4 @@ Top critical items:
 | Dec 08 | [CVE-2026-143471](https://www.cve.org/CVERecord?id=CVE-2026-143471) | 🆕 New |
 | Dec 08 | [CVE-2026-143472](https://www.cve.org/CVERecord?id=CVE-2026-143472) | 🆕 New |
 | Dec 08 | [CVE-2026-143473](https://www.cve.org/CVERecord?id=CVE-2026-143473) | 🆕 New |
-| Dec 08 | [CVE-2026-143474](https://www.cve.org/CVERecord?id=CVE-2026-143474) | 🆕 New |
-| Dec 08 | [CVE-2026-143475](https://www.cve.org/CVERecord?id=CVE-2026-143475) | 🆕 New |
-| Dec 08 | [CVE-2026-143476](https://www.cve.org/CVERecord?id=CVE-2026-143476) | 🆕 New |
-| Dec 08 | [CVE-2026-143477](https://www.cve.org/CVERecord?id=CVE-2026-143477) | 🆕 New |
-| Dec 08 | [CVE-2026-143478](https://www.cve.org/CVERecord?id=CVE-2026-143478) | 🆕 New |
-| Dec 08 | [CVE-2026-143479](https://www.cve.org/CVERecord?id=CVE-2026-143479) | 🆕 New |
-| Dec 08 | [CVE-2026-143480](https://www.cve.org/CVERecord?id=CVE-2026-143480) | 🆕 New |
-| Dec 08 | [CVE-2026-143481](https://www.cve.org/CVERecord?id=CVE-2026-143481) | 🆕 New |
-| Dec 08 | [CVE-2026-143482](https://www.cve.org/CVERecord?id=CVE-2026-143482) | 🆕 New |
-| Dec 08 | [CVE-2026-143483](https://www.cve.org/CVERecord?id=CVE-2026-143483) | 🆕 New |
-| Dec 08 | [CVE-2026-143484](https://www.cve.org/CVERecord?id=CVE-2026-143484) | 🆕 New |
-| Dec 08 | [CVE-2026-143485](https://www.cve.org/CVERecord?id=CVE-2026-143485) | 🆕 New |
-| Dec 08 | [CVE-2026-143486](https://www.cve.org/CVERecord?id=CVE-2026-143486) | 🆕 New |
-| Dec 08 | [CVE-2026-143487](https://www.cve.org/CVERecord?id=CVE-2026-143487) | 🆕 New |
-| Dec 08 | [CVE-2026-143488](https://www.cve.org/CVERecord?id=CVE-2026-143488) | 🆕 New |
-| Dec 08 | [CVE-2026-143489](https://www.cve.org/CVERecord?id=CVE-2026-143489) | 🆕 New |
-| Dec 08 | [CVE-2026-143490](https://www.cve.org/CVERecord?id=CVE-2026-143490) | 🆕 New |
-| Dec 08 | [CVE-2026-143491](https://www.cve.org/CVERecord?id=CVE-2026-143491) | 🆕 New |
-| Dec 08 | [CVE-2026-143492](https://www.cve.org/CVERecord?id=CVE-2026-143492) | 🆕 New |
-| Dec 08 | [CVE-2026-143493](https://www.cve.org/CVERecord?id=CVE-2026-143493) | 🆕 New |
-| Dec 08 | [CVE-2026-143494](https://www.cve.org/CVERecord?id=CVE-2026-143494) | 🆕 New |
-| Dec 08 | [CVE-2026-143495](https://www.cve.org/CVERecord?id=CVE-2026-143495) | 🆕 New |
-| Dec 08 | [CVE-2026-143496](https://www.cve.org/CVERecord?id=CVE-2026-143496) | 🆕 New |
-| Dec 08 | [CVE-2026-143497](https://www.cve.org/CVERecord?id=CVE-2026-143497) | 🆕 New |
-| Dec 08 | [CVE-2026-143498](https://www.cve.org/CVERecord?id=CVE-2026-143498) | 🆕 New |
-| Dec 08 | [CVE-2026-143499](https://www.cve.org/CVERecord?id=CVE-2026-143499) | 🆕 New |
-| Dec 08 | [CVE-2026-143500](https://www.cve.org/CVERecord?id=CVE-2026-143500) | 🆕 New |
-| Dec 08 | [CVE-2026-143501](https://www.cve.org/CVERecord?id=CVE-2026-143501) | 🆕 New |
-| Dec 08 | [CVE-2026-143502](https://www.cve.org/CVERecord?id=CVE-2026-143502) | 🆕 New |
-| Dec 08 | [CVE-2026-143503](https://www.cve.org/CVERecord?id=CVE-2026-143503) | 🆕 New |
-| Dec 08 | [CVE-2026-143504](https://www.cve.org/CVERecord?id=CVE-2026-143504) | 🆕 New |
-| Dec 08 | [CVE-2026-143505](https://www.cve.org/CVERecord?id=CVE-2026-143505) | 🆕 New |
-| ... | | _and 1015 more_ |
+| ... | | _and 1047 more_ |

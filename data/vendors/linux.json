@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T09:30:43+00:00",
+  "generated_at": "2026-12-11T03:26:15+00:00",
   "vendor": "linux",
-  "count": 20414,
+  "count": 20420,
   "items": [
     {
       "cve_id": "CVE-2022-0742",
@@ -1084,7 +1084,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00237,
+      "probability_score": 0.0024,
       "nvd": {
         "cvss_v3_score": 2.5,
         "cvss_v3_severity": "LOW",
@@ -1125,7 +1125,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.01136,
+      "probability_score": 0.01212,
       "nvd": {
         "cvss_v3_score": 5.3,
         "cvss_v3_severity": "MEDIUM",
@@ -1167,7 +1167,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.01092,
+      "probability_score": 0.01104,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1209,7 +1209,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.01184,
+      "probability_score": 0.0121,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -126738,7 +126738,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00194,
+      "probability_score": 0.00195,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -276874,7 +276874,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00235,
+      "probability_score": 0.00237,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -302989,7 +302989,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.0025,
+      "probability_score": 0.00252,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -323371,7 +323371,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00177,
+      "probability_score": 0.00178,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -373431,7 +373431,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00155,
+      "probability_score": 0.00156,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -841769,7 +841769,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00206,
+      "probability_score": 0.00207,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -843007,7 +843007,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.0081,
+      "probability_score": 0.00805,
       "nvd": {
         "cvss_v3_score": 7.1,
         "cvss_v3_severity": "HIGH",
@@ -847689,7 +847689,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00219,
+      "probability_score": 0.00226,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -849383,7 +849383,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00218,
+      "probability_score": 0.00225,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -925184,7 +925184,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00214,
+      "probability_score": 0.00213,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -926264,7 +926264,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00181,
+      "probability_score": 0.0018,
       "nvd": {
         "cvss_v3_score": 7.1,
         "cvss_v3_severity": "HIGH",
@@ -927018,7 +927018,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00221,
+      "probability_score": 0.00237,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -928041,7 +928041,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00221,
+      "probability_score": 0.00237,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -928486,7 +928486,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00217,
+      "probability_score": 0.00223,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -929302,7 +929302,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00196,
+      "probability_score": 0.00197,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -930678,7 +930678,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00184,
+      "probability_score": 0.00185,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -932425,7 +932425,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00207,
+      "probability_score": 0.00206,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -933048,7 +933048,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00193,
+      "probability_score": 0.00194,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -933197,7 +933197,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00223,
+      "probability_score": 0.0023,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -933286,7 +933286,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00201,
+      "probability_score": 0.00205,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -940187,7 +940187,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00191,
+      "probability_score": 0.0019,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -947456,7 +947456,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00183,
+      "probability_score": 0.00182,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -994040,7 +994040,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00157,
+      "probability_score": 0.00167,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -994129,7 +994129,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00167,
+      "probability_score": 0.00178,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -994278,7 +994278,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00267,
+      "probability_score": 0.00284,
       "nvd": {
         "cvss_v3_score": 7.1,
         "cvss_v3_severity": "HIGH",
@@ -994355,7 +994355,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00154,
+      "probability_score": 0.00163,
       "nvd": {
         "cvss_v3_score": 7.1,
         "cvss_v3_severity": "HIGH",
@@ -994504,7 +994504,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00497,
+      "probability_score": 0.00527,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -994617,7 +994617,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00178,
+      "probability_score": 0.00203,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -994728,7 +994728,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00122,
+      "probability_score": 0.0013,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -994853,7 +994853,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00156,
+      "probability_score": 0.00166,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -994976,7 +994976,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00164,
+      "probability_score": 0.00175,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -995125,7 +995125,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00169,
+      "probability_score": 0.00179,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -995274,7 +995274,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00171,
+      "probability_score": 0.00181,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -995423,7 +995423,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00251,
+      "probability_score": 0.00267,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -995553,7 +995553,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.0023,
+      "probability_score": 0.00244,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -995666,7 +995666,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00205,
+      "probability_score": 0.00218,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -995779,7 +995779,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.0045,
+      "probability_score": 0.00477,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -995868,7 +995868,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00152,
+      "probability_score": 0.00162,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -996017,7 +996017,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00175,
+      "probability_score": 0.00185,
       "nvd": {
         "cvss_v3_score": 7.1,
         "cvss_v3_severity": "HIGH",
@@ -996106,7 +996106,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00159,
+      "probability_score": 0.00169,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -996183,7 +996183,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00166,
+      "probability_score": 0.00176,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -996260,7 +996260,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.0013,
+      "probability_score": 0.00138,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -996373,7 +996373,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00326,
+      "probability_score": 0.00346,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -996450,7 +996450,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.0013,
+      "probability_score": 0.00138,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -996563,7 +996563,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00204,
+      "probability_score": 0.00217,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -996769,7 +996769,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00241,
+      "probability_score": 0.00255,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -996870,7 +996870,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00163,
+      "probability_score": 0.00173,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -996982,7 +996982,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00277,
+      "probability_score": 0.00293,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -997107,7 +997107,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00168,
+      "probability_score": 0.00192,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -997256,7 +997256,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00244,
+      "probability_score": 0.00259,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -997438,7 +997438,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00171,
+      "probability_score": 0.00181,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -997575,7 +997575,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00371,
+      "probability_score": 0.00393,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1001615,7 +1001615,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00137,
+      "probability_score": 0.00139,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1002936,7 +1002936,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00216,
+      "probability_score": 0.00218,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1006563,7 +1006563,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00158,
+      "probability_score": 0.00159,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1007706,7 +1007706,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00252,
+      "probability_score": 0.00254,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1020017,7 +1020017,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00165,
+      "probability_score": 0.00166,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1022632,7 +1022632,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00152,
+      "probability_score": 0.00154,
       "nvd": {
         "cvss_v3_score": 7.1,
         "cvss_v3_severity": "HIGH",
@@ -1025968,7 +1025968,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00157,
+      "probability_score": 0.00158,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1071126,7 +1071126,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00495,
+      "probability_score": 0.00499,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -1104383,7 +1104383,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00232,
+      "probability_score": 0.00234,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1164602,7 +1164602,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00221,
+      "probability_score": 0.00227,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1167453,7 +1167453,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00206,
+      "probability_score": 0.00199,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1168273,7 +1168273,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00201,
+      "probability_score": 0.00206,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1171386,7 +1171386,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00201,
+      "probability_score": 0.00206,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1178488,7 +1178488,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00201,
+      "probability_score": 0.00228,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1180577,7 +1180577,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00201,
+      "probability_score": 0.00206,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1184323,7 +1184323,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00238,
+      "probability_score": 0.00244,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1204598,7 +1204598,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00221,
+      "probability_score": 0.00227,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1214000,7 +1214000,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00215,
+      "probability_score": 0.00216,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1283949,7 +1283949,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.0123,
+      "probability_score": 0.01434,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -1356496,6 +1356496,390 @@
       }
     },
     {
+      "cve_id": "CVE-2026-145923",
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nxen/events: take xenbus device reference for events\n\nA concurrent spurious event for a device which is just being torn down\nmight access the already freed per-device data when incrementing the\nspurious event counter.\n\nIn order to avoid UAF, take a device reference when allocating a xenbus\nevent and put the reference only when freeing the event.\n\nThis is part of XSA-544.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "linux",
+          "product": "linux",
+          "versions": [
+            {
+              "version": "06f45fe96fcd81531b0bcb2a6115da563ae6dbd6",
+              "lessThan": "d03e35d8317a1bf2d8c0878472c37fb0aa181307",
+              "status": "affected",
+              "versionType": "git"
+            }
+          ]
+        },
+        {
+          "vendor": "linux",
+          "product": "linux",
+          "versions": [
+            {
+              "version": "5.12",
+              "status": "affected"
+            },
+            {
+              "version": "0",
+              "lessThan": "5.12",
+              "status": "unaffected",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.4-rc7",
+              "lessThanOrEqual": "*",
+              "status": "unaffected",
+              "versionType": "original_commit_for_fix"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:linux",
+        "vendor:linux"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00264
+    },
+    {
+      "cve_id": "CVE-2026-145924",
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nxen/pciback: fix config space access validation\n\nThe validation of config space accesses regarding especially the offset\nof the access is broken, as the offset should be within the config\nspace page, but it is checked to only be properly aligned.\n\nThis is XSA-545.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "linux",
+          "product": "linux",
+          "versions": [
+            {
+              "version": "30edc14bf39afde24ef7db2de66c91805db80828",
+              "lessThan": "dfcc1c2997bae07570f819a21d1a6cf4c904e955",
+              "status": "affected",
+              "versionType": "git"
+            }
+          ]
+        },
+        {
+          "vendor": "linux",
+          "product": "linux",
+          "versions": [
+            {
+              "version": "3.1",
+              "status": "affected"
+            },
+            {
+              "version": "0",
+              "lessThan": "3.1",
+              "status": "unaffected",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.4-rc7",
+              "lessThanOrEqual": "*",
+              "status": "unaffected",
+              "versionType": "original_commit_for_fix"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:linux",
+        "vendor:linux"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00264
+    },
+    {
+      "cve_id": "CVE-2026-145925",
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nxen-netback: serialise multicast filter list updates across queues\n\nThe frontend adds and removes multicast filter addresses with\nXEN_NETIF_EXTRA_TYPE_MCAST_ADD/DEL extra info segments, which it can\nsend on any of its transmit queues. xenvif_tx_build_gops() handles them\nby calling xenvif_mcast_add() and xenvif_mcast_del(). These update the\nper-vif fe_mcast_addr list and fe_mcast_count without a lock, based on\nthe assumption that they \"are only ever invoked from NAPI poll\".\n\nWith a multi-queue frontend, each queue has its own NAPI instance, and\nthe polls of different queues can run at the same time on different\nCPUs. Two queues can then update the shared list concurrently: two\ndeletions of the same address can both unlink the entry and queue it\nfor kfree_rcu(), concurrent additions and deletions can corrupt the\nlist, and several concurrent additions can all pass the\nXEN_NETBK_MCAST_MAX check.\n\nSerialise the updates with a per-vif spinlock. xenvif_mcast_match()\nstill walks the list under RCU. Both update functions only run from\nNAPI poll, so a plain spin_lock() is sufficient.\n\nThis is XSA-546.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "linux",
+          "product": "linux",
+          "versions": [
+            {
+              "version": "210c34dcd8d912dcc740f1f17625a7293af5cb56",
+              "lessThan": "eefd1a52182c4b44dfff3eaaf2b987bbf25ca23d",
+              "status": "affected",
+              "versionType": "git"
+            }
+          ]
+        },
+        {
+          "vendor": "linux",
+          "product": "linux",
+          "versions": [
+            {
+              "version": "4.3",
+              "status": "affected"
+            },
+            {
+              "version": "0",
+              "lessThan": "4.3",
+              "status": "unaffected",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.4-rc7",
+              "lessThanOrEqual": "*",
+              "status": "unaffected",
+              "versionType": "original_commit_for_fix"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:linux",
+        "vendor:linux"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00327
+    },
+    {
+      "cve_id": "CVE-2026-145926",
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nxen-netback: reset the hash configuration when the control ring goes away\n\nThe hash configuration (algorithm, hash types, key and mapping size) is\nset up by the frontend through the control ring, but it is kept when the\ncontrol ring is disconnected. xenvif_disconnect_ctrl() only flushes the\nhash cache, and only if a control ring was connected.\n\nWhether to provide a control ring is up to the frontend on every\nconnection: connect_ctrl_ring() simply skips it when the frontend has\nnot published \"ctrl-ring-ref\". If the frontend connects again without a\ncontrol ring and with more than one queue, xenvif_select_queue() keeps\nhashing packets with the old algorithm and hash types and populates the\nhash cache. Nothing flushes the cache when that connection goes away,\nbecause there is no control ring. When the frontend later connects with\na control ring again, xenvif_init_hash() finds a non-empty cache and\nhits BUG_ON(vif->hash.cache.count).\n\nThe configuration has outlived the control ring since the control\nprotocol was added. Commit c0fcded2e687 (\"xen-netback: only\ndeinitialized hash if it was initialized\") made the flush conditional on\na connected control ring, and commit a2288d4e3559 (\"xen-netback: don't\npopulate the hash cache on XenBus disconnect\") added the BUG_ON() that\nnow fires. With the stale algorithm, the backend also keeps passing hash\nvalues to a frontend that has not enabled hashing on the new connection.\n\nReset the hash configuration in xenvif_deinit_hash(), right after the\ncache has been flushed. In xenvif_disconnect_ctrl(), unbind the control\ninterrupt before calling xenvif_deinit_hash(), so that no control\nrequest still being handled can set the configuration again. A\nconnection without a control ring then no longer hashes packets into\nthe cache, and the cache is empty when the next control ring is\nconnected.\n\nThis is XSA-547.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "linux",
+          "product": "linux",
+          "versions": [
+            {
+              "version": "40d8abdee806d496a60ee607a6d01b1cd7fabaf0",
+              "lessThan": "d369d8cad458e6d1cc66b92a3f9e03c7286b7b45",
+              "status": "affected",
+              "versionType": "git"
+            }
+          ]
+        },
+        {
+          "vendor": "linux",
+          "product": "linux",
+          "versions": [
+            {
+              "version": "4.7",
+              "status": "affected"
+            },
+            {
+              "version": "0",
+              "lessThan": "4.7",
+              "status": "unaffected",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.4-rc7",
+              "lessThanOrEqual": "*",
+              "status": "unaffected",
+              "versionType": "original_commit_for_fix"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:linux",
+        "vendor:linux"
+      ],
+      "active_threat": false,
+      "probability_score": 0.00327
+    },
+    {
+      "cve_id": "CVE-2026-145927",
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nxen/blkback: avoid freeing xenbus-device before end of use\n\nThe struct xen_blkif memory is freed by xen_blkif_free() via a worker\nthread. xen_blkif_free() calls xen_blkif_disconnect(), which might\nuse the xenbus-device.\n\nAvoid to free the xenbus-device before xen_blkif_free() is being\ncalled by letting connect_ring() take a reference to the device and\ndrop that reference in xen_blkif_disconnect().\n\nThis is part of XSA-544.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "linux",
+          "product": "linux",
+          "versions": [
+            {
+              "version": "814d04e7dfc4a9cf7e36656afe2da5c0c08dde2b",
+              "lessThan": "9a4a429a9682a019397fe138615ea4aa99c6203b",
+              "status": "affected",
+              "versionType": "git"
+            }
+          ]
+        },
+        {
+          "vendor": "linux",
+          "product": "linux",
+          "versions": [
+            {
+              "version": "3.16",
+              "status": "affected"
+            },
+            {
+              "version": "0",
+              "lessThan": "3.16",
+              "status": "unaffected",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.4-rc7",
+              "lessThanOrEqual": "*",
+              "status": "unaffected",
+              "versionType": "original_commit_for_fix"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:linux",
+        "vendor:linux"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-145928",
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nfbdev: smscufx: allocate the size advertised in smem_len\n\nufx_realloc_framebuffer() allocates line_length * yres bytes but records\nPAGE_ALIGN(line_length * yres) in info->fix.smem_len.  ufx_ops_set_par()\nclears the framebuffer by writing smem_len bytes, so the write runs past\nthe end of the vmalloc() allocation whenever the mode size is not page\naligned:\n\n  BUG: KASAN: vmalloc-out-of-bounds in ufx_ops_set_par\n  Write of size 2 at addr ffffc90005518600\n  Call Trace:\n   ufx_ops_set_par\n   ufx_usb_probe\n   usb_probe_interface\n\nThis runs from the probe path, before any client can open the device: with\nthe fallback mode of 800x600 at 16 bpp the framebuffer is 960000 bytes and\nPAGE_ALIGN() adds 2560 bytes that were never allocated.\n\nAllocate the page aligned size that is published in smem_len instead, so\nthe buffer covers every byte the driver and the framebuffer core can reach\nthrough smem_start and smem_len.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "linux",
+          "product": "linux",
+          "versions": [
+            {
+              "version": "3c8a63e22a0802fd56380f6ab305b419f18eb6f5",
+              "lessThan": "722a11a3c4a970e676379bd6937015eda4816fa2",
+              "status": "affected",
+              "versionType": "git"
+            },
+            {
+              "version": "3c8a63e22a0802fd56380f6ab305b419f18eb6f5",
+              "lessThan": "1493db5fa4ce962a6805fada719b510f988a20d5",
+              "status": "affected",
+              "versionType": "git"
+            },
+            {
+              "version": "3c8a63e22a0802fd56380f6ab305b419f18eb6f5",
+              "lessThan": "476837ff347a127392b5ebe0eae9d5273a9c334d",
+              "status": "affected",
+              "versionType": "git"
+            },
+            {
+              "version": "3c8a63e22a0802fd56380f6ab305b419f18eb6f5",
+              "lessThan": "7c353eebdd0ca3045342ae3eaa9ec2a49cfa2454",
+              "status": "affected",
+              "versionType": "git"
+            },
+            {
+              "version": "3c8a63e22a0802fd56380f6ab305b419f18eb6f5",
+              "lessThan": "02510983258d5d8371507c93c47e469a0261eff1",
+              "status": "affected",
+              "versionType": "git"
+            },
+            {
+              "version": "3c8a63e22a0802fd56380f6ab305b419f18eb6f5",
+              "lessThan": "ae14fe6f367a9779e108449b4af41791bd6aaa47",
+              "status": "affected",
+              "versionType": "git"
+            }
+          ]
+        },
+        {
+          "vendor": "linux",
+          "product": "linux",
+          "versions": [
+            {
+              "version": "3.2",
+              "status": "affected"
+            },
+            {
+              "version": "0",
+              "lessThan": "3.2",
+              "status": "unaffected",
+              "versionType": "semver"
+            },
+            {
+              "version": "6.1.194",
+              "lessThanOrEqual": "6.1.*",
+              "status": "unaffected",
+              "versionType": "semver"
+            },
+            {
+              "version": "6.6.164",
+              "lessThanOrEqual": "6.6.*",
+              "status": "unaffected",
+              "versionType": "semver"
+            },
+            {
+              "version": "6.12.121",
+              "lessThanOrEqual": "6.12.*",
+              "status": "unaffected",
+              "versionType": "semver"
+            },
+            {
+              "version": "6.18.67",
+              "lessThanOrEqual": "6.18.*",
+              "status": "unaffected",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.3.8",
+              "lessThanOrEqual": "7.3.*",
+              "status": "unaffected",
+              "versionType": "semver"
+            },
+            {
+              "version": "7.4-rc4",
+              "lessThanOrEqual": "*",
+              "status": "unaffected",
+              "versionType": "original_commit_for_fix"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:linux",
+        "vendor:linux"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-17523",
       "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ncan: bcm: switch timer to HRTIMER_MODE_SOFT and remove hrtimer_tasklet\n\nThis patch switches the timer to HRTIMER_MODE_SOFT, which executed the\ntimer callback in softirq context and removes the hrtimer_tasklet.",
       "cvss_score": 7.8,
@@ -1390224,7 +1390608,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00196,
+      "probability_score": 0.00324,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1432272,7 +1432656,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00171,
+      "probability_score": 0.00175,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1432431,7 +1432815,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00171,
+      "probability_score": 0.00175,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1523912,7 +1524296,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00121,
+      "probability_score": 0.00125,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1523999,7 +1524383,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00113,
+      "probability_score": 0.00117,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1524074,7 +1524458,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.001,
+      "probability_score": 0.00104,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1524161,7 +1524545,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00112,
+      "probability_score": 0.00117,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1524308,7 +1524692,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00114,
+      "probability_score": 0.00119,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1524397,7 +1524781,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00119,
+      "probability_score": 0.00124,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1524496,7 +1524880,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00121,
+      "probability_score": 0.00126,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1524619,7 +1525003,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00115,
+      "probability_score": 0.00119,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1524754,7 +1525138,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00115,
+      "probability_score": 0.00119,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1524853,7 +1525237,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00114,
+      "probability_score": 0.00119,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1524952,7 +1525336,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00114,
+      "probability_score": 0.00118,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1525053,7 +1525437,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00114,
+      "probability_score": 0.00119,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1525164,7 +1525548,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00114,
+      "probability_score": 0.00119,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1525239,7 +1525623,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00102,
+      "probability_score": 0.00106,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1590921,15 +1591305,15 @@
       ],
       "watchlist_hit": true,
       "in_watchlist": true,
-      "in_patchthis": false,
+      "in_patchthis": true,
       "is_critical": true,
-      "priority_label": "CRITICAL (CISA KEV + Watchlist)",
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
       "matched_terms": [
         "product:linux",
         "vendor:linux"
       ],
       "active_threat": true,
-      "probability_score": 0.00157,
+      "probability_score": 0.00407,
       "kev": {
         "cveID": "CVE-2026-52910",
         "vendorProject": "Linux",

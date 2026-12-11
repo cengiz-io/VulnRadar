@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T09:30:43+00:00",
+  "generated_at": "2026-12-11T03:26:15+00:00",
   "vendor": "_other",
-  "count": 1386,
+  "count": 1390,
   "items": [
     {
       "cve_id": "CVE-2022-0028",
@@ -1689,6 +1689,228 @@
         ],
         "cpe_count": 253,
         "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-0342",
+      "description": "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS\u00ae software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to make unauthorized requests from the firewall to internal services. Repeated attempts to trigger this issue cause the firewall to reboot and enter maintenance mode.\n\n\n\nThis issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series).\n\n\n\nThe security risk posed by this issue is partially minimized if you secure access to the management  interface https://docs.paloaltonetworks.com/best-practices/10-1/administrative-access-best-practices/administrative-access-best-practices/deploy-administrative-access-best-practices#id2f3da1a1-21d4-4b15-917b-f3602ff20ba1  and the  User-ID\u2122 Authentication Portal https://knowledgebase.paloaltonetworks.com/KCSArticleDetail  (also known as Captive Portal) by restricting access to only trusted internal IP addresses.\n\n\n\nCloud NGFW is not affected by this vulnerability.",
+      "cvss_score": 8.3,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:H/SC:N/SI:N/SA:N/E:A/AU:N/R:U/V:D/RE:M/U:Red",
+      "affected": [
+        {
+          "vendor": "palo alto networks",
+          "product": "cloud ngfw",
+          "versions": [
+            {
+              "status": "unaffected",
+              "version": "All",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "palo alto networks",
+          "product": "pan-os",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "12.2.0",
+              "lessThan": "12.2.4-h5",
+              "changes": [
+                {
+                  "at": "12.2.4-h5",
+                  "status": "unaffected"
+                }
+              ],
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "12.1.0",
+              "lessThan": "12.1.11-h1",
+              "changes": [
+                {
+                  "at": "12.1.11-h1",
+                  "status": "unaffected"
+                },
+                {
+                  "at": "12.1.10-h7",
+                  "status": "unaffected"
+                },
+                {
+                  "at": "12.1.7-h16",
+                  "status": "unaffected"
+                },
+                {
+                  "at": "12.1.4-h16",
+                  "status": "unaffected"
+                }
+              ],
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "11.2.0",
+              "lessThan": "11.2.16-h4",
+              "changes": [
+                {
+                  "at": "11.2.16-h4",
+                  "status": "unaffected"
+                },
+                {
+                  "at": "11.2.13-h7",
+                  "status": "unaffected"
+                },
+                {
+                  "at": "11.2.10-h20",
+                  "status": "unaffected"
+                },
+                {
+                  "at": "11.2.7-h26",
+                  "status": "unaffected"
+                },
+                {
+                  "at": "11.2.4-h26",
+                  "status": "unaffected"
+                }
+              ],
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "11.1.0",
+              "lessThan": "11.1.16-h8",
+              "changes": [
+                {
+                  "at": "11.1.16-h8",
+                  "status": "unaffected"
+                },
+                {
+                  "at": "11.1.13-h19",
+                  "status": "unaffected"
+                },
+                {
+                  "at": "11.1.10-h39",
+                  "status": "unaffected"
+                },
+                {
+                  "at": "11.1.7-h15",
+                  "status": "unaffected"
+                },
+                {
+                  "at": "11.1.6-h43",
+                  "status": "unaffected"
+                },
+                {
+                  "at": "11.1.4-h41",
+                  "status": "unaffected"
+                }
+              ],
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "10.2.0",
+              "lessThan": "10.2.18-h16",
+              "changes": [
+                {
+                  "at": "10.2.18-h16",
+                  "status": "unaffected"
+                },
+                {
+                  "at": "10.2.16-h15",
+                  "status": "unaffected"
+                },
+                {
+                  "at": "10.2.13-h30",
+                  "status": "unaffected"
+                },
+                {
+                  "at": "10.2.10-h46",
+                  "status": "unaffected"
+                },
+                {
+                  "at": "10.2.7-h42",
+                  "status": "unaffected"
+                }
+              ],
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "palo alto networks",
+          "product": "prisma access",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "12.1.0",
+              "lessThan": "12.1.10-h7",
+              "changes": [
+                {
+                  "at": "12.1.10-h7",
+                  "status": "unaffected"
+                }
+              ],
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "11.2.0",
+              "lessThan": "11.2.7-h26",
+              "changes": [
+                {
+                  "at": "11.2.7-h26",
+                  "status": "unaffected"
+                }
+              ],
+              "versionType": "custom"
+            },
+            {
+              "status": "affected",
+              "version": "10.2.0",
+              "lessThan": "10.2.10-h46",
+              "changes": [
+                {
+                  "at": "10.2.10-h46",
+                  "status": "unaffected"
+                }
+              ],
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.00426,
+      "kev": {
+        "cveID": "CVE-2026-0342",
+        "vendorProject": "Palo Alto Networks",
+        "product": "PAN-OS",
+        "vulnerabilityName": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+        "dateAdded": "2026-12-10",
+        "shortDescription": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-24",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-347"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
       }
     },
     {
@@ -7687,7 +7909,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.98905,
+      "probability_score": 0.98767,
       "kev": {
         "cveID": "CVE-2022-3236",
         "vendorProject": "Sophos",
@@ -8139,7 +8361,7 @@
     },
     {
       "cve_id": "CVE-2026-144435",
-      "description": "Description:\nWhen the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set to the non-default value of True, an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface may be able to send HTTP requests to services on the local network.\n\nImportant: We have learned that this vulnerability has been exploited.\n\nImpact: \nThis vulnerability may allow an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface to access HTTP services on the local network.",
+      "description": "Description:\nAn authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface may be able to send HTTP requests to services on the local network.\n\nImportant: We have learned that this vulnerability has been exploited.\n\nImpact: \nThis vulnerability may allow an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface to access HTTP services on the local network.",
       "cvss_score": 6.5,
       "cvss_severity": "MEDIUM",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:N",
@@ -8164,7 +8386,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": null,
+      "probability_score": 0.0249,
       "kev": {
         "cveID": "CVE-2026-144435",
         "vendorProject": "F5",
@@ -8247,7 +8469,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": null,
+      "probability_score": 0.04357,
       "kev": {
         "cveID": "CVE-2026-145717",
         "vendorProject": "F5",
@@ -29916,7 +30138,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": null,
+      "probability_score": 0.02379,
       "kev": {
         "cveID": "CVE-2026-131530",
         "vendorProject": "Cisco",
@@ -45981,7 +46203,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.00591,
+      "probability_score": 0.00514,
       "kev": {
         "cveID": "CVE-2023-33063",
         "vendorProject": "Qualcomm",
@@ -46638,7 +46860,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.00692,
+      "probability_score": 0.00624,
       "kev": {
         "cveID": "CVE-2023-33106",
         "vendorProject": "Qualcomm",
@@ -51441,7 +51663,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.76191,
+      "probability_score": 0.759,
       "kev": {
         "cveID": "CVE-2026-48356",
         "vendorProject": "Adobe",
@@ -54306,7 +54528,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.06632,
+      "probability_score": 0.08347,
       "kev": {
         "cveID": "CVE-2022-27518",
         "vendorProject": "Citrix",
@@ -57688,7 +57910,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.01305,
+      "probability_score": 0.01365,
       "kev": {
         "cveID": "CVE-2025-61624",
         "vendorProject": "Fortinet",
@@ -57935,6 +58157,109 @@
         ],
         "cpe_count": 5,
         "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-147577",
+      "description": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.",
+      "cvss_score": 9.6,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+      "affected": [
+        {
+          "vendor": "fortinet",
+          "product": "fortianalyzer",
+          "versions": [
+            {
+              "versionType": "semver",
+              "version": "8.0.1",
+              "lessThanOrEqual": "8.0.2",
+              "status": "affected"
+            },
+            {
+              "version": "7.6.8",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "fortinet",
+          "product": "fortianalyzer cloud",
+          "versions": [
+            {
+              "versionType": "semver",
+              "version": "8.0.1",
+              "lessThanOrEqual": "8.0.2",
+              "status": "affected"
+            },
+            {
+              "version": "7.6.8",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "fortinet",
+          "product": "fortimanager",
+          "versions": [
+            {
+              "versionType": "semver",
+              "version": "8.0.1",
+              "lessThanOrEqual": "8.0.2",
+              "status": "affected"
+            },
+            {
+              "version": "7.6.8",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "fortinet",
+          "product": "fortimanager cloud",
+          "versions": [
+            {
+              "versionType": "semver",
+              "version": "8.0.1",
+              "lessThanOrEqual": "8.0.2",
+              "status": "affected"
+            },
+            {
+              "version": "7.6.8",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.00991,
+      "kev": {
+        "cveID": "CVE-2026-147577",
+        "vendorProject": "Fortinet",
+        "product": "FortiAnalyzer and FortiManager",
+        "vulnerabilityName": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+        "dateAdded": "2026-12-10",
+        "shortDescription": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-13",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-287"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
       }
     },
     {
@@ -58388,7 +58713,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.93575,
+      "probability_score": 0.93725,
       "kev": {
         "cveID": "CVE-2026-39808",
         "vendorProject": "Fortinet",
@@ -67903,7 +68228,7 @@
     },
     {
       "cve_id": "CVE-2025-15284",
-      "description": "Improper Input Validation vulnerability in qs (parse modules) allows HTTP DoS.\n\nThis issue affects qs: < 6.14.1.\n\n\nSummary\n\n\n\n\n\nThe arrayLimit\u00a0option in qs did not enforce limits for bracket notation (a[]=1&a[]=2), only for indexed notation (a[0]=1). This is a consistency bug; arrayLimit\u00a0should apply uniformly across all array notations.\n\n\n\nNote:\u00a0The default parameterLimit\u00a0of 1000 effectively mitigates the DoS scenario originally described. With default options, bracket notation cannot produce arrays larger than parameterLimit\u00a0regardless of arrayLimit, because each a[]=valueconsumes one parameter slot. The severity has been reduced accordingly.\n\nDetails\n\n\n\n\n\nThe arrayLimit\u00a0option only checked limits for indexed notation (a[0]=1&a[1]=2) but did not enforce it for bracket notation (a[]=1&a[]=2).\n\n\n\nVulnerable code\u00a0(lib/parse.js:159-162):\n\n\n\nif (root === '[]' && options.parseArrays) {\n    obj = utils.combine([], leaf);  // No arrayLimit check\n}\n\n\n\n\n\n\n\nWorking code\u00a0(lib/parse.js:175):\n\n\n\nelse if (index <= options.arrayLimit) {  // Limit checked here\n    obj = [];\n    obj[index] = leaf;\n}\n\n\n\n\n\n\n\nThe bracket notation handler at line 159 uses utils.combine([], leaf)\u00a0without validating against options.arrayLimit, while indexed notation at line 175 checks index <= options.arrayLimit\u00a0before creating arrays.\n\n\n\n\n\nPoC\n\n\n\n\n\nconst qs = require('qs');\nconst result = qs.parse('a[]=1&a[]=2&a[]=3&a[]=4&a[]=5&a[]=6', { arrayLimit: 5 });\nconsole.log(result.a.length);  // Output: 6 (should be max 5)\n\n\n\n\n\n\n\nNote on parameterLimit interaction:\u00a0The original advisory's \"DoS demonstration\" claimed a length of 10,000, but parameterLimit\u00a0(default: 1000) caps parsing to 1,000 parameters. With default options, the actual output is 1,000, not 10,000.\n\nImpact\n\n\n\nConsistency bug in arrayLimit\u00a0enforcement. With default parameterLimit, the practical DoS risk is negligible since parameterLimit\u00a0already caps the total number of parsed parameters (and thus array elements from bracket notation). The risk increases only when parameterLimit\u00a0is explicitly set to a very high value.",
+      "description": "Improper Input Validation vulnerability in qs (parse modules) allows HTTP DoS.\n\nThis issue affects qs: < 6.10.8, >= 6.11.0 < 6.11.5, >= 6.12.0 < 6.12.7, >= 6.13.0 < 6.13.5, and >= 6.14.0 < 6.14.1.\n\n\nSummary\n\n\n\n\n\nThe arrayLimit\u00a0option in qs did not enforce limits for bracket notation (a[]=1&a[]=2), only for indexed notation (a[0]=1). This is a consistency bug; arrayLimit\u00a0should apply uniformly across all array notations.\n\n\n\nNote:\u00a0The default parameterLimit\u00a0of 1000 effectively mitigates the DoS scenario originally described. With default options, bracket notation cannot produce arrays larger than parameterLimit\u00a0regardless of arrayLimit, because each a[]=valueconsumes one parameter slot. The severity has been reduced accordingly.\n\nDetails\n\n\n\n\n\nThe arrayLimit\u00a0option only checked limits for indexed notation (a[0]=1&a[1]=2) but did not enforce it for bracket notation (a[]=1&a[]=2).\n\n\n\nVulnerable code\u00a0(lib/parse.js:159-162):\n\n\n\nif (root === '[]' && options.parseArrays) {\n    obj = utils.combine([], leaf);  // No arrayLimit check\n}\n\n\n\n\n\n\n\nWorking code\u00a0(lib/parse.js:175):\n\n\n\nelse if (index <= options.arrayLimit) {  // Limit checked here\n    obj = [];\n    obj[index] = leaf;\n}\n\n\n\n\n\n\n\nThe bracket notation handler at line 159 uses utils.combine([], leaf)\u00a0without validating against options.arrayLimit, while indexed notation at line 175 checks index <= options.arrayLimit\u00a0before creating arrays.\n\n\n\n\n\nPoC\n\n\n\n\n\nconst qs = require('qs');\nconst result = qs.parse('a[]=1&a[]=2&a[]=3&a[]=4&a[]=5&a[]=6', { arrayLimit: 5 });\nconsole.log(result.a.length);  // Output: 6 (should be max 5)\n\n\n\n\n\n\n\nNote on parameterLimit interaction:\u00a0The original advisory's \"DoS demonstration\" claimed a length of 10,000, but parameterLimit\u00a0(default: 1000) caps parsing to 1,000 parameters. With default options, the actual output is 1,000, not 10,000.\n\nAffected versions\n\nThe fix (3086902) was released as v6.14.1, and backported to v6.13.5, v6.12.7, v6.11.5, and v6.10.8.\n\n\n\n`<6.10.8 || >=6.11.0 <6.11.5 || >=6.12.0 <6.12.7 || >=6.13.0 <6.13.5 || >=6.14.0 <6.14.1`, fixed in v6.10.8, v6.11.5, v6.12.7, v6.13.5, and v6.14.1. Release lines before 6.10 (including 6.0 through 6.9) have no fixed release, so users on them should upgrade to v6.10.8 or later.\n\n\n\nv6.14.1 and later are not affected.\n\nImpact\n\n\n\nConsistency bug in arrayLimit\u00a0enforcement. With default parameterLimit, the practical DoS risk is negligible since parameterLimit\u00a0already caps the total number of parsed parameters (and thus array elements from bracket notation). The risk increases only when parameterLimit\u00a0is explicitly set to a very high value.",
       "cvss_score": 6.3,
       "cvss_severity": "MEDIUM",
       "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:L",
@@ -67915,6 +68240,30 @@
             {
               "status": "affected",
               "version": "0",
+              "lessThan": "6.10.8",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.11.0",
+              "lessThan": "6.11.5",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.12.0",
+              "lessThan": "6.12.7",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.13.0",
+              "lessThan": "6.13.5",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.14.0",
               "lessThan": "6.14.1",
               "versionType": "semver"
             }
@@ -67928,7 +68277,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00466,
+      "probability_score": 0.00599,
       "nvd": {
         "cvss_v3_score": 3.7,
         "cvss_v3_severity": "LOW",
@@ -71101,7 +71450,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00849,
+      "probability_score": 0.0088,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -71146,7 +71495,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00348,
+      "probability_score": 0.00373,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -78083,7 +78432,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.00487,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -82040,7 +82389,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.0019,
+      "probability_score": 0.00802,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -82120,7 +82469,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.0019,
+      "probability_score": 0.00909,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -82366,7 +82715,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.00336,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -82406,7 +82755,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.00221,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -82486,7 +82835,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.00394,
       "nvd": {
         "cvss_v3_score": 6.2,
         "cvss_v3_severity": "MEDIUM",
@@ -82526,7 +82875,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.01346,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -82566,7 +82915,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.01197,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -82606,7 +82955,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.00364,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -82658,7 +83007,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.01093,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -83089,7 +83438,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.01124,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -83768,7 +84117,7 @@
     },
     {
       "cve_id": "CVE-2026-2391",
-      "description": "### Summary\nThe `arrayLimit` option in qs does not enforce limits for comma-separated values when `comma: true` is enabled, allowing attackers to cause denial-of-service via memory exhaustion. This is a bypass of the array limit enforcement, similar to the bracket notation bypass addressed in GHSA-6rw7-vpxm-498p (CVE-2025-15284).\n\n### Details\nWhen the `comma` option is set to `true` (not the default, but configurable in applications), qs allows parsing comma-separated strings as arrays (e.g., `?param=a,b,c` becomes `['a', 'b', 'c']`). However, the limit check for `arrayLimit` (default: 20) and the optional throwOnLimitExceeded occur after the comma-handling logic in `parseArrayValue`, enabling a bypass. This permits creation of arbitrarily large arrays from a single parameter, leading to excessive memory allocation.\n\n**Vulnerable code** (lib/parse.js: lines ~40-50):\n```js\nif (val && typeof val === 'string' && options.comma && val.indexOf(',') > -1) {\n\u00a0 \u00a0 return val.split(',');\n}\n\nif (options.throwOnLimitExceeded && currentArrayLength >= options.arrayLimit) {\n\u00a0 \u00a0 throw new RangeError('Array limit exceeded. Only ' + options.arrayLimit + ' element' + (options.arrayLimit === 1 ? '' : 's') + ' allowed in an array.');\n}\n\nreturn val;\n```\nThe `split(',')` returns the array immediately, skipping the subsequent limit check. Downstream merging via `utils.combine` does not prevent allocation, even if it marks overflows for sparse arrays.This discrepancy allows attackers to send a single parameter with millions of commas (e.g., `?param=,,,,,,,,...`), allocating massive arrays in memory without triggering limits. It bypasses the intent of `arrayLimit`, which is enforced correctly for indexed (`a[0]=`) and bracket (`a[]=`) notations (the latter fixed in v6.14.1 per GHSA-6rw7-vpxm-498p).\n\n### PoC\n**Test 1 - Basic bypass:**\n```\nnpm install qs\n```\n\n```js\nconst qs = require('qs');\n\nconst payload = 'a=' + ','.repeat(25);  // 26 elements after split (bypasses arrayLimit: 5)\nconst options = { comma: true, arrayLimit: 5, throwOnLimitExceeded: true };\n\ntry {\n\u00a0 const result = qs.parse(payload, options);\n\u00a0 console.log(result.a.length);  // Outputs: 26 (bypass successful)\n} catch (e) {\n\u00a0 console.log('Limit enforced:', e.message);  // Not thrown\n}\n```\n**Configuration:**\n- `comma: true`\n- `arrayLimit: 5`\n- `throwOnLimitExceeded: true`\n\nExpected: Throws \"Array limit exceeded\" error.\nActual: Parses successfully, creating an array of length 26.\n\n\n### Impact\nDenial of Service (DoS) via memory exhaustion.",
+      "description": "### Summary\nThe `arrayLimit` option in qs does not enforce limits for comma-separated values when `comma: true` is enabled, allowing attackers to cause denial-of-service via memory exhaustion. This is a bypass of the array limit enforcement, similar to the bracket notation bypass addressed in GHSA-6rw7-vpxm-498p (CVE-2025-15284).\n\n### Details\nWhen the `comma` option is set to `true` (not the default, but configurable in applications), qs allows parsing comma-separated strings as arrays (e.g., `?param=a,b,c` becomes `['a', 'b', 'c']`). However, the limit check for `arrayLimit` (default: 20) and the optional throwOnLimitExceeded occur after the comma-handling logic in `parseArrayValue`, enabling a bypass. This permits creation of arbitrarily large arrays from a single parameter, leading to excessive memory allocation.\n\n**Vulnerable code** (lib/parse.js: lines ~40-50):\n```js\nif (val && typeof val === 'string' && options.comma && val.indexOf(',') > -1) {\n\u00a0 \u00a0 return val.split(',');\n}\n\nif (options.throwOnLimitExceeded && currentArrayLength >= options.arrayLimit) {\n\u00a0 \u00a0 throw new RangeError('Array limit exceeded. Only ' + options.arrayLimit + ' element' + (options.arrayLimit === 1 ? '' : 's') + ' allowed in an array.');\n}\n\nreturn val;\n```\nThe `split(',')` returns the array immediately, skipping the subsequent limit check. Downstream merging via `utils.combine` does not prevent allocation, even if it marks overflows for sparse arrays.This discrepancy allows attackers to send a single parameter with millions of commas (e.g., `?param=,,,,,,,,...`), allocating massive arrays in memory without triggering limits. It bypasses the intent of `arrayLimit`, which is enforced correctly for indexed (`a[0]=`) and bracket (`a[]=`) notations (the latter fixed in v6.14.1 per GHSA-6rw7-vpxm-498p).\n\n### PoC\n**Test 1 - Basic bypass:**\n```\nnpm install qs\n```\n\n```js\nconst qs = require('qs');\n\nconst payload = 'a=' + ','.repeat(25);  // 26 elements after split (bypasses arrayLimit: 5)\nconst options = { comma: true, arrayLimit: 5, throwOnLimitExceeded: true };\n\ntry {\n\u00a0 const result = qs.parse(payload, options);\n\u00a0 console.log(result.a.length);  // Outputs: 26 (bypass successful)\n} catch (e) {\n\u00a0 console.log('Limit enforced:', e.message);  // Not thrown\n}\n```\n**Configuration:**\n- `comma: true`\n- `arrayLimit: 5`\n- `throwOnLimitExceeded: true`\n\nExpected: Throws \"Array limit exceeded\" error.\nActual: Parses successfully, creating an array of length 26.\n\n\n### Impact\nDenial of Service (DoS) via memory exhaustion.\n\n### Affected versions\n\nFixed in f6a7abf on `main` and released as v6.14.2, and backported to v6.13.5, v6.12.7, v6.11.5, and v6.10.8.\n\n`>=6.7.0 <6.10.8 || >=6.11.0 <6.11.5 || >=6.12.0 <6.12.7 || >=6.13.0 <6.13.5 || >=6.14.0 <6.14.2`, fixed in v6.10.8, v6.11.5, v6.12.7, v6.13.5, and v6.14.2. The 6.7, 6.8, and 6.9 lines have no fixed release.\n\nv6.14.2 and later are not affected. Versions before v6.7.0 are not affected.\n\nUsers of the 6.7, 6.8, or 6.9 lines should upgrade to v6.10.8 or later.",
       "cvss_score": 6.3,
       "cvss_severity": "MEDIUM",
       "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
@@ -83778,9 +84127,33 @@
           "product": "",
           "versions": [
             {
-              "lessThanOrEqual": "6.14.1",
               "status": "affected",
               "version": "6.7.0",
+              "lessThan": "6.10.8",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.11.0",
+              "lessThan": "6.11.5",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.12.0",
+              "lessThan": "6.12.7",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.13.0",
+              "lessThan": "6.13.5",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "6.14.0",
+              "lessThan": "6.14.2",
               "versionType": "semver"
             }
           ]
@@ -83793,7 +84166,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00534,
+      "probability_score": 0.0067,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -83873,7 +84246,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00321,
+      "probability_score": 0.00328,
       "nvd": {
         "cvss_v3_score": 9.9,
         "cvss_v3_severity": "CRITICAL",
@@ -83913,7 +84286,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00142,
+      "probability_score": 0.00145,
       "nvd": {
         "cvss_v3_score": 9.6,
         "cvss_v3_severity": "CRITICAL",
@@ -83953,7 +84326,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00315,
+      "probability_score": 0.00321,
       "nvd": {
         "cvss_v3_score": 9.9,
         "cvss_v3_severity": "CRITICAL",
@@ -85366,7 +85739,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.00704,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
@@ -86379,7 +86752,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.00569,
       "nvd": {
         "cvss_v3_score": 8.7,
         "cvss_v3_severity": "HIGH",
@@ -86412,7 +86785,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.00453,
       "nvd": {
         "cvss_v3_score": 4.2,
         "cvss_v3_severity": "MEDIUM",
@@ -86445,7 +86818,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.0043,
       "nvd": {
         "cvss_v3_score": 2.6,
         "cvss_v3_severity": "LOW",
@@ -86478,7 +86851,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.00454,
       "nvd": {
         "cvss_v3_score": 2.6,
         "cvss_v3_severity": "LOW",
@@ -86511,7 +86884,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.00361,
       "nvd": {
         "cvss_v3_score": 4.2,
         "cvss_v3_severity": "MEDIUM",
@@ -86544,7 +86917,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.0022,
       "nvd": {
         "cvss_v3_score": 4.2,
         "cvss_v3_severity": "MEDIUM",
@@ -86577,7 +86950,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.00421,
       "nvd": {
         "cvss_v3_score": 2.6,
         "cvss_v3_severity": "LOW",
@@ -86610,7 +86983,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.0043,
       "nvd": {
         "cvss_v3_score": 2.6,
         "cvss_v3_severity": "LOW",
@@ -86643,7 +87016,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.00382,
       "nvd": {
         "cvss_v3_score": 4.2,
         "cvss_v3_severity": "MEDIUM",
@@ -86676,7 +87049,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.00398,
       "nvd": {
         "cvss_v3_score": 2.6,
         "cvss_v3_severity": "LOW",
@@ -86709,7 +87082,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.00251,
       "nvd": {
         "cvss_v3_score": 2.6,
         "cvss_v3_severity": "LOW",
@@ -86742,7 +87115,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.00421,
       "nvd": {
         "cvss_v3_score": 2.6,
         "cvss_v3_severity": "LOW",
@@ -86775,7 +87148,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.00488,
       "nvd": {
         "cvss_v3_score": 2.6,
         "cvss_v3_severity": "LOW",
@@ -86808,7 +87181,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.00561,
       "nvd": {
         "cvss_v3_score": 4.2,
         "cvss_v3_severity": "MEDIUM",
@@ -86841,7 +87214,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.003,
       "nvd": {
         "cvss_v3_score": 2.6,
         "cvss_v3_severity": "LOW",
@@ -86874,7 +87247,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.00386,
       "nvd": {
         "cvss_v3_score": 2.6,
         "cvss_v3_severity": "LOW",
@@ -86907,7 +87280,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.00396,
       "nvd": {
         "cvss_v3_score": 2.6,
         "cvss_v3_severity": "LOW",
@@ -87353,7 +87726,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null,
+      "probability_score": 0.00619,
       "nvd": {
         "cvss_v3_score": 8.2,
         "cvss_v3_severity": "HIGH",
@@ -90357,7 +90730,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.02202,
+      "probability_score": 0.22055,
       "kev": {
         "cveID": "CVE-2023-25914",
         "vendorProject": "Danfoss",
@@ -90406,7 +90779,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.02964,
+      "probability_score": 0.28316,
       "kev": {
         "cveID": "CVE-2023-25915",
         "vendorProject": "Danfoss",
@@ -93986,6 +94359,57 @@
       }
     },
     {
+      "cve_id": "CVE-2026-136858",
+      "description": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "affected": [
+        {
+          "vendor": "jetbrains",
+          "product": "teamcity",
+          "versions": [
+            {
+              "version": "0",
+              "status": "affected",
+              "lessThan": "2026.3, 2026.2.3, 2026.1.7",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.01662,
+      "kev": {
+        "cveID": "CVE-2026-136858",
+        "vendorProject": "JetBrains",
+        "product": "TeamCity",
+        "vulnerabilityName": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+        "dateAdded": "2026-12-10",
+        "shortDescription": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-13",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-639"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-63077",
       "description": "In JetBrains TeamCity before 2026.1.3, 2025.11.7 unauthenticated remote code execution was possible via the agent polling protocol",
       "cvss_score": 9.8,
@@ -94335,7 +94759,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.91485,
+      "probability_score": 0.91476,
       "kev": {
         "cveID": "CVE-2026-15409",
         "vendorProject": "SonicWall",
@@ -94799,6 +95223,36 @@
         "cpe_count": 0,
         "reference_count": 6
       }
+    },
+    {
+      "cve_id": "CVE-2026-19772",
+      "description": "Linux Mint Xreader PDF File Parsing Type Confusion Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of Linux Mint Xreader. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.\n\nThe specific flaw exists within the parsing of PDF files. The issue results from the lack of proper validation of user-supplied data, which can result in a type confusion condition. An attacker can leverage this vulnerability to execute code in the context of the current user. Was ZDI-CAN-30793.",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "linux mint",
+          "product": "xreader",
+          "versions": [
+            {
+              "version": "4.6.3",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:xreader",
+        "vendor:linux mint"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2023-45249",
@@ -97862,7 +98316,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.99606,
+      "probability_score": 0.99794,
       "kev": {
         "cveID": "CVE-2026-8037",
         "vendorProject": "Progress",
@@ -103522,7 +103976,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.7443,
+      "probability_score": 0.74573,
       "kev": {
         "cveID": "CVE-2025-30066",
         "vendorProject": "tj-actions",
@@ -104684,7 +105138,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.99659,
+      "probability_score": 0.99682,
       "kev": {
         "cveID": "CVE-2025-48703",
         "vendorProject": "CWP",
@@ -105283,12 +105737,12 @@
       ],
       "watchlist_hit": false,
       "in_watchlist": false,
-      "in_patchthis": false,
+      "in_patchthis": true,
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.0048,
+      "probability_score": 0.01474,
       "kev": {
         "cveID": "CVE-2026-23871",
         "vendorProject": "Meta Platforms",
@@ -105581,7 +106035,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.01956,
+      "probability_score": 0.01933,
       "kev": {
         "cveID": "CVE-2025-59689",
         "vendorProject": "Libraesva",
@@ -111335,7 +111789,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.62874,
+      "probability_score": 0.78206,
       "kev": {
         "cveID": "CVE-2026-133968",
         "vendorProject": "Project MONAI",
@@ -113316,7 +113770,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.02193,
+      "probability_score": 0.27466,
       "kev": {
         "cveID": "CVE-2026-72530",
         "vendorProject": "TrueConf",
@@ -116906,7 +117360,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.79097,
+      "probability_score": 0.83116,
       "kev": {
         "cveID": "CVE-2026-88771",
         "vendorProject": "Citrix",
