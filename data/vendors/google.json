@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:26:15+00:00",
+  "generated_at": "2026-12-11T20:49:29+00:00",
   "vendor": "google",
   "count": 51,
   "items": [
@@ -132,7 +132,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.13921,
+      "probability_score": 0.12527,
       "kev": {
         "cveID": "CVE-2022-1364",
         "vendorProject": "Google",
@@ -438,7 +438,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.31864,
+      "probability_score": 0.23982,
       "kev": {
         "cveID": "CVE-2022-4135",
         "vendorProject": "Google",
@@ -489,7 +489,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.27037,
+      "probability_score": 0.18639,
       "kev": {
         "cveID": "CVE-2022-4262",
         "vendorProject": "Google",
@@ -540,7 +540,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.39552,
+      "probability_score": 0.34009,
       "kev": {
         "cveID": "CVE-2023-2033",
         "vendorProject": "Google",
@@ -703,7 +703,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.37858,
+      "probability_score": 0.27122,
       "kev": {
         "cveID": "CVE-2023-3079",
         "vendorProject": "Google",
@@ -754,7 +754,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.41375,
+      "probability_score": 0.35806,
       "kev": {
         "cveID": "CVE-2023-4762",
         "vendorProject": "Google",
@@ -817,7 +817,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.99979,
+      "probability_score": 0.99909,
       "kev": {
         "cveID": "CVE-2023-4863",
         "vendorProject": "Google",
@@ -880,7 +880,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.49013,
+      "probability_score": 0.34401,
       "kev": {
         "cveID": "CVE-2023-5217",
         "vendorProject": "Google",
@@ -982,7 +982,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.06671,
+      "probability_score": 0.05021,
       "kev": {
         "cveID": "CVE-2023-7024",
         "vendorProject": "Google",
@@ -1033,7 +1033,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.03802,
+      "probability_score": 0.02916,
       "kev": {
         "cveID": "CVE-2024-0519",
         "vendorProject": "Google",
@@ -1299,7 +1299,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.08348,
+      "probability_score": 0.06286,
       "kev": {
         "cveID": "CVE-2024-4671",
         "vendorProject": "Google",
@@ -1350,7 +1350,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.11007,
+      "probability_score": 0.08427,
       "kev": {
         "cveID": "CVE-2024-4761",
         "vendorProject": "Google",
@@ -1401,7 +1401,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.15236,
+      "probability_score": 0.12644,
       "kev": {
         "cveID": "CVE-2024-4947",
         "vendorProject": "Google",
@@ -1452,7 +1452,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.0863,
+      "probability_score": 0.07296,
       "kev": {
         "cveID": "CVE-2024-5274",
         "vendorProject": "Google",
@@ -1503,7 +1503,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.18528,
+      "probability_score": 0.15256,
       "kev": {
         "cveID": "CVE-2024-7965",
         "vendorProject": "Google",
@@ -1555,7 +1555,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.21009,
+      "probability_score": 0.18171,
       "kev": {
         "cveID": "CVE-2024-7971",
         "vendorProject": "Google",
@@ -1606,7 +1606,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.09425,
+      "probability_score": 0.07689,
       "kev": {
         "cveID": "CVE-2025-10585",
         "vendorProject": "Google",
@@ -1657,7 +1657,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.04948,
+      "probability_score": 0.04198,
       "kev": {
         "cveID": "CVE-2025-13223",
         "vendorProject": "Google",
@@ -1708,7 +1708,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.43263,
+      "probability_score": 0.38328,
       "kev": {
         "cveID": "CVE-2025-14174",
         "vendorProject": "Google",
@@ -1760,7 +1760,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.10674,
+      "probability_score": 0.09598,
       "kev": {
         "cveID": "CVE-2025-2783",
         "vendorProject": "Google",
@@ -2051,7 +2051,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.07553,
+      "probability_score": 0.05894,
       "kev": {
         "cveID": "CVE-2025-5419",
         "vendorProject": "Google",
@@ -2103,7 +2103,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.15588,
+      "probability_score": 0.12638,
       "kev": {
         "cveID": "CVE-2025-6554",
         "vendorProject": "Google",
@@ -2154,7 +2154,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.17865,
+      "probability_score": 0.12899,
       "kev": {
         "cveID": "CVE-2025-6558",
         "vendorProject": "Google",
@@ -2217,7 +2217,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.99998,
+      "probability_score": 0.99987,
       "kev": {
         "cveID": "CVE-2026-111497",
         "vendorProject": "Google",
@@ -2269,7 +2269,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.02433,
+      "probability_score": 0.02119,
       "kev": {
         "cveID": "CVE-2026-11645",
         "vendorProject": "Google",
@@ -2372,7 +2372,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.59194,
+      "probability_score": 0.53588,
       "kev": {
         "cveID": "CVE-2026-2441",
         "vendorProject": "Google",
@@ -2474,7 +2474,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.02953,
+      "probability_score": 0.02572,
       "kev": {
         "cveID": "CVE-2026-3910",
         "vendorProject": "Google",
@@ -2627,7 +2627,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.60004,
+      "probability_score": 0.55703,
       "kev": {
         "cveID": "CVE-2026-85046",
         "vendorProject": "Google",
@@ -2678,7 +2678,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.03849,
+      "probability_score": 0.03004,
       "kev": {
         "cveID": "CVE-2026-87491",
         "vendorProject": "Google",

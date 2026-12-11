@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:26:15+00:00",
+  "generated_at": "2026-12-11T20:49:29+00:00",
   "vendor": "microsoft",
   "count": 146,
   "items": [
@@ -150,7 +150,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.59205,
+      "probability_score": 0.55711,
       "kev": {
         "cveID": "CVE-2022-21882",
         "vendorProject": "Microsoft",
@@ -3419,7 +3419,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.98494,
+      "probability_score": 0.98145,
       "kev": {
         "cveID": "CVE-2022-30190",
         "vendorProject": "Microsoft",
@@ -4784,7 +4784,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.99962,
+      "probability_score": 0.99943,
       "kev": {
         "cveID": "CVE-2022-41040",
         "vendorProject": "Microsoft",
@@ -5560,7 +5560,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.9997,
+      "probability_score": 0.9996,
       "kev": {
         "cveID": "CVE-2022-41082",
         "vendorProject": "Microsoft",
@@ -7641,7 +7641,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.97159,
+      "probability_score": 0.96739,
       "kev": {
         "cveID": "CVE-2023-23397",
         "vendorProject": "Microsoft",
@@ -7912,7 +7912,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.84974,
+      "probability_score": 0.83377,
       "kev": {
         "cveID": "CVE-2023-24955",
         "vendorProject": "Microsoft",
@@ -8789,7 +8789,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.9999,
+      "probability_score": 0.99988,
       "kev": {
         "cveID": "CVE-2023-29357",
         "vendorProject": "Microsoft",
@@ -10765,7 +10765,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.12253,
+      "probability_score": 0.12008,
       "kev": {
         "cveID": "CVE-2023-36424",
         "vendorProject": "Microsoft",
@@ -11627,7 +11627,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.27909,
+      "probability_score": 0.2654,
       "kev": {
         "cveID": "CVE-2023-36802",
         "vendorProject": "Microsoft",
@@ -12407,7 +12407,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.90282,
+      "probability_score": 0.8916,
       "kev": {
         "cveID": "CVE-2023-41763",
         "vendorProject": "Microsoft",
@@ -13130,7 +13130,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.9466,
+      "probability_score": 0.93009,
       "kev": {
         "cveID": "CVE-2024-21413",
         "vendorProject": "Microsoft",
@@ -13556,7 +13556,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.98624,
+      "probability_score": 0.98127,
       "kev": {
         "cveID": "CVE-2024-29059",
         "vendorProject": "Microsoft",
@@ -17751,7 +17751,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.84266,
+      "probability_score": 0.82907,
       "kev": {
         "cveID": "CVE-2024-43451",
         "vendorProject": "Microsoft",
@@ -20716,7 +20716,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.6227,
+      "probability_score": 0.58909,
       "kev": {
         "cveID": "CVE-2025-24054",
         "vendorProject": "Microsoft",
@@ -26947,7 +26947,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": null,
+      "probability_score": 0.09476,
       "kev": {
         "cveID": "CVE-2026-105519",
         "vendorProject": "Microsoft",
@@ -27183,7 +27183,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.99064,
+      "probability_score": 0.9999,
       "kev": {
         "cveID": "CVE-2026-142748",
         "vendorProject": "Microsoft",
@@ -27232,7 +27232,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.03058,
+      "probability_score": 0.23785,
       "kev": {
         "cveID": "CVE-2026-145693",
         "vendorProject": "Microsoft",
@@ -29977,7 +29977,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.57963,
+      "probability_score": 0.71658,
       "kev": {
         "cveID": "CVE-2026-42897",
         "vendorProject": "Microsoft",
@@ -30673,7 +30673,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.09852,
+      "probability_score": 0.08189,
       "kev": {
         "cveID": "CVE-2026-65660",
         "vendorProject": "Microsoft",
