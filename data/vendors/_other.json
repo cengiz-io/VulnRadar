@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T20:49:29+00:00",
+  "generated_at": "2026-12-12T11:07:58+00:00",
   "vendor": "_other",
-  "count": 1390,
+  "count": 1392,
   "items": [
     {
       "cve_id": "CVE-2022-0028",
@@ -83021,6 +83021,35 @@
       }
     },
     {
+      "cve_id": "CVE-2026-149992",
+      "description": "XML::Parser versions before 2.61 for Perl read out of bounds when a document names a crafted encoding map in the current working directory.\n\nXML::Parser is a Perl module for parsing XML documents.\n\nWhen a document's XML declaration names an encoding expat does not support, its map is loaded from a .enc file found through @Encoding_Path. That list ends with the current working directory. convert_to_unicode uses prefix indexes and bytemap offsets from the file without bounds checks.\n\nAn attacker who supplies the document and can write a file into the parser's working directory can crash the process or read heap memory into the parsed character data.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2.61",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-14380",
       "description": "DBI versions before 1.650 for Perl are vulnerable to code injection via caller-influenced Profile.\n\nWhen a string is assigned to a DBI handle's Profile attribute, DBI splits it into path, package and arguments, and interpolates the package part in a string eval with no validation of the package name.\n\nAny caller-influenced value that reaches the Profile attribute is therefore arbitrary Perl code execution, including calls to run system commands.\n\nThe Profile attribute can be set from three different sources that can carry untrusted data: the DBI_PROFILE environment variable, a direct attribute assignment, and a DSN driver-attribute clause dbi:Driver(Profile=>SPEC):db.\n\nAn attacker controlling any of those inputs runs arbitrary Perl in the host process. The strongest remote position is a network-exposed DBI::Gofer / DBI::ProxyServer whose per-request DSN reaches the Profile attribute, letting a client execute code on the broker host.",
       "cvss_score": 8.8,
@@ -104116,6 +104145,81 @@
       }
     },
     {
+      "cve_id": "CVE-2026-140097",
+      "description": "Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external:<suffix> and __vite-optional-peer-dep:<suffix> virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can inject an import that adds an outside file to the server.fs module allow list and can reach server-side evaluation through new Worker or import.meta.glob processing, allowing disclosure of local files and arbitrary code execution in the development-server process. This issue is fixed in Vite 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7, and in vite-plus 1.5.1.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "vitejs",
+          "product": "vite",
+          "versions": [
+            {
+              "version": ">= 4.0.0, < 6.4.6",
+              "status": "affected"
+            },
+            {
+              "version": ">= 7.0.0, < 7.3.8",
+              "status": "affected"
+            },
+            {
+              "version": ">= 8.0.0, < 8.1.7",
+              "status": "affected"
+            },
+            {
+              "version": ">= 8.2.0, < 8.2.5",
+              "status": "affected"
+            },
+            {
+              "version": ">= 8.3.0, < 8.3.7",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "vitejs",
+          "product": "vite-plus",
+          "versions": [
+            {
+              "version": "< 1.5.1",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.0233,
+      "kev": {
+        "cveID": "CVE-2026-140097",
+        "vendorProject": "Vite",
+        "product": "Vite",
+        "vulnerabilityName": "Vite Improper Encoding or Escaping of Output Vulnerability",
+        "dateAdded": "2026-12-11",
+        "shortDescription": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-14",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-116"
+        ],
+        "cpe_count": 0,
+        "reference_count": 17
+      }
+    },
+    {
       "cve_id": "CVE-2025-32433",
       "description": "Erlang/OTP is a set of libraries for the Erlang programming language. Prior to versions OTP-27.3.3, OTP-26.2.5.11, and OTP-25.3.2.20, a SSH server may allow an attacker to perform unauthenticated remote code execution (RCE). By exploiting a flaw in SSH protocol message handling, a malicious actor could gain unauthorized access to affected systems and execute arbitrary commands without valid credentials. This issue is patched in versions OTP-27.3.3, OTP-26.2.5.11, and OTP-25.3.2.20. A temporary workaround involves disabling the SSH server or to prevent access via firewall rules.",
       "cvss_score": 10.0,
@@ -110082,7 +110186,7 @@
             },
             {
               "status": "affected",
-              "version": "*",
+              "version": "0",
               "lessThanOrEqual": "4.30",
               "versionType": "custom"
             }

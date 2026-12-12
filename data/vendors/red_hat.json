@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:49:29+00:00",
+  "generated_at": "2026-12-12T11:07:58+00:00",
   "vendor": "red_hat",
   "count": 577,
   "items": [
@@ -13852,6 +13852,11 @@
         {
           "vendor": "red hat",
           "product": "red hat build of keycloak 26.0.6",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of keycloak",
           "versions": null
         },
         {
@@ -164154,12 +164159,19 @@
         },
         {
           "vendor": "red hat",
-          "product": "red hat build of apache camel 4.18.1 for spring boot 3.5.14",
-          "versions": null
+          "product": "red hat build of apache camel 3.33.1.redhat",
+          "versions": [
+            {
+              "version": "4.18.1.redhat-00020",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
         },
         {
           "vendor": "red hat",
-          "product": "red hat build of apache camel 4.18 for quarkus 3.33",
+          "product": "red hat build of apache camel 4.18.1 for spring boot 3.5.14",
           "versions": null
         },
         {

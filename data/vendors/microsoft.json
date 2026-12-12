@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:49:29+00:00",
+  "generated_at": "2026-12-12T11:07:58+00:00",
   "vendor": "microsoft",
   "count": 146,
   "items": [
@@ -26761,6 +26761,66 @@
       "affected": [
         {
           "vendor": "microsoft",
+          "product": "microsoft visual studio 2017 version 15.9",
+          "versions": [
+            {
+              "version": "15.9.0",
+              "lessThan": "15.9.87",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "microsoft visual studio 2019 version 16.11",
+          "versions": [
+            {
+              "version": "16.11.0",
+              "lessThan": "16.11.65",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "microsoft visual studio 2022 version 17.14",
+          "versions": [
+            {
+              "version": "17.14.0",
+              "lessThan": "17.14.47",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "microsoft visual studio 2026 version 18.11",
+          "versions": [
+            {
+              "version": "18.11.0",
+              "lessThan": "18.11.6",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "microsoft visual studio 2026 version 18.13",
+          "versions": [
+            {
+              "version": "18.0",
+              "lessThan": "18.13.1",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
           "product": "windows 10 version 1607",
           "versions": [
             {
@@ -26942,7 +27002,7 @@
       ],
       "watchlist_hit": false,
       "in_watchlist": false,
-      "in_patchthis": false,
+      "in_patchthis": true,
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [],
