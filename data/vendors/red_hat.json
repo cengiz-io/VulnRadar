@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:07:58+00:00",
+  "generated_at": "2026-12-13T02:51:41+00:00",
   "vendor": "red_hat",
   "count": 577,
   "items": [
@@ -36640,18 +36640,6 @@
         },
         {
           "vendor": "red hat",
-          "product": "red hat jboss enterprise application platform",
-          "versions": [
-            {
-              "version": "1.15.23.Final-redhat-00001",
-              "lessThan": "*",
-              "versionType": "rpm",
-              "status": "unaffected"
-            }
-          ]
-        },
-        {
-          "vendor": "red hat",
           "product": "red hat jboss enterprise application platform 7.1 eus for rhel 7",
           "versions": [
             {
@@ -36920,6 +36908,18 @@
           "versions": [
             {
               "version": "0:1.10.17-1.Final_redhat_00001.1.el7eap",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat jboss enterprise application platform 7.4.17",
+          "versions": [
+            {
+              "version": "1.15.23.Final-redhat-00001",
               "lessThan": "*",
               "versionType": "rpm",
               "status": "unaffected"
@@ -72096,7 +72096,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00271,
+      "probability_score": 0.00279,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -82705,11 +82705,6 @@
         {
           "vendor": "red hat",
           "product": "red hat enterprise linux 9",
-          "versions": null
-        },
-        {
-          "vendor": "red hat",
-          "product": "red hat openshift container platform 4",
           "versions": null
         },
         {
@@ -98805,7 +98800,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00248,
+      "probability_score": 0.00266,
       "nvd": {
         "cvss_v3_score": 6.3,
         "cvss_v3_severity": "MEDIUM",
@@ -108964,7 +108959,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.0068,
+      "probability_score": 0.00685,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -126774,7 +126769,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00712,
+      "probability_score": 0.00726,
       "nvd": {
         "cvss_v3_score": 3.7,
         "cvss_v3_severity": "LOW",
@@ -126987,7 +126982,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.0114,
+      "probability_score": 0.01163,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -150253,7 +150248,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00409,
+      "probability_score": 0.00403,
       "nvd": {
         "cvss_v3_score": 7.7,
         "cvss_v3_severity": "HIGH",
@@ -150812,7 +150807,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00709,
+      "probability_score": 0.00698,
       "nvd": {
         "cvss_v3_score": 5.3,
         "cvss_v3_severity": "MEDIUM",
@@ -150946,7 +150941,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00498,
+      "probability_score": 0.00491,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
