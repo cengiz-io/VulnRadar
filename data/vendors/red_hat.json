@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T17:32:04+00:00",
+  "generated_at": "2026-12-14T07:51:09+00:00",
   "vendor": "red_hat",
   "count": 577,
   "items": [
@@ -82705,6 +82705,11 @@
         {
           "vendor": "red hat",
           "product": "red hat enterprise linux 9",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat openshift container platform 4",
           "versions": null
         },
         {
