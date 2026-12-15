@@ -1,6 +1,6 @@
 # VulnRadar Report
 
-Generated: `2026-12-14T07:51:12+00:00`
+Generated: `2026-12-15T05:05:55+00:00`
 
 ## Executive Summary
 
@@ -38,8 +38,8 @@ Top critical items:
 
 ## Summary
 
-- Total items: **22653**
-- Watchlist hits: **21765**
+- Total items: **22651**
+- Watchlist hits: **21763**
 - CISA KEVs: **906**
 - Exploit Intel (PoC): **926**
 - Exploit Intel + Watchlist (CRITICAL): **38**
@@ -76,7 +76,7 @@ Top critical items:
 | [CVE-2026-99362](https://www.cve.org/CVERecord?id=CVE-2026-99362) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ |  |  | 0.048 | 9.8 | ✅ | In the Linux kernel, the following vulnerability has been resolved:  nfsd: preflight SEQUENCE replies before accepting a slot  nfsd4_sequence() narrows the rep… |
 | [CVE-2024-1061](https://www.cve.org/CVERecord?id=CVE-2024-1061) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ |  |  | 0.111 | 8.6 | ✅ | The 'HTML5 Video Player' WordPress Plugin, version < 2.5.25 is affected by an unauthenticated SQL injection vulnerability in the 'id' parameter in the  'get_vi… |
 | [CVE-2024-7340](https://www.cve.org/CVERecord?id=CVE-2024-7340) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ |  |  | 0.050 | 8.8 | ✅ | The Weave server API allows remote users to fetch files from a specific directory, but due to a lack of input validation, it is possible to traverse and leak a… |
-| [CVE-2025-12548](https://www.cve.org/CVERecord?id=CVE-2025-12548) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ |  |  | 0.013 | 9.0 | ✅ | A flaw was found in Eclipse Che che-machine-exec. This vulnerability allows unauthenticated remote arbitrary command execution and secret exfiltration (SSH key… |
+| [CVE-2025-12548](https://www.cve.org/CVERecord?id=CVE-2025-12548) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ |  |  | 0.014 | 9.0 | ✅ | A flaw was found in Eclipse Che che-machine-exec. This vulnerability allows unauthenticated remote arbitrary command execution and secret exfiltration (SSH key… |
 | [CVE-2026-43503](https://www.cve.org/CVERecord?id=CVE-2026-43503) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ |  |  | 0.020 | 8.8 | ✅ | In the Linux kernel, the following vulnerability has been resolved:  net: skbuff: propagate shared-frag marker through frag-transfer helpers  Two frag-transfer… |
 | [CVE-2024-3656](https://www.cve.org/CVERecord?id=CVE-2024-3656) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ |  |  | 0.029 | 8.1 | ✅ | A flaw was found in Keycloak. Certain endpoints in Keycloak's admin REST API allow low-privilege users to access administrative functionalities. This flaw allo… |
 | [CVE-2026-3888](https://www.cve.org/CVERecord?id=CVE-2026-3888) | CRITICAL (Active Exploit in Stack) | CRITICAL | ✅ |  |  | 0.015 | 7.8 | ✅ | Local privilege escalation in snapd on Linux allows local attackers to get root privilege by re-creating snap's private /tmp directory when systemd-tmpfiles is… |
@@ -199,8 +199,8 @@ Top critical items:
 | [CVE-2025-2747](https://www.cve.org/CVERecord?id=CVE-2025-2747) |  | KEV | ✅ | ✅ | 2025-11-10 | 0.958 | 9.8 |  | An authentication bypass vulnerability in Kentico Xperience allows authentication bypass via the Staging Sync Server component password handling for the server… |
 | [CVE-2024-47575](https://www.cve.org/CVERecord?id=CVE-2024-47575) |  | KEV | ✅ | ✅ | 2024-11-13 | 0.958 | 9.8 |  | A missing authentication for critical function in FortiManager 7.6.0, FortiManager 7.4.0 through 7.4.4, FortiManager 7.2.0 through 7.2.7, FortiManager 7.0.0 th… |
 | [CVE-2023-33246](https://www.cve.org/CVERecord?id=CVE-2023-33246) |  | KEV | ✅ | ✅ | 2023-09-27 | 0.956 | 9.8 |  | For RocketMQ versions 5.1.0 and below, under certain conditions, there is a risk of remote command execution.   Several components of RocketMQ, including NameS… |
+| [CVE-2025-26399](https://www.cve.org/CVERecord?id=CVE-2025-26399) |  | KEV | ✅ | ✅ | 2026-03-12 | 0.956 | 9.8 |  | SolarWinds Web Help Desk was found to be susceptible to an unauthenticated AjaxProxy deserialization remote code execution vulnerability that, if exploited, wo… |
 | [CVE-2023-46747](https://www.cve.org/CVERecord?id=CVE-2023-46747) |  | KEV | ✅ | ✅ | 2023-11-21 | 0.955 | 9.8 |  | Undisclosed requests may bypass configuration utility authentication, allowing an attacker with network access to the BIG-IP system through the management port… |
-| [CVE-2025-26399](https://www.cve.org/CVERecord?id=CVE-2025-26399) |  | KEV | ✅ | ✅ | 2026-03-12 | 0.955 | 9.8 |  | SolarWinds Web Help Desk was found to be susceptible to an unauthenticated AjaxProxy deserialization remote code execution vulnerability that, if exploited, wo… |
 | [CVE-2023-25717](https://www.cve.org/CVERecord?id=CVE-2023-25717) |  | KEV | ✅ | ✅ | 2023-06-02 | 0.954 | 9.8 |  | Ruckus Wireless Admin through 10.4 allows Remote Code Execution via an unauthenticated HTTP GET Request, as demonstrated by a /forms/doLogin?login_username=adm… |
 | [CVE-2024-53704](https://www.cve.org/CVERecord?id=CVE-2024-53704) |  | KEV | ✅ | ✅ | 2025-03-11 | 0.953 | 9.8 |  | An Improper Authentication vulnerability in the SSLVPN authentication mechanism allows a remote attacker to bypass authentication. |
 | [CVE-2024-8963](https://www.cve.org/CVERecord?id=CVE-2024-8963) |  | KEV | ✅ | ✅ | 2024-10-10 | 0.990 | 9.4 |  | Path Traversal in the Ivanti CSA before 4.6 Patch 519 allows a remote unauthenticated attacker to access restricted functionality. |
@@ -236,7 +236,7 @@ Top critical items:
 | [CVE-2025-37164](https://www.cve.org/CVERecord?id=CVE-2025-37164) |  | KEV | ✅ | ✅ | 2026-01-28 | 0.902 | 10.0 |  | A remote code execution issue exists in HPE OneView. |
 | [CVE-2025-22457](https://www.cve.org/CVERecord?id=CVE-2025-22457) |  | KEV | ✅ | ✅ | 2025-04-11 | 1.000 | 9.0 |  | A stack-based buffer overflow in Ivanti Connect Secure before version 22.7R2.6, Ivanti Policy Secure before version 22.7R1.4, and Ivanti ZTA Gateways before ve… |
 | [CVE-2025-0282](https://www.cve.org/CVERecord?id=CVE-2025-0282) |  | KEV | ✅ | ✅ | 2025-01-15 | 1.000 | 9.0 |  | A stack-based buffer overflow in Ivanti Connect Secure before version 22.7R2.5, Ivanti Policy Secure before version 22.7R1.2, and Ivanti Neurons for ZTA gatewa… |
-| [CVE-2024-11680](https://www.cve.org/CVERecord?id=CVE-2024-11680) |  | KEV | ✅ | ✅ | 2024-12-24 | 0.918 | 9.8 |  | ProjectSend versions prior to r1720 are affected by an improper authentication vulnerability. Remote, unauthenticated attackers can exploit this flaw by sendin… |
+| [CVE-2024-11680](https://www.cve.org/CVERecord?id=CVE-2024-11680) |  | KEV | ✅ | ✅ | 2024-12-24 | 0.919 | 9.8 |  | ProjectSend versions prior to r1720 are affected by an improper authentication vulnerability. Remote, unauthenticated attackers can exploit this flaw by sendin… |
 | [CVE-2023-48788](https://www.cve.org/CVERecord?id=CVE-2023-48788) |  | KEV | ✅ | ✅ | 2024-04-15 | 0.968 | 9.3 |  | A improper neutralization of special elements used in an sql command ('sql injection') in Fortinet FortiClientEMS version 7.2.0 through 7.2.2, FortiClientEMS 7… |
 | [CVE-2025-48703](https://www.cve.org/CVERecord?id=CVE-2025-48703) |  | KEV | ✅ | ✅ | 2025-11-25 | 0.997 | 9.0 |  | CWP (aka Control Web Panel or CentOS Web Panel) before 0.9.8.1205 allows unauthenticated remote code execution via shell metacharacters in the t_total paramete… |
 | [CVE-2022-26258](https://www.cve.org/CVERecord?id=CVE-2022-26258) |  | KEV | ✅ | ✅ | 2022-09-29 | 0.916 | 9.8 |  | D-Link DIR-820L 1.05B03 was discovered to contain remote command execution (RCE) vulnerability via HTTP POST to get set ccp. |
@@ -253,6 +253,19 @@ Top critical items:
 
 | Date | CVE | Status |
 |------|-----|--------|
+| Dec 14 | [CVE-2026-124547](https://www.cve.org/CVERecord?id=CVE-2026-124547) | 🆕 New |
+| Dec 14 | [CVE-2026-124548](https://www.cve.org/CVERecord?id=CVE-2026-124548) | 🆕 New |
+| Dec 14 | [CVE-2026-129847](https://www.cve.org/CVERecord?id=CVE-2026-129847) | 🆕 New |
+| Dec 14 | [CVE-2026-129848](https://www.cve.org/CVERecord?id=CVE-2026-129848) | 🆕 New |
+| Dec 14 | [CVE-2026-129849](https://www.cve.org/CVERecord?id=CVE-2026-129849) | 🆕 New |
+| Dec 14 | [CVE-2026-149260](https://www.cve.org/CVERecord?id=CVE-2026-149260) | 🆕 New |
+| Dec 14 | [CVE-2026-149261](https://www.cve.org/CVERecord?id=CVE-2026-149261) | 🆕 New |
+| Dec 14 | [CVE-2026-149263](https://www.cve.org/CVERecord?id=CVE-2026-149263) | 🆕 New |
+| Dec 14 | [CVE-2026-149264](https://www.cve.org/CVERecord?id=CVE-2026-149264) | 🆕 New |
+| Dec 14 | [CVE-2026-149265](https://www.cve.org/CVERecord?id=CVE-2026-149265) | 🆕 New |
+| Dec 14 | [CVE-2026-149266](https://www.cve.org/CVERecord?id=CVE-2026-149266) | 🆕 New |
+| Dec 14 | [CVE-2026-149267](https://www.cve.org/CVERecord?id=CVE-2026-149267) | 🆕 New |
+| Dec 14 | [CVE-2026-151084](https://www.cve.org/CVERecord?id=CVE-2026-151084) | 🆕 New |
 | Dec 13 | [CVE-2026-8246](https://www.cve.org/CVERecord?id=CVE-2026-8246) | 🆕 New |
 | Dec 12 | [CVE-2026-149992](https://www.cve.org/CVERecord?id=CVE-2026-149992) | 🆕 New |
 | Dec 12 | [CVE-2026-140097](https://www.cve.org/CVERecord?id=CVE-2026-140097) | 🔴 In CISA KEV |
@@ -290,17 +303,4 @@ Top critical items:
 | Dec 10 | [CVE-2026-87056](https://www.cve.org/CVERecord?id=CVE-2026-87056) | 🆕 New |
 | Dec 10 | [CVE-2026-87057](https://www.cve.org/CVERecord?id=CVE-2026-87057) | 🆕 New |
 | Dec 10 | [CVE-2026-87058](https://www.cve.org/CVERecord?id=CVE-2026-87058) | 🆕 New |
-| Dec 10 | [CVE-2026-87059](https://www.cve.org/CVERecord?id=CVE-2026-87059) | 🆕 New |
-| Dec 10 | [CVE-2026-87060](https://www.cve.org/CVERecord?id=CVE-2026-87060) | 🆕 New |
-| Dec 10 | [CVE-2026-87061](https://www.cve.org/CVERecord?id=CVE-2026-87061) | 🆕 New |
-| Dec 10 | [CVE-2026-87062](https://www.cve.org/CVERecord?id=CVE-2026-87062) | 🆕 New |
-| Dec 10 | [CVE-2026-87063](https://www.cve.org/CVERecord?id=CVE-2026-87063) | 🆕 New |
-| Dec 10 | [CVE-2026-87064](https://www.cve.org/CVERecord?id=CVE-2026-87064) | 🆕 New |
-| Dec 10 | [CVE-2026-87065](https://www.cve.org/CVERecord?id=CVE-2026-87065) | 🆕 New |
-| Dec 10 | [CVE-2026-92218](https://www.cve.org/CVERecord?id=CVE-2026-92218) | 🆕 New |
-| Dec 10 | [CVE-2026-23871](https://www.cve.org/CVERecord?id=CVE-2026-23871) | 🔴 In CISA KEV |
-| Dec 09 | [CVE-2026-123771](https://www.cve.org/CVERecord?id=CVE-2026-123771) | 🆕 New |
-| Dec 09 | [CVE-2026-144506](https://www.cve.org/CVERecord?id=CVE-2026-144506) | 🆕 New |
-| Dec 09 | [CVE-2026-144507](https://www.cve.org/CVERecord?id=CVE-2026-144507) | 🆕 New |
-| Dec 09 | [CVE-2026-144508](https://www.cve.org/CVERecord?id=CVE-2026-144508) | 🆕 New |
-| ... | | _and 359 more_ |
+| ... | | _and 370 more_ |
