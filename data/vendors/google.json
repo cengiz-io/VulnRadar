@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T12:22:12+00:00",
+  "generated_at": "2026-12-16T21:49:21+00:00",
   "vendor": "google",
-  "count": 51,
+  "count": 52,
   "items": [
     {
       "cve_id": "CVE-2022-0609",
@@ -1208,6 +1208,57 @@
       }
     },
     {
+      "cve_id": "CVE-2024-3157",
+      "description": "Out of bounds memory access in Compositing in Google Chrome prior to 123.0.6312.122 allowed a remote attacker who had compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. (Chromium security severity: High)",
+      "cvss_score": 9.6,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "google",
+          "product": "chrome",
+          "versions": [
+            {
+              "version": "123.0.6312.122",
+              "status": "affected",
+              "lessThan": "123.0.6312.122",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.00857,
+      "kev": {
+        "cveID": "CVE-2024-3157",
+        "vendorProject": "Google",
+        "product": "Chromium",
+        "vulnerabilityName": "Google Chromium Out-of-Bounds Write Vulnerability",
+        "dateAdded": "2026-12-16",
+        "shortDescription": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-30",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.6,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-787"
+        ],
+        "cpe_count": 4,
+        "reference_count": 10
+      }
+    },
+    {
       "cve_id": "CVE-2024-43093",
       "description": "In shouldHideDocument of ExternalStorageProvider.java, there is a possible bypass of a file path filter designed to prevent access to sensitive directories due to  incorrect unicode normalization. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is needed for exploitation.",
       "cvss_score": 7.3,
@@ -1248,7 +1299,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.00709,
+      "probability_score": 0.00715,
       "kev": {
         "cveID": "CVE-2024-43093",
         "vendorProject": "Android",
@@ -2321,7 +2372,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.068,
+      "probability_score": 0.06834,
       "kev": {
         "cveID": "CVE-2026-125350",
         "vendorProject": "Google",
