@@ -1,6 +1,6 @@
 # VulnRadar Report
 
-Generated: `2026-12-16T01:08:22+00:00`
+Generated: `2026-12-16T12:22:14+00:00`
 
 ## Executive Summary
 
@@ -253,6 +253,27 @@ Top critical items:
 
 | Date | CVE | Status |
 |------|-----|--------|
+| Dec 16 | [CVE-2026-119252](https://www.cve.org/CVERecord?id=CVE-2026-119252) | 🆕 New |
+| Dec 16 | [CVE-2026-149851](https://www.cve.org/CVERecord?id=CVE-2026-149851) | 🆕 New |
+| Dec 16 | [CVE-2026-149852](https://www.cve.org/CVERecord?id=CVE-2026-149852) | 🆕 New |
+| Dec 16 | [CVE-2026-149853](https://www.cve.org/CVERecord?id=CVE-2026-149853) | 🆕 New |
+| Dec 16 | [CVE-2026-149854](https://www.cve.org/CVERecord?id=CVE-2026-149854) | 🆕 New |
+| Dec 16 | [CVE-2026-149855](https://www.cve.org/CVERecord?id=CVE-2026-149855) | 🆕 New |
+| Dec 16 | [CVE-2026-149856](https://www.cve.org/CVERecord?id=CVE-2026-149856) | 🆕 New |
+| Dec 16 | [CVE-2026-149857](https://www.cve.org/CVERecord?id=CVE-2026-149857) | 🆕 New |
+| Dec 16 | [CVE-2026-149858](https://www.cve.org/CVERecord?id=CVE-2026-149858) | 🆕 New |
+| Dec 16 | [CVE-2026-149859](https://www.cve.org/CVERecord?id=CVE-2026-149859) | 🆕 New |
+| Dec 16 | [CVE-2026-149860](https://www.cve.org/CVERecord?id=CVE-2026-149860) | 🆕 New |
+| Dec 16 | [CVE-2026-149861](https://www.cve.org/CVERecord?id=CVE-2026-149861) | 🆕 New |
+| Dec 16 | [CVE-2026-149862](https://www.cve.org/CVERecord?id=CVE-2026-149862) | 🆕 New |
+| Dec 16 | [CVE-2026-149863](https://www.cve.org/CVERecord?id=CVE-2026-149863) | 🆕 New |
+| Dec 16 | [CVE-2026-149864](https://www.cve.org/CVERecord?id=CVE-2026-149864) | 🆕 New |
+| Dec 16 | [CVE-2026-149865](https://www.cve.org/CVERecord?id=CVE-2026-149865) | 🆕 New |
+| Dec 16 | [CVE-2026-149919](https://www.cve.org/CVERecord?id=CVE-2026-149919) | 🆕 New |
+| Dec 16 | [CVE-2026-151076](https://www.cve.org/CVERecord?id=CVE-2026-151076) | 🆕 New |
+| Dec 16 | [CVE-2026-151776](https://www.cve.org/CVERecord?id=CVE-2026-151776) | 🆕 New |
+| Dec 16 | [CVE-2026-123903](https://www.cve.org/CVERecord?id=CVE-2026-123903) | 🔴 In CISA KEV |
+| Dec 16 | [CVE-2026-142119](https://www.cve.org/CVERecord?id=CVE-2026-142119) | 🔴 In CISA KEV |
 | Dec 15 | [CVE-2026-139841](https://www.cve.org/CVERecord?id=CVE-2026-139841) | 🆕 New |
 | Dec 15 | [CVE-2026-139842](https://www.cve.org/CVERecord?id=CVE-2026-139842) | 🆕 New |
 | Dec 15 | [CVE-2026-139843](https://www.cve.org/CVERecord?id=CVE-2026-139843) | 🆕 New |
@@ -282,25 +303,4 @@ Top critical items:
 | Dec 11 | [CVE-2026-145923](https://www.cve.org/CVERecord?id=CVE-2026-145923) | 🆕 New |
 | Dec 11 | [CVE-2026-145924](https://www.cve.org/CVERecord?id=CVE-2026-145924) | 🆕 New |
 | Dec 11 | [CVE-2026-145925](https://www.cve.org/CVERecord?id=CVE-2026-145925) | 🆕 New |
-| Dec 11 | [CVE-2026-145926](https://www.cve.org/CVERecord?id=CVE-2026-145926) | 🆕 New |
-| Dec 11 | [CVE-2026-145927](https://www.cve.org/CVERecord?id=CVE-2026-145927) | 🆕 New |
-| Dec 11 | [CVE-2026-145928](https://www.cve.org/CVERecord?id=CVE-2026-145928) | 🆕 New |
-| Dec 11 | [CVE-2026-105519](https://www.cve.org/CVERecord?id=CVE-2026-105519) | 🔴 In CISA KEV |
-| Dec 10 | [CVE-2026-144435](https://www.cve.org/CVERecord?id=CVE-2026-144435) | 🔴 In CISA KEV |
-| Dec 10 | [CVE-2026-145717](https://www.cve.org/CVERecord?id=CVE-2026-145717) | 🔴 In CISA KEV |
-| Dec 10 | [CVE-2026-131530](https://www.cve.org/CVERecord?id=CVE-2026-131530) | 🔴 In CISA KEV |
-| Dec 10 | [CVE-2026-123098](https://www.cve.org/CVERecord?id=CVE-2026-123098) | 🆕 New |
-| Dec 10 | [CVE-2026-145688](https://www.cve.org/CVERecord?id=CVE-2026-145688) | 🆕 New |
-| Dec 10 | [CVE-2026-145689](https://www.cve.org/CVERecord?id=CVE-2026-145689) | 🆕 New |
-| Dec 10 | [CVE-2026-147192](https://www.cve.org/CVERecord?id=CVE-2026-147192) | 🆕 New |
-| Dec 10 | [CVE-2026-147373](https://www.cve.org/CVERecord?id=CVE-2026-147373) | 🆕 New |
-| Dec 10 | [CVE-2026-147787](https://www.cve.org/CVERecord?id=CVE-2026-147787) | 🆕 New |
-| Dec 10 | [CVE-2026-147788](https://www.cve.org/CVERecord?id=CVE-2026-147788) | 🆕 New |
-| Dec 10 | [CVE-2026-148636](https://www.cve.org/CVERecord?id=CVE-2026-148636) | 🆕 New |
-| Dec 10 | [CVE-2026-19496](https://www.cve.org/CVERecord?id=CVE-2026-19496) | 🆕 New |
-| Dec 10 | [CVE-2026-76594](https://www.cve.org/CVERecord?id=CVE-2026-76594) | 🆕 New |
-| Dec 10 | [CVE-2026-87049](https://www.cve.org/CVERecord?id=CVE-2026-87049) | 🆕 New |
-| Dec 10 | [CVE-2026-87050](https://www.cve.org/CVERecord?id=CVE-2026-87050) | 🆕 New |
-| Dec 10 | [CVE-2026-87051](https://www.cve.org/CVERecord?id=CVE-2026-87051) | 🆕 New |
-| Dec 10 | [CVE-2026-87052](https://www.cve.org/CVERecord?id=CVE-2026-87052) | 🆕 New |
-| ... | | _and 25 more_ |
+| ... | | _and 37 more_ |
