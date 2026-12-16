@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T05:05:52+00:00",
+  "generated_at": "2026-12-16T01:08:20+00:00",
   "vendor": "linux",
   "count": 20412,
   "items": [
@@ -554,7 +554,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00354,
+      "probability_score": 0.00362,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -2423,7 +2423,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00268,
+      "probability_score": 0.00271,
       "nvd": {
         "cvss_v3_score": 3.3,
         "cvss_v3_severity": "LOW",
@@ -2465,7 +2465,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00345,
+      "probability_score": 0.00349,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -2507,7 +2507,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.0037,
+      "probability_score": 0.00375,
       "nvd": {
         "cvss_v3_score": 3.3,
         "cvss_v3_severity": "LOW",
@@ -2590,7 +2590,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.0034,
+      "probability_score": 0.00344,
       "nvd": {
         "cvss_v3_score": 3.3,
         "cvss_v3_severity": "LOW",
@@ -2631,7 +2631,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00435,
+      "probability_score": 0.0044,
       "nvd": {
         "cvss_v3_score": 7.0,
         "cvss_v3_severity": "HIGH",
@@ -2673,7 +2673,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00359,
+      "probability_score": 0.00363,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -2715,7 +2715,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00288,
+      "probability_score": 0.00291,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -2756,7 +2756,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.01205,
+      "probability_score": 0.01286,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -2839,7 +2839,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.01123,
+      "probability_score": 0.01198,
       "nvd": {
         "cvss_v3_score": 4.3,
         "cvss_v3_severity": "MEDIUM",
@@ -2881,7 +2881,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.01129,
+      "probability_score": 0.01142,
       "nvd": {
         "cvss_v3_score": 7.0,
         "cvss_v3_severity": "HIGH",
@@ -52499,7 +52499,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00262,
+      "probability_score": 0.00264,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -227283,7 +227283,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304,
+      "probability_score": 0.00307,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -235295,7 +235295,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304,
+      "probability_score": 0.00307,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -240649,7 +240649,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00253,
+      "probability_score": 0.00255,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -249529,7 +249529,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.02399,
+      "probability_score": 0.02419,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -251270,7 +251270,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00407,
+      "probability_score": 0.00398,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -263608,7 +263608,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00237,
+      "probability_score": 0.00239,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -439653,7 +439653,7 @@
         "vendor:linux"
       ],
       "active_threat": true,
-      "probability_score": 0.23926,
+      "probability_score": 0.28455,
       "kev": {
         "cveID": "CVE-2024-1086",
         "vendorProject": "Linux",
@@ -464735,7 +464735,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00238,
+      "probability_score": 0.00235,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -561117,7 +561117,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00762,
+      "probability_score": 0.01013,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -617527,7 +617527,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00237,
+      "probability_score": 0.00235,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -620775,7 +620775,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.0027,
+      "probability_score": 0.00272,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -635420,7 +635420,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00219,
+      "probability_score": 0.00221,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -691753,7 +691753,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00535,
+      "probability_score": 0.00539,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -705304,7 +705304,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00168,
+      "probability_score": 0.00198,
       "nvd": {
         "cvss_v3_score": 4.7,
         "cvss_v3_severity": "MEDIUM",
@@ -723841,7 +723841,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00177,
+      "probability_score": 0.00208,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -770375,7 +770375,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00224,
+      "probability_score": 0.00229,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -784479,7 +784479,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274,
+      "probability_score": 0.00277,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -785794,7 +785794,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00208,
+      "probability_score": 0.0021,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -786833,7 +786833,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00258,
+      "probability_score": 0.0026,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -791480,7 +791480,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00188,
+      "probability_score": 0.0019,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -792194,7 +792194,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00216,
+      "probability_score": 0.00218,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -793207,7 +793207,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00223,
+      "probability_score": 0.00225,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -795745,7 +795745,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00139,
+      "probability_score": 0.00147,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -805587,7 +805587,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00205,
+      "probability_score": 0.00207,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -806713,7 +806713,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00395,
+      "probability_score": 0.00399,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -812999,7 +812999,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00252,
+      "probability_score": 0.00255,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -819685,7 +819685,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00209,
+      "probability_score": 0.00211,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -825084,7 +825084,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00244,
+      "probability_score": 0.00246,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -831729,7 +831729,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00241,
+      "probability_score": 0.00243,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -842745,7 +842745,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.69628,
+      "probability_score": 0.70825,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -843641,7 +843641,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00222,
+      "probability_score": 0.00229,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -844480,7 +844480,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00202,
+      "probability_score": 0.00209,
       "nvd": {
         "cvss_v3_score": 4.7,
         "cvss_v3_severity": "MEDIUM",
@@ -848409,7 +848409,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00218,
+      "probability_score": 0.00225,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -859325,7 +859325,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00242,
+      "probability_score": 0.00244,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -916559,7 +916559,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.0027,
+      "probability_score": 0.00271,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -921256,7 +921256,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00236,
+      "probability_score": 0.00238,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -928825,7 +928825,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304,
+      "probability_score": 0.00317,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -928926,7 +928926,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00208,
+      "probability_score": 0.00217,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -946263,7 +946263,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00199,
+      "probability_score": 0.00204,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -954998,7 +954998,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00285,
+      "probability_score": 0.00306,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -960055,7 +960055,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00285,
+      "probability_score": 0.00454,
       "nvd": {
         "cvss_v3_score": 4.7,
         "cvss_v3_severity": "MEDIUM",
@@ -987399,7 +987399,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00222,
+      "probability_score": 0.00224,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -992146,7 +992146,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00166,
+      "probability_score": 0.00167,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -993355,7 +993355,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00207,
+      "probability_score": 0.00208,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -993745,7 +993745,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00207,
+      "probability_score": 0.00208,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -998843,7 +998843,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00207,
+      "probability_score": 0.00208,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -998926,7 +998926,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00207,
+      "probability_score": 0.00208,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1000032,7 +1000032,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00104,
+      "probability_score": 0.0011,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1000133,7 +1000133,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00157,
+      "probability_score": 0.00167,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1003247,7 +1003247,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00195,
+      "probability_score": 0.00196,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1006208,7 +1006208,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00415,
+      "probability_score": 0.00418,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1007938,7 +1007938,7 @@
         "vendor:linux"
       ],
       "active_threat": true,
-      "probability_score": 0.01289,
+      "probability_score": 0.01597,
       "kev": {
         "cveID": "CVE-2025-39964",
         "vendorProject": "Linux",
@@ -1008143,7 +1008143,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00115,
+      "probability_score": 0.0012,
       "nvd": {
         "cvss_v3_score": 7.0,
         "cvss_v3_severity": "HIGH",
@@ -1008353,7 +1008353,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00175,
+      "probability_score": 0.00182,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1008502,7 +1008502,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.0015,
+      "probability_score": 0.00156,
       "nvd": {
         "cvss_v3_score": 7.3,
         "cvss_v3_severity": "HIGH",
@@ -1008667,7 +1008667,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00158,
+      "probability_score": 0.00164,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -1008814,7 +1008814,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00158,
+      "probability_score": 0.00164,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -1008961,7 +1008961,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00158,
+      "probability_score": 0.00164,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -1009108,7 +1009108,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00158,
+      "probability_score": 0.00164,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -1009255,7 +1009255,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00158,
+      "probability_score": 0.00164,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -1009452,7 +1009452,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00467,
+      "probability_score": 0.00486,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -1009638,7 +1009638,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00159,
+      "probability_score": 0.00166,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1009749,7 +1009749,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00159,
+      "probability_score": 0.00166,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1009959,7 +1009959,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00242,
+      "probability_score": 0.00252,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1010058,7 +1010058,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00153,
+      "probability_score": 0.00159,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1010169,7 +1010169,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00282,
+      "probability_score": 0.00293,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -1010331,7 +1010331,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00197,
+      "probability_score": 0.00205,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1010478,7 +1010478,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.0018,
+      "probability_score": 0.00188,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1010625,7 +1010625,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00177,
+      "probability_score": 0.00184,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1010772,7 +1010772,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.0018,
+      "probability_score": 0.00188,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1010895,7 +1010895,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.0018,
+      "probability_score": 0.00188,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1011130,7 +1011130,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00198,
+      "probability_score": 0.00206,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1011235,7 +1011235,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00201,
+      "probability_score": 0.00209,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1011334,7 +1011334,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00199,
+      "probability_score": 0.00207,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1011493,7 +1011493,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.0016,
+      "probability_score": 0.00167,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1011652,7 +1011652,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00159,
+      "probability_score": 0.00165,
       "nvd": {
         "cvss_v3_score": 7.3,
         "cvss_v3_severity": "HIGH",
@@ -1011811,7 +1011811,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00231,
+      "probability_score": 0.00241,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1011970,7 +1011970,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00233,
+      "probability_score": 0.00243,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1012104,7 +1012104,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00211,
+      "probability_score": 0.0022,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1012263,7 +1012263,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00177,
+      "probability_score": 0.00184,
       "nvd": {
         "cvss_v3_score": 7.1,
         "cvss_v3_severity": "HIGH",
@@ -1012356,7 +1012356,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00197,
+      "probability_score": 0.00205,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1012455,7 +1012455,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00268,
+      "probability_score": 0.00279,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -1012788,7 +1012788,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00259,
+      "probability_score": 0.00262,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1019809,7 +1019809,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00236,
+      "probability_score": 0.00238,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1025504,7 +1025504,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00236,
+      "probability_score": 0.00238,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1037835,7 +1037835,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00211,
+      "probability_score": 0.00259,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1045461,7 +1045461,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00236,
+      "probability_score": 0.00238,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1051029,7 +1051029,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00259,
+      "probability_score": 0.00262,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1056633,7 +1056633,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00236,
+      "probability_score": 0.00238,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1057356,7 +1057356,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00239,
+      "probability_score": 0.00241,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1058109,7 +1058109,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00239,
+      "probability_score": 0.00241,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1060224,7 +1060224,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00228,
+      "probability_score": 0.0023,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1060823,7 +1060823,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00228,
+      "probability_score": 0.0023,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1062630,7 +1062630,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00228,
+      "probability_score": 0.0023,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1066666,7 +1066666,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00224,
+      "probability_score": 0.00226,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1068188,7 +1068188,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00236,
+      "probability_score": 0.00238,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1068941,7 +1068941,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00225,
+      "probability_score": 0.00227,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1069028,7 +1069028,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.0023,
+      "probability_score": 0.00232,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1073756,7 +1073756,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00664,
+      "probability_score": 0.0067,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -1077790,7 +1077790,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00182,
+      "probability_score": 0.00218,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1079963,7 +1079963,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00234,
+      "probability_score": 0.00236,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1092927,7 +1092927,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00147,
+      "probability_score": 0.00157,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1093002,7 +1093002,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00128,
+      "probability_score": 0.00137,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1093161,7 +1093161,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00135,
+      "probability_score": 0.00145,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1093299,7 +1093299,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00147,
+      "probability_score": 0.00157,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1093374,7 +1093374,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00128,
+      "probability_score": 0.00137,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1093484,7 +1093484,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00189,
+      "probability_score": 0.00203,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1093621,7 +1093621,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00147,
+      "probability_score": 0.00158,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1093734,7 +1093734,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00226,
+      "probability_score": 0.00242,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1093811,7 +1093811,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00143,
+      "probability_score": 0.00153,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1093948,7 +1093948,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00105,
+      "probability_score": 0.00113,
       "nvd": {
         "cvss_v3_score": 4.7,
         "cvss_v3_severity": "MEDIUM",
@@ -1094086,7 +1094086,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00187,
+      "probability_score": 0.002,
       "nvd": {
         "cvss_v3_score": 7.1,
         "cvss_v3_severity": "HIGH",
@@ -1094224,7 +1094224,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00178,
+      "probability_score": 0.00191,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1094362,7 +1094362,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00178,
+      "probability_score": 0.00191,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1094440,7 +1094440,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00128,
+      "probability_score": 0.00137,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1094577,7 +1094577,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00458,
+      "probability_score": 0.00491,
       "nvd": {
         "cvss_v3_score": 7.1,
         "cvss_v3_severity": "HIGH",
@@ -1094666,7 +1094666,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.0011,
+      "probability_score": 0.00118,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1094803,7 +1094803,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00174,
+      "probability_score": 0.00186,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1094933,7 +1094933,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00147,
+      "probability_score": 0.00157,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1095090,7 +1095090,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00562,
+      "probability_score": 0.00602,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1095294,7 +1095294,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00147,
+      "probability_score": 0.00158,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1095393,7 +1095393,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00216,
+      "probability_score": 0.00232,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1095562,7 +1095562,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00171,
+      "probability_score": 0.00184,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1095637,7 +1095637,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00163,
+      "probability_score": 0.00175,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1095774,7 +1095774,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00164,
+      "probability_score": 0.00175,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1095916,7 +1095916,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00265,
+      "probability_score": 0.00284,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1096054,7 +1096054,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.0023,
+      "probability_score": 0.00246,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1096131,7 +1096131,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00309,
+      "probability_score": 0.00331,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1096232,7 +1096232,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00135,
+      "probability_score": 0.00145,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1096343,7 +1096343,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00152,
+      "probability_score": 0.00163,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1096481,7 +1096481,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00399,
+      "probability_score": 0.00427,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1096606,7 +1096606,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00219,
+      "probability_score": 0.00235,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1096731,7 +1096731,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00184,
+      "probability_score": 0.00197,
       "nvd": {
         "cvss_v3_score": 7.1,
         "cvss_v3_severity": "HIGH",
@@ -1096820,7 +1096820,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00134,
+      "probability_score": 0.00143,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1096913,7 +1096913,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00175,
+      "probability_score": 0.00188,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1097050,7 +1097050,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00139,
+      "probability_score": 0.00149,
       "nvd": {
         "cvss_v3_score": 7.1,
         "cvss_v3_severity": "HIGH",
@@ -1097187,7 +1097187,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00189,
+      "probability_score": 0.00202,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1097300,7 +1097300,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00135,
+      "probability_score": 0.00145,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1097377,7 +1097377,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00119,
+      "probability_score": 0.00127,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1097503,7 +1097503,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00186,
+      "probability_score": 0.00199,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1097619,7 +1097619,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00178,
+      "probability_score": 0.0019,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1097700,7 +1097700,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00135,
+      "probability_score": 0.00145,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1097799,7 +1097799,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00142,
+      "probability_score": 0.00153,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1097941,7 +1097941,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00135,
+      "probability_score": 0.00145,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1108291,7 +1108291,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00132,
+      "probability_score": 0.00159,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1109396,7 +1109396,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00122,
+      "probability_score": 0.00147,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1264429,7 +1264429,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00201,
+      "probability_score": 0.00206,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1269965,7 +1269965,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00353,
+      "probability_score": 0.00363,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1270575,7 +1270575,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00334,
+      "probability_score": 0.00349,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1271184,7 +1271184,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00365,
+      "probability_score": 0.00375,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1271423,7 +1271423,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00365,
+      "probability_score": 0.00375,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1272311,7 +1272311,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274,
+      "probability_score": 0.00296,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1274247,7 +1274247,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00319,
+      "probability_score": 0.0032,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1274376,7 +1274376,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00353,
+      "probability_score": 0.00363,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1275234,7 +1275234,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00349,
+      "probability_score": 0.00366,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1277477,7 +1277477,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00349,
+      "probability_score": 0.00363,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1282091,7 +1282091,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00567,
+      "probability_score": 0.00609,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
@@ -1285021,7 +1285021,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00574,
+      "probability_score": 0.00594,
       "nvd": {
         "cvss_v3_score": 8.2,
         "cvss_v3_severity": "HIGH",
@@ -1285144,7 +1285144,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00181,
+      "probability_score": 0.00182,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1285894,7 +1285894,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00213,
+      "probability_score": 0.00216,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1288645,7 +1288645,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00156,
+      "probability_score": 0.00173,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1288768,7 +1288768,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.005,
+      "probability_score": 0.00702,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -1289422,7 +1289422,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.0019,
+      "probability_score": 0.00201,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1290105,7 +1290105,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00168,
+      "probability_score": 0.00173,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1290192,7 +1290192,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00156,
+      "probability_score": 0.00166,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1290573,7 +1290573,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00181,
+      "probability_score": 0.00182,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1290954,7 +1290954,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00156,
+      "probability_score": 0.00168,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1291065,7 +1291065,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00156,
+      "probability_score": 0.00168,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1291176,7 +1291176,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00166,
+      "probability_score": 0.00168,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1291374,7 +1291374,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00181,
+      "probability_score": 0.00182,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1291859,7 +1291859,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00156,
+      "probability_score": 0.00168,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1293076,7 +1293076,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00161,
+      "probability_score": 0.00164,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1293262,7 +1293262,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00166,
+      "probability_score": 0.00168,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1293460,7 +1293460,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00166,
+      "probability_score": 0.00168,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1293769,7 +1293769,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00499,
+      "probability_score": 0.00516,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
@@ -1293880,7 +1293880,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00527,
+      "probability_score": 0.00545,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -1293991,7 +1293991,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00166,
+      "probability_score": 0.00168,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1294324,7 +1294324,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00168,
+      "probability_score": 0.00173,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1294848,7 +1294848,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00527,
+      "probability_score": 0.00545,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -1294993,7 +1294993,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00168,
+      "probability_score": 0.00173,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1295127,7 +1295127,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00166,
+      "probability_score": 0.00173,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1295436,7 +1295436,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00166,
+      "probability_score": 0.00168,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1295559,7 +1295559,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00166,
+      "probability_score": 0.00173,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1295907,7 +1295907,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00156,
+      "probability_score": 0.00168,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1296006,7 +1296006,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00166,
+      "probability_score": 0.00168,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1297096,7 +1297096,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00156,
+      "probability_score": 0.00173,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1298264,7 +1298264,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00174,
+      "probability_score": 0.00176,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1298387,7 +1298387,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00182,
+      "probability_score": 0.00187,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1298678,7 +1298678,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00183,
+      "probability_score": 0.00188,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1299341,7 +1299341,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00168,
+      "probability_score": 0.00173,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1299622,7 +1299622,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00156,
+      "probability_score": 0.00173,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1300618,7 +1300618,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00238,
+      "probability_score": 0.00248,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1300840,7 +1300840,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00198,
+      "probability_score": 0.00206,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1300963,7 +1300963,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00453,
+      "probability_score": 0.00609,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
@@ -1301209,7 +1301209,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.0019,
+      "probability_score": 0.00206,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1301455,7 +1301455,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00156,
+      "probability_score": 0.00173,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1301776,7 +1301776,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00166,
+      "probability_score": 0.00173,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1302295,7 +1302295,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293,
+      "probability_score": 0.00304,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1302637,7 +1302637,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274,
+      "probability_score": 0.00293,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1302777,7 +1302777,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00296,
+      "probability_score": 0.00304,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1302900,7 +1302900,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00296,
+      "probability_score": 0.00304,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1303269,7 +1303269,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00183,
+      "probability_score": 0.00203,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1303392,7 +1303392,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274,
+      "probability_score": 0.00304,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1303785,7 +1303785,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00296,
+      "probability_score": 0.00304,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1303908,7 +1303908,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00217,
+      "probability_score": 0.00241,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1304154,7 +1304154,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00296,
+      "probability_score": 0.00304,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1304685,7 +1304685,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274,
+      "probability_score": 0.00296,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1304784,7 +1304784,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274,
+      "probability_score": 0.00296,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1305423,7 +1305423,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00315,
+      "probability_score": 0.00318,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1305574,7 +1305574,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00311,
+      "probability_score": 0.00319,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1306193,7 +1306193,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00353,
+      "probability_score": 0.00363,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1306316,7 +1306316,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00296,
+      "probability_score": 0.00304,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1306565,7 +1306565,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274,
+      "probability_score": 0.00296,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1306799,7 +1306799,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293,
+      "probability_score": 0.00304,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1306922,7 +1306922,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293,
+      "probability_score": 0.00304,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1307180,7 +1307180,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293,
+      "probability_score": 0.00304,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1307426,7 +1307426,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293,
+      "probability_score": 0.00304,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1307672,7 +1307672,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00325,
+      "probability_score": 0.00334,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1308323,7 +1308323,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274,
+      "probability_score": 0.00304,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1308974,7 +1308974,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274,
+      "probability_score": 0.00304,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1309391,7 +1309391,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00296,
+      "probability_score": 0.00304,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1309514,7 +1309514,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00296,
+      "probability_score": 0.00304,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1309613,7 +1309613,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00334,
+      "probability_score": 0.00353,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1309771,7 +1309771,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00368,
+      "probability_score": 0.00379,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1311301,7 +1311301,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00303,
+      "probability_score": 0.00306,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1311942,7 +1311942,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00255,
+      "probability_score": 0.00273,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1312152,7 +1312152,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00288,
+      "probability_score": 0.00296,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1312569,7 +1312569,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00267,
+      "probability_score": 0.00285,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1321736,7 +1321736,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00199,
+      "probability_score": 0.00221,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1321859,7 +1321859,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00153,
+      "probability_score": 0.00159,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1321982,7 +1321982,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00198,
+      "probability_score": 0.00206,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1323236,7 +1323236,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00176,
+      "probability_score": 0.00182,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1323359,7 +1323359,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00203,
+      "probability_score": 0.00221,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1324109,7 +1324109,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00198,
+      "probability_score": 0.00206,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1324738,7 +1324738,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00215,
+      "probability_score": 0.00221,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1324861,7 +1324861,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00215,
+      "probability_score": 0.00221,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1325107,7 +1325107,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00186,
+      "probability_score": 0.00187,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1325499,7 +1325499,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00212,
+      "probability_score": 0.00221,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1325657,7 +1325657,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00212,
+      "probability_score": 0.00221,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1325780,7 +1325780,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00212,
+      "probability_score": 0.00221,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1325890,7 +1325890,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00204,
+      "probability_score": 0.00215,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1325989,7 +1325989,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00488,
+      "probability_score": 0.00505,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -1326481,7 +1326481,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00888,
+      "probability_score": 0.00999,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -1327738,7 +1327738,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00403,
+      "probability_score": 0.00418,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1327984,7 +1327984,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00378,
+      "probability_score": 0.00389,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1328766,7 +1328766,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00378,
+      "probability_score": 0.00388,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1328900,7 +1328900,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00374,
+      "probability_score": 0.00389,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1329221,7 +1329221,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00378,
+      "probability_score": 0.00388,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1329667,7 +1329667,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00378,
+      "probability_score": 0.00389,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1330750,7 +1330750,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00374,
+      "probability_score": 0.00378,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1330901,7 +1330901,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.0035,
+      "probability_score": 0.00354,
       "nvd": {
         "cvss_v3_score": 7.3,
         "cvss_v3_severity": "HIGH",
@@ -1331053,7 +1331053,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00378,
+      "probability_score": 0.00388,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1332088,7 +1332088,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00328,
+      "probability_score": 0.00329,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1332496,7 +1332496,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00374,
+      "probability_score": 0.00378,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1333018,7 +1333018,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00374,
+      "probability_score": 0.00389,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1333141,7 +1333141,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00378,
+      "probability_score": 0.00389,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1333930,7 +1333930,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00358,
+      "probability_score": 0.00374,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1334176,7 +1334176,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00374,
+      "probability_score": 0.00388,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1334521,7 +1334521,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00374,
+      "probability_score": 0.00378,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1336243,7 +1336243,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00386,
+      "probability_score": 0.00402,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1336798,7 +1336798,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00357,
+      "probability_score": 0.00371,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1337565,7 +1337565,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00357,
+      "probability_score": 0.00371,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1338426,7 +1338426,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00214,
+      "probability_score": 0.00222,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1338672,7 +1338672,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00199,
+      "probability_score": 0.00206,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1338917,7 +1338917,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00199,
+      "probability_score": 0.00206,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1339163,7 +1339163,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00199,
+      "probability_score": 0.00206,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1340015,7 +1340015,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00198,
+      "probability_score": 0.00201,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1340102,7 +1340102,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.0019,
+      "probability_score": 0.00198,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1340481,7 +1340481,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00201,
+      "probability_score": 0.00206,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1340814,7 +1340814,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00184,
+      "probability_score": 0.00187,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1341060,7 +1341060,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00201,
+      "probability_score": 0.00206,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1341626,7 +1341626,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00198,
+      "probability_score": 0.00206,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1341725,7 +1341725,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00199,
+      "probability_score": 0.00201,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1341971,7 +1341971,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00199,
+      "probability_score": 0.00206,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1342217,7 +1342217,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00163,
+      "probability_score": 0.00164,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1342463,7 +1342463,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00163,
+      "probability_score": 0.00164,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1342736,7 +1342736,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00153,
+      "probability_score": 0.00163,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1342823,7 +1342823,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00153,
+      "probability_score": 0.00161,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1342946,7 +1342946,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00156,
+      "probability_score": 0.00173,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1343069,7 +1343069,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00156,
+      "probability_score": 0.00173,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1343279,7 +1343279,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00153,
+      "probability_score": 0.00161,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1343744,7 +1343744,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00198,
+      "probability_score": 0.00206,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1343855,7 +1343855,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00161,
+      "probability_score": 0.00163,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1344200,7 +1344200,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.0019,
+      "probability_score": 0.00201,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1344334,7 +1344334,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00201,
+      "probability_score": 0.00206,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1344781,7 +1344781,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.0019,
+      "probability_score": 0.00199,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1345076,7 +1345076,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00201,
+      "probability_score": 0.00206,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1345443,7 +1345443,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00198,
+      "probability_score": 0.00206,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1345530,7 +1345530,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00156,
+      "probability_score": 0.00166,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1345816,7 +1345816,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.0019,
+      "probability_score": 0.00206,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1346062,7 +1346062,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00296,
+      "probability_score": 0.00304,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1346272,7 +1346272,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00334,
+      "probability_score": 0.00353,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1346617,7 +1346617,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00334,
+      "probability_score": 0.00353,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1346740,7 +1346740,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274,
+      "probability_score": 0.00304,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1346938,7 +1346938,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293,
+      "probability_score": 0.00305,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1347295,7 +1347295,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293,
+      "probability_score": 0.00304,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1347418,7 +1347418,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00353,
+      "probability_score": 0.00363,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1347826,7 +1347826,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293,
+      "probability_score": 0.00305,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1348030,7 +1348030,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293,
+      "probability_score": 0.00296,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1348129,7 +1348129,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274,
+      "probability_score": 0.00296,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1348252,7 +1348252,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00284,
+      "probability_score": 0.00315,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1348384,7 +1348384,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274,
+      "probability_score": 0.00296,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1348507,7 +1348507,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00305,
+      "probability_score": 0.00339,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1348999,7 +1348999,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306,
+      "probability_score": 0.00315,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1349395,7 +1349395,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00393,
+      "probability_score": 0.00404,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1349875,7 +1349875,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00303,
+      "probability_score": 0.00315,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1349998,7 +1349998,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00321,
+      "probability_score": 0.0033,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1350343,7 +1350343,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306,
+      "probability_score": 0.00315,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1350466,7 +1350466,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00303,
+      "probability_score": 0.00315,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1350589,7 +1350589,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00303,
+      "probability_score": 0.00315,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1350746,7 +1350746,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00296,
+      "probability_score": 0.00305,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1350869,7 +1350869,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306,
+      "probability_score": 0.00315,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1352143,7 +1352143,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306,
+      "probability_score": 0.00315,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1352575,7 +1352575,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00345,
+      "probability_score": 0.00375,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1352749,7 +1352749,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274,
+      "probability_score": 0.00293,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1353070,7 +1353070,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00296,
+      "probability_score": 0.00304,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1353316,7 +1353316,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293,
+      "probability_score": 0.00304,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1354188,7 +1354188,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293,
+      "probability_score": 0.00296,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1354311,7 +1354311,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293,
+      "probability_score": 0.00304,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1355025,7 +1355025,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293,
+      "probability_score": 0.00296,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1355512,7 +1355512,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274,
+      "probability_score": 0.00304,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1355881,7 +1355881,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00349,
+      "probability_score": 0.00363,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1356951,7 +1356951,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274,
+      "probability_score": 0.00296,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1357197,7 +1357197,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00498,
+      "probability_score": 0.00504,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -1357465,7 +1357465,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00334,
+      "probability_score": 0.00344,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1357926,7 +1357926,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00334,
+      "probability_score": 0.00353,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1358052,7 +1358052,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00334,
+      "probability_score": 0.00349,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1358175,7 +1358175,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306,
+      "probability_score": 0.00315,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1358298,7 +1358298,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00611,
+      "probability_score": 0.00648,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -1359934,7 +1359934,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274,
+      "probability_score": 0.00293,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1360638,7 +1360638,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00334,
+      "probability_score": 0.00353,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1361316,7 +1361316,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00296,
+      "probability_score": 0.00304,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1361562,7 +1361562,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00303
+      "probability_score": 0.00365
     },
     {
       "cve_id": "CVE-2026-145924",
@@ -1361676,7 +1361676,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00418
+      "probability_score": 0.00445
     },
     {
       "cve_id": "CVE-2026-145925",
@@ -1361790,7 +1361790,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00418
+      "probability_score": 0.00445
     },
     {
       "cve_id": "CVE-2026-145926",
@@ -1361904,7 +1361904,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00418
+      "probability_score": 0.00445
     },
     {
       "cve_id": "CVE-2026-145927",
@@ -1362018,7 +1362018,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00365
     },
     {
       "cve_id": "CVE-2026-145928",
@@ -1388259,7 +1388259,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00172,
+      "probability_score": 0.00174,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1388370,7 +1388370,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00172,
+      "probability_score": 0.00174,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1388692,7 +1388692,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00138,
+      "probability_score": 0.00139,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1391614,7 +1391614,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00576,
+      "probability_score": 0.00796,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -1422622,7 +1422622,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00182,
+      "probability_score": 0.00183,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1443557,7 +1443557,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00164,
+      "probability_score": 0.00165,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1444961,7 +1444961,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00136,
+      "probability_score": 0.00206,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -1506684,7 +1506684,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.98952,
+      "probability_score": 0.99265,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -1531733,7 +1531733,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00261,
+      "probability_score": 0.00318,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -1532257,7 +1532257,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.01151,
+      "probability_score": 0.01688,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1532382,7 +1532382,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.93051,
+      "probability_score": 0.94296,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1547861,7 +1547861,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00124,
+      "probability_score": 0.00125,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1555950,7 +1555950,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00105,
+      "probability_score": 0.00117,
       "nvd": {
         "cvss_v3_score": 4.7,
         "cvss_v3_severity": "MEDIUM",
@@ -1591571,7 +1591571,7 @@
         "vendor:linux"
       ],
       "active_threat": true,
-      "probability_score": 0.20541,
+      "probability_score": 0.23562,
       "kev": {
         "cveID": "CVE-2026-46300",
         "vendorProject": "Linux",
@@ -1595839,7 +1595839,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.02333,
+      "probability_score": 0.04374,
       "nvd": {
         "cvss_v3_score": 7.1,
         "cvss_v3_severity": "HIGH",
@@ -1599423,7 +1599423,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00525,
+      "probability_score": 0.00873,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -1634310,7 +1634310,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00128,
+      "probability_score": 0.00194,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1641160,7 +1641160,7 @@
         "vendor:linux"
       ],
       "active_threat": true,
-      "probability_score": 0.00729,
+      "probability_score": 0.00934,
       "kev": {
         "cveID": "CVE-2026-53266",
         "vendorProject": "Linux",
@@ -1652342,7 +1652342,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00221,
+      "probability_score": 0.00259,
       "nvd": {
         "cvss_v3_score": 7.1,
         "cvss_v3_severity": "HIGH",
@@ -1652467,7 +1652467,7 @@
         "vendor:linux"
       ],
       "active_threat": true,
-      "probability_score": 0.01145,
+      "probability_score": 0.0134,
       "kev": {
         "cveID": "CVE-2026-53362",
         "vendorProject": "Linux",
@@ -1751793,7 +1751793,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00451,
+      "probability_score": 0.0066,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1759428,7 +1759428,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00083,
+      "probability_score": 0.00093,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1856477,7 +1856477,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.0021,
+      "probability_score": 0.00219,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -1893751,7 +1893751,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.01289,
+      "probability_score": 0.01687,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -1923683,7 +1923683,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00127,
+      "probability_score": 0.00129,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -1952810,7 +1952810,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00479,
+      "probability_score": 0.00661,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -1954167,7 +1954167,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00557,
+      "probability_score": 0.0067,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -2022199,7 +2022199,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00441,
+      "probability_score": 0.00479,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -2024254,7 +2024254,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00444,
+      "probability_score": 0.00477,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -2034566,7 +2034566,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00153,
+      "probability_score": 0.00184,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -2036219,7 +2036219,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00154,
+      "probability_score": 0.00157,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -2060490,7 +2060490,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00168,
+      "probability_score": 0.00202,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -2067181,7 +2067181,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00583,
+      "probability_score": 0.00603,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -2219705,7 +2219705,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.0029,
+      "probability_score": 0.00339,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -2221652,7 +2221652,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00196,
+      "probability_score": 0.00197,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -2231952,7 +2231952,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00124,
+      "probability_score": 0.00126,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -2233408,7 +2233408,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00158,
+      "probability_score": 0.00155,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -2240040,7 +2240040,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.81643,
+      "probability_score": 0.86655,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -2256718,7 +2256718,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00198,
+      "probability_score": 0.002,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -2277675,7 +2277675,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00155,
+      "probability_score": 0.00166,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -2302633,7 +2302633,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00156,
+      "probability_score": 0.00167,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -2352094,7 +2352094,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00213,
+      "probability_score": 0.00222,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -2364017,7 +2364017,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00225,
+      "probability_score": 0.00264,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -2369423,7 +2369423,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00172,
+      "probability_score": 0.00174,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -2403931,7 +2403931,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00269,
+      "probability_score": 0.00288,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -2428038,7 +2428038,7 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.0056,
+      "probability_score": 0.00788,
       "nvd": {
         "cvss_v3_score": 9.3,
         "cvss_v3_severity": "CRITICAL",
