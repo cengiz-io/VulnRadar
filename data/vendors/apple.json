@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:08:45+00:00",
+  "generated_at": "2026-12-18T15:02:43+00:00",
   "vendor": "apple",
   "count": 55,
   "items": [
@@ -378,7 +378,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.02339,
+      "probability_score": 0.028,
       "kev": {
         "cveID": "CVE-2022-26771",
         "vendorProject": "Apple",
@@ -399,7 +399,7 @@
           "CWE-787"
         ],
         "cpe_count": 4,
-        "reference_count": 6
+        "reference_count": 8
       }
     },
     {
@@ -465,7 +465,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.01897,
+      "probability_score": 0.02247,
       "kev": {
         "cveID": "CVE-2022-32793",
         "vendorProject": "Apple",
@@ -486,7 +486,7 @@
           "CWE-787"
         ],
         "cpe_count": 7,
-        "reference_count": 14
+        "reference_count": 16
       }
     },
     {

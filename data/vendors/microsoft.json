@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:08:45+00:00",
+  "generated_at": "2026-12-18T15:02:43+00:00",
   "vendor": "microsoft",
   "count": 147,
   "items": [
@@ -17349,7 +17349,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.09946,
+      "probability_score": 0.10026,
       "kev": {
         "cveID": "CVE-2024-38217",
         "vendorProject": "Microsoft",
@@ -17424,7 +17424,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.02667,
+      "probability_score": 0.02689,
       "kev": {
         "cveID": "CVE-2024-38226",
         "vendorProject": "Microsoft",
@@ -21529,7 +21529,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.04258,
+      "probability_score": 0.04293,
       "kev": {
         "cveID": "CVE-2025-24985",
         "vendorProject": "Microsoft",
@@ -27007,7 +27007,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.98573,
+      "probability_score": 0.9918,
       "kev": {
         "cveID": "CVE-2026-105519",
         "vendorProject": "Microsoft",
@@ -27027,8 +27027,8 @@
         "cwe_ids": [
           "CWE-41"
         ],
-        "cpe_count": 22,
-        "reference_count": 2
+        "cpe_count": 139,
+        "reference_count": 4
       }
     },
     {
@@ -27254,7 +27254,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.99797,
+      "probability_score": 0.99808,
       "kev": {
         "cveID": "CVE-2026-142748",
         "vendorProject": "Microsoft",
@@ -27274,8 +27274,8 @@
         "cwe_ids": [
           "CWE-94"
         ],
-        "cpe_count": 43,
-        "reference_count": 8
+        "cpe_count": 179,
+        "reference_count": 9
       }
     },
     {
@@ -27486,7 +27486,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.74583,
+      "probability_score": 0.79043,
       "kev": {
         "cveID": "CVE-2026-145705",
         "vendorProject": "Microsoft",
@@ -27506,8 +27506,8 @@
         "cwe_ids": [
           "CWE-125"
         ],
-        "cpe_count": 0,
-        "reference_count": 3
+        "cpe_count": 143,
+        "reference_count": 5
       }
     },
     {
@@ -27939,7 +27939,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.70823,
+      "probability_score": 0.72898,
       "kev": {
         "cveID": "CVE-2026-21509",
         "vendorProject": "Microsoft",
