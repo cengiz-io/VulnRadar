@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:04:24+00:00",
+  "generated_at": "2026-12-20T14:29:13+00:00",
   "vendor": "microsoft",
   "count": 147,
   "items": [
@@ -3732,7 +3732,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.77625,
+      "probability_score": 0.77775,
       "kev": {
         "cveID": "CVE-2022-34713",
         "vendorProject": "Microsoft",
@@ -4784,7 +4784,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.99974,
+      "probability_score": 0.99969,
       "kev": {
         "cveID": "CVE-2022-41040",
         "vendorProject": "Microsoft",
@@ -26337,7 +26337,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.0472,
+      "probability_score": 0.09475,
       "kev": {
         "cveID": "CVE-2025-60710",
         "vendorProject": "Microsoft",
@@ -26532,7 +26532,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.04566,
+      "probability_score": 0.04816,
       "kev": {
         "cveID": "CVE-2025-62215",
         "vendorProject": "Microsoft",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:04:24+00:00",
+  "generated_at": "2026-12-20T14:29:13+00:00",
   "vendor": "_other",
   "count": 1486,
   "items": [
@@ -2725,7 +2725,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.87325,
+      "probability_score": 0.87212,
       "kev": {
         "cveID": "CVE-2022-26143",
         "vendorProject": "Mitel",
@@ -7843,7 +7843,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.99784,
+      "probability_score": 0.99844,
       "kev": {
         "cveID": "CVE-2022-0342",
         "vendorProject": "Zyxel",
@@ -52290,7 +52290,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.01185,
+      "probability_score": 0.01243,
       "kev": {
         "cveID": "CVE-2025-42884",
         "vendorProject": "SAP",
@@ -84629,7 +84629,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00394,
+      "probability_score": 0.00389,
       "nvd": {
         "cvss_v3_score": 6.2,
         "cvss_v3_severity": "MEDIUM",
@@ -91776,7 +91776,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00245
+      "probability_score": 0.00425
     },
     {
       "cve_id": "CVE-2026-93012",
@@ -93216,7 +93216,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.99829,
+      "probability_score": 0.99788,
       "kev": {
         "cveID": "CVE-2025-10035",
         "vendorProject": "Fortra",
@@ -93814,7 +93814,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.13638,
+      "probability_score": 0.16345,
       "kev": {
         "cveID": "CVE-2023-20867",
         "vendorProject": "VMware",
@@ -94125,7 +94125,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.13737,
+      "probability_score": 0.1382,
       "kev": {
         "cveID": "CVE-2025-41244",
         "vendorProject": "Broadcom",
@@ -100477,7 +100477,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.20021,
+      "probability_score": 0.13339,
       "kev": {
         "cveID": "CVE-2023-50224",
         "vendorProject": "TP-Link",
@@ -104345,7 +104345,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.85504,
+      "probability_score": 0.85621,
       "kev": {
         "cveID": "CVE-2025-34026",
         "vendorProject": "Versa",
@@ -106877,7 +106877,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.36663,
+      "probability_score": 0.37949,
       "kev": {
         "cveID": "CVE-2025-0994",
         "vendorProject": "Trimble",
@@ -108328,7 +108328,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.99484,
+      "probability_score": 0.99705,
       "kev": {
         "cveID": "CVE-2025-29927",
         "vendorProject": "Vercel",
@@ -108636,7 +108636,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.74573,
+      "probability_score": 0.77568,
       "kev": {
         "cveID": "CVE-2025-30066",
         "vendorProject": "tj-actions",
@@ -110061,7 +110061,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.98702,
+      "probability_score": 0.9881,
       "kev": {
         "cveID": "CVE-2025-4123",
         "vendorProject": "Grafana",
@@ -111791,7 +111791,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.02866,
+      "probability_score": 0.02818,
       "kev": {
         "cveID": "CVE-2025-61932",
         "vendorProject": "Motex",
@@ -116276,7 +116276,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.01575,
+      "probability_score": 0.01687,
       "kev": {
         "cveID": "CVE-2026-154269",
         "vendorProject": "Drupal",
@@ -116501,7 +116501,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.02388,
+      "probability_score": 0.02714,
       "kev": {
         "cveID": "CVE-2026-133146",
         "vendorProject": "Ping Identity",
@@ -119728,7 +119728,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.98728,
+      "probability_score": 0.98861,
       "kev": {
         "cveID": "CVE-2026-41940",
         "vendorProject": "WebPros",
@@ -122719,7 +122719,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.10476,
+      "probability_score": 0.10487,
       "kev": {
         "cveID": "CVE-2026-86934",
         "vendorProject": "Claris",

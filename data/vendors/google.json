@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:04:24+00:00",
+  "generated_at": "2026-12-20T14:29:13+00:00",
   "vendor": "google",
   "count": 52,
   "items": [
@@ -438,7 +438,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.31864,
+      "probability_score": 0.32251,
       "kev": {
         "cveID": "CVE-2022-4135",
         "vendorProject": "Google",
@@ -1931,7 +1931,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.00273,
+      "probability_score": 0.00644,
       "kev": {
         "cveID": "CVE-2025-48572",
         "vendorProject": "Android",
