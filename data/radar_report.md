@@ -1,6 +1,6 @@
 # VulnRadar Report
 
-Generated: `2026-12-22T03:59:41+00:00`
+Generated: `2026-12-22T11:31:04+00:00`
 
 ## Executive Summary
 
@@ -253,6 +253,8 @@ Top critical items:
 
 | Date | CVE | Status |
 |------|-----|--------|
+| Dec 22 | [CVE-2026-146241](https://www.cve.org/CVERecord?id=CVE-2026-146241) | 🆕 New |
+| Dec 22 | [CVE-2026-99998](https://www.cve.org/CVERecord?id=CVE-2026-99998) | 🆕 New |
 | Dec 21 | [CVE-2026-151779](https://www.cve.org/CVERecord?id=CVE-2026-151779) | 🆕 New |
 | Dec 20 | [CVE-2026-92292](https://www.cve.org/CVERecord?id=CVE-2026-92292) | 🆕 New |
 | Dec 19 | [CVE-2026-155034](https://www.cve.org/CVERecord?id=CVE-2026-155034) | 🆕 New |
@@ -301,6 +303,4 @@ Top critical items:
 | Dec 17 | [CVE-2026-145936](https://www.cve.org/CVERecord?id=CVE-2026-145936) | 🆕 New |
 | Dec 17 | [CVE-2026-145937](https://www.cve.org/CVERecord?id=CVE-2026-145937) | 🆕 New |
 | Dec 17 | [CVE-2026-145938](https://www.cve.org/CVERecord?id=CVE-2026-145938) | 🆕 New |
-| Dec 17 | [CVE-2026-145939](https://www.cve.org/CVERecord?id=CVE-2026-145939) | 🆕 New |
-| Dec 17 | [CVE-2026-145940](https://www.cve.org/CVERecord?id=CVE-2026-145940) | 🆕 New |
-| ... | | _and 349 more_ |
+| ... | | _and 345 more_ |
