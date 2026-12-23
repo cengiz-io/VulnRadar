@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:15:00+00:00",
+  "generated_at": "2026-12-23T15:00:19+00:00",
   "vendor": "_other",
   "count": 1489,
   "items": [
@@ -1480,7 +1480,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.43259,
+      "probability_score": 0.41528,
       "kev": {
         "cveID": "CVE-2026-0300",
         "vendorProject": "Palo Alto Networks",
@@ -24879,7 +24879,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.74305,
+      "probability_score": 0.75358,
       "kev": {
         "cveID": "CVE-2025-20337",
         "vendorProject": "Cisco",
@@ -58899,7 +58899,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.62453,
+      "probability_score": 0.62755,
       "kev": {
         "cveID": "CVE-2025-58034",
         "vendorProject": "Fortinet",
@@ -59264,7 +59264,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.91999,
+      "probability_score": 0.9241,
       "kev": {
         "cveID": "CVE-2025-64446",
         "vendorProject": "Fortinet",
@@ -71701,7 +71701,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00251,
+      "probability_score": 0.00261,
       "nvd": {
         "cvss_v3_score": 4.3,
         "cvss_v3_severity": "MEDIUM",
@@ -73129,7 +73129,7 @@
       "priority_label": "CRITICAL (Active Exploit in Stack)",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.72205,
+      "probability_score": 0.73003,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -86331,7 +86331,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00359,
+      "probability_score": 0.00286,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -98099,7 +98099,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.92907,
+      "probability_score": 0.93,
       "kev": {
         "cveID": "CVE-2024-6670",
         "vendorProject": "Progress",
@@ -100580,7 +100580,7 @@
         "vendor:linuxdeepin"
       ],
       "active_threat": false,
-      "probability_score": 0.02118,
+      "probability_score": 0.02201,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -105331,7 +105331,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.01582,
+      "probability_score": 0.02836,
       "kev": {
         "cveID": "CVE-2026-138442",
         "vendorProject": "ServiceNow",
@@ -110330,7 +110330,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.97455,
+      "probability_score": 0.97407,
       "kev": {
         "cveID": "CVE-2026-23760",
         "vendorProject": "SmarterTools",
@@ -110612,7 +110612,7 @@
         "vendor:linuxserver"
       ],
       "active_threat": false,
-      "probability_score": 0.00606,
+      "probability_score": 0.006,
       "nvd": {
         "cvss_v3_score": 6.1,
         "cvss_v3_severity": "MEDIUM",
@@ -110698,7 +110698,7 @@
         "vendor:linuxserver"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00463
     },
     {
       "cve_id": "CVE-2025-55177",
@@ -117708,7 +117708,7 @@
         "vendor:linux4me2"
       ],
       "active_threat": false,
-      "probability_score": 0.00196,
+      "probability_score": 0.0021,
       "nvd": {
         "cvss_v3_score": 6.5,
         "cvss_v3_severity": "MEDIUM",
