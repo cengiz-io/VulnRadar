@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T00:31:04+00:00",
+  "generated_at": "2026-12-23T07:15:00+00:00",
   "vendor": "_other",
-  "count": 1488,
+  "count": 1489,
   "items": [
     {
       "cve_id": "CVE-2022-0028",
@@ -110667,6 +110667,38 @@
         "cpe_count": 0,
         "reference_count": 2
       }
+    },
+    {
+      "cve_id": "CVE-2026-158287",
+      "description": "Heimdall before 2.8.6 contains an improper restriction of excessive authentication attempts vulnerability in the AppServiceProvider::boot() view composer that calls Auth::attempt() without login throttling. Unauthenticated attackers can send unlimited password guesses in the Authorization Basic header of any page request, even during lockout, to brute-force user passwords.",
+      "cvss_score": 6.9,
+      "cvss_severity": "MEDIUM",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "linuxserver",
+          "product": "heimdall",
+          "versions": [
+            {
+              "version": "0",
+              "lessThan": "2.8.6",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:heimdall",
+        "vendor:linuxserver"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2025-55177",
