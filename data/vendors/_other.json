@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T20:41:19+00:00",
+  "generated_at": "2026-12-24T01:27:32+00:00",
   "vendor": "_other",
-  "count": 1492,
+  "count": 1527,
   "items": [
     {
       "cve_id": "CVE-2022-0028",
@@ -81415,6 +81415,123 @@
       }
     },
     {
+      "cve_id": "CVE-2026-129497",
+      "description": "Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow a Relying Party to skip the OpenID Connect and OpenID 2.0 user consent page via a confirm parameter in the authorization request.\n\nThe consent page is treated as accepted when the authorization request carries a confirm parameter, either the literal value 1 or a confirmation stamp generated in another user's session and replayed within 10 minutes. The portal then records the user's consent for all requested scopes, offline_access included, even when prompt=consent is requested, and reuses it for later logins.\n\nA Relying Party can obtain consent the user never gave. Released claims remain limited to those the administrator configured for that Relying Party. Only deployments relying on user consent are affected, typically with third-party Relying Parties.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2.16.11",
+              "status": "affected",
+              "version": "2.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.21.7",
+              "status": "affected",
+              "version": "2.17.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.24.0",
+              "status": "affected",
+              "version": "2.22.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-129498",
+      "description": "Lemonldap::NG::Portal versions from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow stored HTML injection in the logout page via frontchannel_logout_uri in OpenID Connect dynamic client registration.\n\nWhen oidcServiceAllowDynamicRegistration is enabled, the registration endpoint requires no authentication and stores frontchannel_logout_uri unchecked as the logout URL of the new Relying Party. Before 2.21.4 and in 2.22.0 to 2.22.2 the stored value is read from backchannel_logout_uri instead. At logout, the portal inserts this URL unescaped into the front-channel logout iframe of its logout page.\n\nAn unauthenticated attacker can inject markup into the logout page, such as a form that submits data to any host. The default Content-Security-Policy blocks inline scripts. Dynamic registration is disabled by default.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2.21.7",
+              "status": "affected",
+              "version": "2.17.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.24.0",
+              "status": "affected",
+              "version": "2.22.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-129499",
+      "description": "Lemonldap::NG::Portal versions before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow server-side request forgery via URLs supplied through OpenID Connect dynamic client registration.\n\nWhen oidcServiceAllowDynamicRegistration is enabled, the registration endpoint requires no authentication. The portal stores the request_uris, jwks_uri and backchannel_logout_uri supplied by the client and later requests them itself, without filtering internal addresses. request_uris accepts wildcards and is used in all affected versions, jwks_uri from 2.18.0 and backchannel_logout_uri from 2.21.4 and 2.22.3.\n\nAn unauthenticated attacker can make the portal send requests to internal hosts. The response body is not returned, but response timing and error messages can reveal internal services. Dynamic registration is disabled by default.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2.16.11",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.21.7",
+              "status": "affected",
+              "version": "2.17.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.24.0",
+              "status": "affected",
+              "version": "2.22.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-129847",
       "description": "Mail::DKIM2 versions from 0.22 before 0.35 for Perl allow a signed message to be altered without breaking its signature by adding a header line that is not a header field.\n\nMail::DKIM2 signs and verifies email with DKIM2.\n\nThe header parser drops a line in the header section that does not parse as a field, such as a line with no colon, without hashing or reporting it. Other mail parsers still read such a line, for example as part of the previous field's value.\n\nAn attacker who can modify a message in transit can change what a recipient reads in a signed field, such as Subject, while verification still passes.",
       "cvss_score": 5.3,
@@ -83333,6 +83450,88 @@
       }
     },
     {
+      "cve_id": "CVE-2026-135672",
+      "description": "Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow bypass of a mandatory second factor by replaying a second factor login token as a registration token.\n\nWhen a second factor is mandatory, a user without a usable one can register a device before the login completes. The registration flow reads its token from the lemonldappdata cookie, which the client writes, and only checks that the token is tied to a pending login. The one-time token shown in the second factor login form passes that check.\n\nAn attacker who knows a user's password can register their own second factor on that account and then log in with it. The device stays registered, so later logins only need the password. Only deployments that require a second factor and enable second factor self-registration are affected.\n\nSince version 2.0.16, the attack fails when the victim's existing second factor has an authentication level above the first factor's level. By default no such level is set.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2.16.11",
+              "status": "affected",
+              "version": "2.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.21.7",
+              "status": "affected",
+              "version": "2.17.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.24.0",
+              "status": "affected",
+              "version": "2.22.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-135680",
+      "description": "Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow a CAS service ticket to be exchanged for a ticket valid for any other CAS service via /cas/proxy.\n\nService tickets, proxy-granting tickets and proxy tickets are stored in the same kind of session and told apart only by the prefix of the ticket string. /cas/proxy accepts a service ticket as a proxy-granting ticket, because its error responses are built but not returned, and issues a proxy ticket for any targetService. The validation endpoints accept that proxy ticket under an ST- prefix, and their answer lists no proxy.\n\nA website that receives a service ticket for a logged-in user can obtain tickets that other CAS applications accept, and log in to them as that user. Only deployments with the CAS issuer enabled are affected.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2.16.11",
+              "status": "affected",
+              "version": "2.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.21.7",
+              "status": "affected",
+              "version": "2.17.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.24.0",
+              "status": "affected",
+              "version": "2.22.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-135843",
       "description": "Net::Server::PSGI versions through 2.018 for Perl allow a client that stops reading a response to hold a server process indefinitely, as the timeout_idle alarm cannot end a blocked write.\n\nprocess_request bounds each request with an alarm whose handler dies, and print_psgi_body writes the response to the blocking client socket. When the alarm interrupts a write that has already sent part of its buffer, perl's I/O layer returns the partial count without running the handler and blocks again on the rest, so the handler runs only once the write ends.\n\nA remote attacker who requests a response larger than the socket buffers and then stops reading holds one server process per connection. Enough such connections to reach max_servers stop the server from answering new requests.",
       "cvss_score": 9.1,
@@ -84154,6 +84353,206 @@
         ],
         "cpe_count": 0,
         "reference_count": 5
+      }
+    },
+    {
+      "cve_id": "CVE-2026-140322",
+      "description": "CHI::Driver::File versions before 0.62 for Perl can return another key's cached value when forked processes write to the cache concurrently.\n\nCHI::Driver::File is the file-based cache driver for the CHI caching interface.\n\nEach value is written to a temporary file and then renamed into place. The temporary name comes from a UUID and a counter held in memory, and a process that has already written to a File cache passes both on when it forks, so its children generate the same sequence of names. Two children storing different keys in the same directory at the same time can write to one temporary file, which is then renamed to only one of the keys. Neither set() call reports an error.\n\nIn a preforking application, a user can be served another user's cached data, such as a session or an authorization result.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.62",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00153,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-362"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-140323",
+      "description": "CHI::Driver versions before 0.62 for Perl leave cache entries valid after expire when the key is a reference, contains wide characters or is too long.\n\nCHI::Driver is the base class for all CHI cache drivers.\n\nEntries are stored under a transformed key: references are serialized, strings with characters above 0xFF are encoded as UTF-8, and keys longer than max_key_length (248 for the File driver) are digested. expire() finds the entry by its transformed key but writes the new expiration time back under the original key, so the stored entry is unchanged. By default a failed write is only logged. The busy_lock option of get() has the same fault. The RawMemory driver is not affected, because it updates the stored object directly.\n\nAn application that revokes a cached session or permission with expire() continues to accept it until its original expiration time.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.62",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00403,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-672"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-140324",
+      "description": "CHI::Driver::Memory versions before 0.62 for Perl allow memory exhaustion via lookups of missing keys in a size-limited cache.\n\nCHI::Driver::Memory is the in-process memory cache driver for the CHI caching interface.\n\nWhen max_size or is_size_aware is set, fetch() records a last-used time for every key looked up, whether or not the key is in the cache. The record holds the full key, does not count towards max_size, and is not deleted by clear(). The RawMemory driver inherits the same code.\n\nAn attacker who can choose the keys that an application looks up, such as session identifiers or URLs, can grow the memory of the process without limit.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.62",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00198,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-140325",
+      "description": "CHI::Driver::File versions before 0.62 for Perl allow local users to read or plant cached values via a shared default directory.\n\nCHI::Driver::File is the file-based cache driver for the CHI caching interface.\n\nWhen root_dir is not set, the cache is kept in chi-driver-file under the system temporary directory, the same path for every user. Directories and files are created with modes 0775 and 0666 before the umask is applied, and an existing directory is used without checking who owns it.\n\nA local user can read the values cached by another user's application where the umask permits it. A local user who creates the directory first can also choose the values that the application reads from its cache.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.62",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00189,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-379"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-140326",
+      "description": "CHI::Driver versions before 0.63 for Perl allow different keys to share a cache entry via inconsistent UTF-8 encoding in transform_key.\n\nCHI::Driver is the base class for all CHI cache drivers.\n\nA key is encoded as UTF-8 only when it contains a character above 0xFF, and any other string is used unchanged. A key with such a character therefore maps to the same entry as the Latin-1 string made of its UTF-8 bytes. For example, U+0121 and the two-character string U+00C4 U+00A1 are the same key.\n\nWhere keys are built from user-chosen strings such as account names, an attacker who picks a colliding name can read or overwrite another user's cached data.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.63",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00198,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-176"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
       }
     },
     {
@@ -85095,6 +85494,288 @@
         ],
         "cpe_count": 0,
         "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149784",
+      "description": "Mail::Make versions from 0.23.0 before 0.24.0 for Perl attach local files and internal URLs named in HTML to outgoing mail in html_to_inline and url_to_inline.\n\nMail::Make is a strict, fluent MIME email builder.\n\nhtml_to_inline and url_to_inline fetch every image and background URL in the HTML and attach the content as an inline part. A file:// URL is read from local disk, and an http:// or https:// URL is fetched from any host, whatever the origin of the page.\n\nWhoever writes the HTML, such as a page passed to url_to_inline or a user-authored template passed to html_to_inline, can embed files readable by the application and responses from internal HTTP services in the mail.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.24.0",
+              "status": "affected",
+              "version": "0.23.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.0018,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-73",
+          "CWE-918"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149785",
+      "description": "Mail::Make versions before 0.24.0 for Perl send mail to addresses hidden in a display name in smtpsend.\n\nMail::Make is a strict, fluent MIME email builder.\n\nsmtpsend takes the envelope recipients from every <...> in the To, Cc and Bcc headers, and the envelope sender from the first <...> in From, without parsing the addresses. A header such as \"Alice <attacker@example.com>\" <alice@example.org> names one mailbox, but smtpsend sends the message to both addresses.\n\nAn attacker who chooses the display name of an address, such as in a sign-up or contact form, can receive copies of mail sent to someone else and set the envelope sender that receives bounces. Mail clients show only the intended recipient.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.24.0",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.0019,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-436"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149786",
+      "description": "Mail::Make versions before 0.24.0 for Perl disclose the Bcc list to all recipients of mail signed or encrypted with smime_sign, smime_encrypt or smime_sign_encrypt.\n\nMail::Make is a strict, fluent MIME email builder.\n\nThe S/MIME methods serialise the whole message, Bcc header included, before signing or encrypting it. smtpsend removes Bcc before sending, but for S/MIME output this changes only a parsed copy of the headers, and the original bytes are sent.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.24.0",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.0019,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-212"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149787",
+      "description": "Mail::Make::GPG versions before 0.24.0 for Perl pass recipients starting with a dash to gpg as options when fetching keys with AutoFetch.\n\nMail::Make is a strict, fluent MIME email builder.\n\nWith AutoFetch and KeyServer set, gpg_encrypt and gpg_sign_encrypt run gpg --locate-keys for each recipient, with no -- before the address. A value such as --status-file=/path/x@example.com is valid local-part text and can pass an address check.\n\nAn attacker who chooses a recipient address can create or truncate files the application can write, or send the key lookup to a server of their choice.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.24.0",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00208,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-88"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149788",
+      "description": "Mail::Make versions before 0.24.0 for Perl disclose the Bcc list in a nested MIME part when a single-part message is rendered before another part is added.\n\nMail::Make is a strict, fluent MIME email builder.\n\nFor a message with one part, as_entity uses the stored part as the top entity and adds every message header to it, Bcc included. A part added later, such as with attach, wraps the stored part in a new multipart entity, and smtpsend removes Bcc only from the new top entity.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.24.0",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.0019,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-212"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149789",
+      "description": "Mail::Make::Entity versions before 0.24.0 for Perl leave an encoded copy of every file attachment in the shared temporary directory.\n\nMail::Make is a strict, fluent MIME email builder.\n\nencode_body writes the base64 or quoted-printable encoding of each attachment read from a file to a new temporary file. The file is created with mode 0666 less the umask, which is world-readable under the common umask 022, and is never removed.\n\nLocal users can read the attachments an application sends, after the message has been sent.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.24.0",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00182,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-378",
+          "CWE-459"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149790",
+      "description": "Mail::Make::Entity versions before 0.24.0 for Perl allow an attachment filename to add Content-Type parameters.\n\nMail::Make is a strict, fluent MIME email builder.\n\nbuild copies the filename into the Content-Type name parameter, and a value already wrapped in double quotes is written unescaped. The filename \"invoice.pdf\"; name=\"invoice.exe\" produces a second name parameter.\n\nAn attacker who chooses an attachment filename can add a name or name* parameter with a different extension, or a charset parameter.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.24.0",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.0019,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-116"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
       }
     },
     {
@@ -86305,11 +86986,51 @@
       }
     },
     {
-      "cve_id": "CVE-2026-151779",
-      "description": "Cache::FileCache versions before 2.00 for Perl allow local users to run shell commands as the cache's user via file names planted in the cache directory.\n\nCache::FileCache implements the Cache::Cache interface with entries stored as files.\n\nget_keys() lists every file in the namespace directory tree and reads each one with a two-argument open(), so a file name ending in | runs as a shell command. purge() and size() call get_keys(), as does every set() on a Cache::SizeAwareFileCache with a max_size. By default the cache is kept in the system temporary directory, and every directory in it is created world-writable.\n\nAny local user who can create a file in the cache tree can run commands as the account that uses the cache.",
+      "cve_id": "CVE-2026-151777",
+      "description": "CryptX versions before 0.092_001 for Perl allow CPU exhaustion via an RSA public key modulus with all-ones low digits in Crypt::PK::RSA verify_message.\n\nCrypt::PK::RSA provides RSA public key cryptography.\n\nThe bundled libtommath picks a reduction method for modular exponentiation from the form of the modulus. The method meant for a modulus just below a power of two is picked whenever at least half of the modulus digits are all ones, wherever they sit. When they are the low digits, each pass of that reduction removes about one bit, so a reduction takes about as many multiplications as the modulus has bits. Nothing checks the form of an imported modulus.\n\nAn attacker who can supply an RSA public key, even one with a 4096-bit modulus, can make each signature verification with it take seconds of CPU time.",
       "cvss_score": null,
       "cvss_severity": null,
       "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.092_001",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00209,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-407"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
+      }
+    },
+    {
+      "cve_id": "CVE-2026-151779",
+      "description": "Cache::FileCache versions before 2.00 for Perl allow local users to run shell commands as the cache's user via file names planted in the cache directory.\n\nCache::FileCache implements the Cache::Cache interface with entries stored as files.\n\nget_keys() lists every file in the namespace directory tree and reads each one with a two-argument open(), so a file name ending in | runs as a shell command. purge() and size() call get_keys(), as does every set() on a Cache::SizeAwareFileCache with a max_size. By default the cache is kept in the system temporary directory, and every directory in it is created world-writable.\n\nAny local user who can create a file in the cache tree can run commands as the account that uses the cache.",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
       "affected": [
         {
           "vendor": "",
@@ -86333,15 +87054,15 @@
       "active_threat": false,
       "probability_score": 0.00286,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-78"
         ],
         "cpe_count": 0,
-        "reference_count": 1
+        "reference_count": 2
       }
     },
     {
@@ -86984,6 +87705,602 @@
         "cpe_count": 0,
         "reference_count": 2
       }
+    },
+    {
+      "cve_id": "CVE-2026-156512",
+      "description": "CryptX versions before 0.092_001 for Perl allow CPU exhaustion via an oversized RSA modulus in a DER, PEM or certificate key in Crypt::PK::RSA import_key.\n\nCrypt::PK::RSA provides RSA public key cryptography.\n\nA key given as a hash of hex strings or a JWK has its modulus limited to 1024 bytes. A key imported from DER, PEM or an X.509 certificate has no limit on its modulus. It is accepted, and each later public key operation takes time that grows with the modulus size.\n\nAn attacker who can supply an RSA public key in one of these formats can make each signature verification with it take seconds of CPU time.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.092_001",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00134,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-156971",
+      "description": "Lemonldap::NG::Portal versions from 2.0.16 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl accept unsigned SAML responses from Identity Providers loaded from federation metadata without a matching template.\n\nAn Identity Provider found in a federation metadata file takes its options from the template of that federation. When no template matches, the options are empty, and a missing samlIDPMetaDataOptionsCheckSSOMessageSignature is read as \"do not check the signature\". The same applies to an Identity Provider declared without this option in a configuration that was not written by the Manager.\n\nAn unauthenticated attacker can post a forged, unsigned response and log in as any user.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2.16.11",
+              "status": "affected",
+              "version": "2.0.16",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.21.7",
+              "status": "affected",
+              "version": "2.17.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.24.0",
+              "status": "affected",
+              "version": "2.22.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-156972",
+      "description": "Lemonldap::NG::Portal versions from 2.0.2 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow unauthenticated LDAP and Active Directory password changes via the login form when portalRequireOldPassword is disabled.\n\nThe login form can renew an expired password: an anonymous user submits a username, an old password and a new one. The LDAP and AD password modules skip the old password check when portalRequireOldPassword evaluates to false, so any old password is accepted and the new one is written. The password form of the authenticated menu is not affected.\n\nAn unauthenticated attacker can set the password of any user with a single POST request. portalRequireOldPassword defaults to 1.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2.16.11",
+              "status": "affected",
+              "version": "2.0.2",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.21.7",
+              "status": "affected",
+              "version": "2.17.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.24.0",
+              "status": "affected",
+              "version": "2.22.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-156973",
+      "description": "Lemonldap::NG::Common versions from 2.0.7 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow bypass of access rules that use varIsInUri because the expected path is matched anywhere in the request URI.\n\nvarIsInUri is meant for rules such as \"each user can only access a path that contains their login\". It searches for the expected path anywhere in the request URI, query string included, so a request for another user's path that carries the caller's own path in the query string satisfies the rule.\n\nExample:\n\n  # user dwho reaches the path reserved for rtyler\n  GET /check-auth/rtyler/?x=/check-auth/dwho\n\nAn authenticated user can access the resources of other users.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2.16.11",
+              "status": "affected",
+              "version": "2.0.7",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.21.7",
+              "status": "affected",
+              "version": "2.17.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.24.0",
+              "status": "affected",
+              "version": "2.22.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-156974",
+      "description": "Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow denial of service via an infinite loop in LDAP self-registration when a submitted name contains an LDAP filter character.\n\nThe login computed from the submitted names is put unescaped into the LDAP filter that checks whether it is already used. A name containing a parenthesis makes the filter invalid, the search error is read as \"login already used\", and computeLogin tries the next candidate login forever. The login is also written unescaped into the DN of the new entry.\n\nAn unauthenticated attacker can block one portal worker per registration confirmed by mail. Self-registration is disabled by default, and only its LDAP and Active Directory backends are affected.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2.16.11",
+              "status": "affected",
+              "version": "2.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.21.7",
+              "status": "affected",
+              "version": "2.17.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.24.0",
+              "status": "affected",
+              "version": "2.22.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-156975",
+      "description": "Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl generate predictable one-time tokens from a timestamp and 16 random bits.\n\nWith tokenUseGlobalStorage at its default of 0, a token identifier is a timestamp in seconds followed by a number between 0 and 65535. These tokens hold the state of logins in progress, including second factor logins and registrations.\n\nA remote attacker can guess the token of a login in progress. When a second factor is mandatory, guessing the token of a user who is registering one lets the attacker register their own device for that user.\n\nCombined with CVE-2026-135672, the token of any second factor login is enough.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2.16.11",
+              "status": "affected",
+              "version": "2.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.21.7",
+              "status": "affected",
+              "version": "2.17.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.24.0",
+              "status": "affected",
+              "version": "2.22.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-156976",
+      "description": "Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow bypass of the Slave authentication shared secret because the received control header is used as a regular expression.\n\nThe Slave module trusts HTTP headers set by another SSO in front of the portal, and can require a control header carrying a shared secret. The received header value is used as a regular expression matched against the secret, so a value such as `.*` is accepted.\n\nAn attacker who can send requests directly to the portal and knows the header names can log in as any user. A Slave module restricted to the addresses of the master with slaveMasterIP is not affected.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2.16.11",
+              "status": "affected",
+              "version": "2.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.21.7",
+              "status": "affected",
+              "version": "2.17.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.24.0",
+              "status": "affected",
+              "version": "2.22.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-156977",
+      "description": "Lemonldap::NG::Portal versions from 2.0.4 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow a PKCE bypass via a repeated code_verifier parameter in the token request.\n\nThe token endpoint passes the code_verifier parameter to validatePKCEChallenge in list context. When the parameter is repeated, its second and third values replace the stored code challenge and challenge method, so a request carrying `code_verifier=x&code_verifier=x&code_verifier=plain` always validates, even when PKCE is required for the client.\n\nAn attacker who intercepts an authorization code issued to a public client can exchange it for tokens without the code verifier. Confidential clients are still protected by their secret.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2.16.11",
+              "status": "affected",
+              "version": "2.0.4",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.21.7",
+              "status": "affected",
+              "version": "2.17.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.24.0",
+              "status": "affected",
+              "version": "2.22.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-156978",
+      "description": "Lemonldap::NG::Portal versions from 2.0.16 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl send the one-time authentication token to an external host when certificate authentication by Ajax is enabled.\n\nAfter the certificate check, the JavaScript of the portal posts the login form, token included, to window.location.pathname. For a link such as https://auth.example.com//evil.example/ that path is `//evil.example/`, which browsers resolve as another host.\n\nAn attacker who gets a user who is not logged in to follow such a link and click the login button receives the token and can use it to log in as that user. sslByAjax is disabled by default.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2.16.11",
+              "status": "affected",
+              "version": "2.0.16",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.21.7",
+              "status": "affected",
+              "version": "2.17.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.24.0",
+              "status": "affected",
+              "version": "2.22.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-156979",
+      "description": "Lemonldap::NG::Handler versions from 2.0.4 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl accept OpenID Connect authorization codes and refresh tokens as access tokens on OAuth2-protected virtual hosts.\n\nAuthorization codes, refresh tokens and access tokens are stored in the same session database. The OAuth2 handler looks up the Bearer value there without checking the type of the session it finds.\n\nAn attacker who intercepts an authorization code that has not been exchanged yet can access these virtual hosts without the client secret or the PKCE verifier.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2.16.11",
+              "status": "affected",
+              "version": "2.0.4",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.21.7",
+              "status": "affected",
+              "version": "2.17.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.24.0",
+              "status": "affected",
+              "version": "2.22.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-156980",
+      "description": "Lemonldap::NG::Manager versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl ship example access rules that let delegated operators read the whole configuration.\n\nThe shipped configuration restricts the configuration pages of the Manager to administrators and lets other operators reach sessions and notifications through the default rule. The administrator rule does not cover /api/, /diff/ and /prx, which fall to the default rule.\n\nA delegated operator can read the whole configuration, private keys and passwords included.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2.16.11",
+              "status": "affected",
+              "version": "2.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.21.7",
+              "status": "affected",
+              "version": "2.17.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.24.0",
+              "status": "affected",
+              "version": "2.22.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-156981",
+      "description": "Lemonldap::NG::Portal versions from 2.0.16 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow HTTP response header injection via the host of the url parameter.\n\nThe portal adds the host of the url parameter to the Content-Security-Policy header. The host is percent-decoded after the trusted domain check, so a host such as `app.example.com%2F%0D%0ARefresh:...` puts a line break in the header value. The default configuration is affected.\n\nAn attacker can inject headers into the response of the portal with a crafted link. FastCGI deployments write the line break as is, while some web servers refuse the response.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2.16.11",
+              "status": "affected",
+              "version": "2.0.16",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.21.7",
+              "status": "affected",
+              "version": "2.17.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.24.0",
+              "status": "affected",
+              "version": "2.22.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-156982",
+      "description": "Lemonldap::NG::Portal versions from 2.21.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow HTML injection in the Identity Provider choice page via the login_hint parameter.\n\nThe login_hint parameter of an OpenID Connect authorization request is written unescaped into a hidden field of the Identity Provider choice page. The page is shown only when the OpenID Connect issuer is enabled and users choose between several Identity Providers.\n\nAn attacker can use a link to the portal to display a fake login form on the domain of the portal. The default Content-Security-Policy blocks injected scripts.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2.21.7",
+              "status": "affected",
+              "version": "2.21.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.24.0",
+              "status": "affected",
+              "version": "2.22.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-156983",
+      "description": "Lemonldap::NG::Common versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow cross-site scripting because sendError does not escape error messages in HTML error pages.\n\nsendError writes the error message into the HTML error page unescaped, and the page is sent without a Content-Security-Policy header. The SAML logout relay pages of the portal include the value of the relay parameter in their error message.\n\nExample:\n\n  /saml/relaySingleLogoutPOST?relay=<script>...</script>\n\nAn attacker can run scripts on the origin of the portal with a crafted link when the SAML issuer is enabled, which it is not by default.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2.16.11",
+              "status": "affected",
+              "version": "2.0.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.21.7",
+              "status": "affected",
+              "version": "2.17.0",
+              "versionType": "custom"
+            },
+            {
+              "lessThan": "2.24.0",
+              "status": "affected",
+              "version": "2.22.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-158426",
+      "description": "Dist::AutomationPolicy versions before 0.2.3 for Perl allow a policy file to set the path it is saved to via a filename key in from_json.\n\nDist::AutomationPolicy generates and parses distribution automation policies.\n\nThe whole validated document is passed to the constructor, and the schema allows keys that are not part of the policy format. A filename key therefore sets the filename attribute, the path relative to the project root where the policy is saved. That path can lead outside the project root.\n\nA program that reads a policy from an untrusted source and saves it to the path in the filename attribute creates or overwrites a file at a location the policy's author chose.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.2.3",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-15228",
@@ -105344,15 +106661,15 @@
         "knownRansomwareCampaignUse": "Unknown"
       },
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 10.0,
+        "cvss_v3_severity": "CRITICAL",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-470"
         ],
-        "cpe_count": 0,
-        "reference_count": 1
+        "cpe_count": 308,
+        "reference_count": 2
       }
     },
     {
@@ -110698,7 +112015,50 @@
         "vendor:linuxserver"
       ],
       "active_threat": false,
-      "probability_score": 0.00463
+      "probability_score": 0.00463,
+      "nvd": {
+        "cvss_v3_score": 6.5,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-307"
+        ],
+        "cpe_count": 0,
+        "reference_count": 6
+      }
+    },
+    {
+      "cve_id": "CVE-2026-159182",
+      "description": "Heimdall 2.7.0 before 2.8.8 contains a missing authorization vulnerability in roles mode that allows users without the admin role to access admin routes in routes/web.php. Attackers can directly request item, tag, user, settings, import, export and api/item routes to read stored API keys and passwords and modify or delete configuration.",
+      "cvss_score": 8.7,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "linuxserver",
+          "product": "heimdall",
+          "versions": [
+            {
+              "version": "2.7.0",
+              "lessThan": "2.8.8",
+              "status": "affected",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:heimdall",
+        "vendor:linuxserver"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2025-55177",
@@ -115948,6 +117308,117 @@
       }
     },
     {
+      "cve_id": "CVE-2026-144980",
+      "description": "Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive information.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "six apart ltd.",
+          "product": "movable type",
+          "versions": [
+            {
+              "version": "9.3.3",
+              "status": "unaffected"
+            },
+            {
+              "version": "9.0.13",
+              "status": "unaffected"
+            },
+            {
+              "version": "8.8.9",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "six apart ltd.",
+          "product": "movable type advanced",
+          "versions": [
+            {
+              "version": "9.3.3",
+              "status": "unaffected"
+            },
+            {
+              "version": "9.0.13",
+              "status": "unaffected"
+            },
+            {
+              "version": "8.8.9",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "six apart ltd.",
+          "product": "movable type premium",
+          "versions": [
+            {
+              "version": "9.3.3",
+              "status": "unaffected"
+            },
+            {
+              "version": "9.0.13",
+              "status": "unaffected"
+            },
+            {
+              "version": "2.21",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "six apart ltd.",
+          "product": "movable type premium advanced edition",
+          "versions": [
+            {
+              "version": "9.3.3",
+              "status": "unaffected"
+            },
+            {
+              "version": "9.0.13",
+              "status": "unaffected"
+            },
+            {
+              "version": "2.21",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.00759,
+      "kev": {
+        "cveID": "CVE-2026-144980",
+        "vendorProject": "Six Apart",
+        "product": "Movable Type",
+        "vulnerabilityName": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+        "dateAdded": "2026-12-23",
+        "shortDescription": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-26",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-203"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
       "cve_id": "CVE-2026-12569",
       "description": "A critical remote code execution (RCE) vulnerability has been reported in PTC Windchill PDMlink and PTC FlexPLM. The vulnerability may be exploited through the deserialization of untrusted data.\u00a0  *  This advisory also applies to all CPS versions\n  *  The identified vulnerability also impacts Windchill and FlexPLM releases prior to 11.0 M030",
       "cvss_score": 9.3,
@@ -117778,7 +119249,7 @@
       ],
       "watchlist_hit": false,
       "in_watchlist": false,
-      "in_patchthis": false,
+      "in_patchthis": true,
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [],
@@ -117829,7 +119300,7 @@
       ],
       "watchlist_hit": false,
       "in_watchlist": false,
-      "in_patchthis": false,
+      "in_patchthis": true,
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [],
