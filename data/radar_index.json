@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24T22:04:09+00:00",
-  "total_count": 23633,
+  "generated_at": "2026-12-25T02:35:00+00:00",
+  "total_count": 23652,
   "vendor_count": 6,
   "vendors": {
     "_other": {
       "file": "vendors/_other.json",
-      "count": 1527
+      "count": 1547
     },
     "apple": {
       "file": "vendors/apple.json",
@@ -17,7 +17,7 @@
     },
     "linux": {
       "file": "vendors/linux.json",
-      "count": 21274
+      "count": 21273
     },
     "microsoft": {
       "file": "vendors/microsoft.json",
