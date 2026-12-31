@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:44:52+00:00",
+  "generated_at": "2026-12-31T09:25:20+00:00",
   "vendor": "linux",
   "count": 21581,
   "items": [
@@ -1067497,7 +1067497,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 2
+        "reference_count": 3
       }
     },
     {
@@ -1399305,7 +1399305,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 3
+        "reference_count": 6
       }
     },
     {
@@ -1411219,7 +1411219,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 3
+        "reference_count": 6
       }
     },
     {
@@ -1451514,7 +1451514,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 6
+        "reference_count": 7
       }
     },
     {
@@ -1457479,8 +1457479,8 @@
       "active_threat": false,
       "probability_score": 0.00372,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": null,
@@ -1457890,7 +1457890,7 @@
         "cvss_v2_severity": null,
         "cwe_ids": null,
         "cpe_count": 0,
-        "reference_count": 4
+        "reference_count": 7
       }
     },
     {
@@ -1457971,7 +1457971,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": 7.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157699",
@@ -1458049,7 +1458058,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00364
+      "probability_score": 0.00364,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157700",
@@ -1458129,7 +1458147,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157701",
@@ -1458207,7 +1458234,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157702",
@@ -1458285,7 +1458321,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00364
+      "probability_score": 0.00364,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157703",
@@ -1458396,7 +1458441,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157704",
@@ -1458462,7 +1458516,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00349
+      "probability_score": 0.00349,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-157705",
@@ -1458540,7 +1458603,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157706",
@@ -1458624,7 +1458696,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157707",
@@ -1458690,7 +1458771,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00286
+      "probability_score": 0.00286,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-157708",
@@ -1458768,7 +1458858,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157709",
@@ -1458846,7 +1458945,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157710",
@@ -1458924,7 +1459032,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157711",
@@ -1459002,7 +1459119,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157712",
@@ -1459080,7 +1459206,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00364
+      "probability_score": 0.00364,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157713",
@@ -1459191,7 +1459326,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00364
+      "probability_score": 0.00364,
+      "nvd": {
+        "cvss_v3_score": 8.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157714",
@@ -1459269,7 +1459413,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": 7.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157715",
@@ -1459347,7 +1459500,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157716",
@@ -1459425,7 +1459587,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157717",
@@ -1459503,7 +1459674,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157718",
@@ -1459581,7 +1459761,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157719",
@@ -1459659,7 +1459848,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157720",
@@ -1459737,7 +1459935,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157721",
@@ -1459803,7 +1460010,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00286
+      "probability_score": 0.00286,
+      "nvd": {
+        "cvss_v3_score": 8.7,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-157722",
@@ -1459936,7 +1460152,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157723",
@@ -1460069,7 +1460294,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157724",
@@ -1460147,7 +1460381,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157725",
@@ -1460225,7 +1460468,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157726",
@@ -1460303,7 +1460555,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157727",
@@ -1460381,7 +1460642,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157728",
@@ -1460459,7 +1460729,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": 7.0,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157729",
@@ -1460537,7 +1460816,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157730",
@@ -1460615,7 +1460903,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157731",
@@ -1460693,7 +1460990,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157732",
@@ -1460743,7 +1461049,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00286
+      "probability_score": 0.00286,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-157733",
@@ -1460865,7 +1461180,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157734",
@@ -1460953,7 +1461277,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00286
+      "probability_score": 0.00286,
+      "nvd": {
+        "cvss_v3_score": 7.0,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-157735",
@@ -1461031,7 +1461364,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157736",
@@ -1461109,7 +1461451,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157737",
@@ -1461187,7 +1461538,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157738",
@@ -1461265,7 +1461625,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157739",
@@ -1461343,7 +1461712,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00325
+      "probability_score": 0.00325,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157740",
@@ -1461495,7 +1461873,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157741",
@@ -1461573,7 +1461960,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00174
+      "probability_score": 0.00174,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157742",
@@ -1461668,7 +1462064,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00174
+      "probability_score": 0.00174,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157743",
@@ -1461746,7 +1462151,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00174
+      "probability_score": 0.00174,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157744",
@@ -1461824,7 +1462238,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00174
+      "probability_score": 0.00174,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157745",
@@ -1461890,7 +1462313,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00163
+      "probability_score": 0.00163,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-157746",
@@ -1461968,7 +1462400,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00174
+      "probability_score": 0.00174,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157747",
@@ -1462046,7 +1462487,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00174
+      "probability_score": 0.00174,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157748",
@@ -1462124,7 +1462574,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00174
+      "probability_score": 0.00174,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157749",
@@ -1462252,7 +1462711,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00174
+      "probability_score": 0.00174,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157750",
@@ -1462330,7 +1462798,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00174
+      "probability_score": 0.00174,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157751",
@@ -1462396,7 +1462873,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00163
+      "probability_score": 0.00163,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-157752",
@@ -1462474,7 +1462960,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00174
+      "probability_score": 0.00174,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157753",
@@ -1462552,7 +1463047,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00174
+      "probability_score": 0.00174,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157754",
@@ -1462618,7 +1463122,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00163
+      "probability_score": 0.00163,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-157755",
@@ -1462684,7 +1463197,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00163
+      "probability_score": 0.00163,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-157756",
@@ -1462750,7 +1463272,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00163
+      "probability_score": 0.00163,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-157757",
@@ -1462816,7 +1463347,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00163
+      "probability_score": 0.00163,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-157758",
@@ -1462882,7 +1463422,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00163
+      "probability_score": 0.00163,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-157759",
@@ -1462948,7 +1463497,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00163
+      "probability_score": 0.00163,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-157760",
@@ -1463014,7 +1463572,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00175
+      "probability_score": 0.00175,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-157761",
@@ -1463080,7 +1463647,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00163
+      "probability_score": 0.00163,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-157762",
@@ -1463146,7 +1463722,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00163
+      "probability_score": 0.00163,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-157763",
@@ -1463212,7 +1463797,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00163
+      "probability_score": 0.00163,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-157764",
@@ -1463278,7 +1463872,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00163
+      "probability_score": 0.00163,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-157765",
@@ -1463344,7 +1463947,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00163
+      "probability_score": 0.00163,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-157766",
@@ -1463422,7 +1464034,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00174
+      "probability_score": 0.00174,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157767",
@@ -1463500,7 +1464121,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00174
+      "probability_score": 0.00174,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157768",
@@ -1463578,7 +1464208,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00174
+      "probability_score": 0.00174,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157769",
@@ -1463656,7 +1464295,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00174
+      "probability_score": 0.00174,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157770",
@@ -1463734,7 +1464382,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00174
+      "probability_score": 0.00174,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157771",
@@ -1463812,7 +1464469,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00174
+      "probability_score": 0.00174,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157772",
@@ -1463890,7 +1464556,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00174
+      "probability_score": 0.00174,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157773",
@@ -1463968,7 +1464643,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00174
+      "probability_score": 0.00174,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157774",
@@ -1464046,7 +1464730,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00174
+      "probability_score": 0.00174,
+      "nvd": {
+        "cvss_v3_score": 7.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157775",
@@ -1464124,7 +1464817,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157776",
@@ -1464202,7 +1464904,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": 7.0,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157777",
@@ -1464264,7 +1464975,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00286
+      "probability_score": 0.00286,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-157778",
@@ -1464330,7 +1465050,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00286
+      "probability_score": 0.00286,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-157779",
@@ -1464392,7 +1465121,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00286
+      "probability_score": 0.00286,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-157780",
@@ -1464470,7 +1465208,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157781",
@@ -1464550,7 +1465297,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157782",
@@ -1464628,7 +1465384,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157783",
@@ -1464706,7 +1465471,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157784",
@@ -1464784,7 +1465558,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157785",
@@ -1464862,7 +1465645,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157786",
@@ -1464942,7 +1465734,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157787",
@@ -1465022,7 +1465823,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157788",
@@ -1465100,7 +1465910,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157789",
@@ -1465178,7 +1465997,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157790",
@@ -1465256,7 +1466084,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157791",
@@ -1465334,7 +1466171,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157792",
@@ -1465412,7 +1466258,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": 7.4,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157793",
@@ -1465490,7 +1466345,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157794",
@@ -1465568,7 +1466432,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": 7.4,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157795",
@@ -1465690,7 +1466563,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157796",
@@ -1465812,7 +1466694,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157797",
@@ -1465890,7 +1466781,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00315
+      "probability_score": 0.00315,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157798",
@@ -1466014,7 +1466914,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 5
+      }
     },
     {
       "cve_id": "CVE-2026-157799",
@@ -1466092,7 +1467001,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157800",
@@ -1466206,7 +1467124,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-157801",
@@ -1466349,7 +1467276,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-157802",
@@ -1466487,7 +1467423,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00315
+      "probability_score": 0.00315,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-157803",
@@ -1466576,7 +1467521,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": 7.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157804",
@@ -1466654,7 +1467608,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157805",
@@ -1466732,7 +1467695,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157806",
@@ -1466810,7 +1467782,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157807",
@@ -1466888,7 +1467869,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157808",
@@ -1466966,7 +1467956,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157809",
@@ -1467044,7 +1468043,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157810",
@@ -1467122,7 +1468130,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157811",
@@ -1467200,7 +1468217,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157812",
@@ -1467278,7 +1468304,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157813",
@@ -1467356,7 +1468391,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157814",
@@ -1467510,7 +1468554,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-157815",
@@ -1467588,7 +1468641,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157816",
@@ -1467668,7 +1468730,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157817",
@@ -1467767,7 +1468838,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00286
+      "probability_score": 0.00286,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-157818",
@@ -1467845,7 +1468925,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157819",
@@ -1467923,7 +1469012,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157820",
@@ -1468001,7 +1469099,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00306
+      "probability_score": 0.00306,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157821",
@@ -1468089,7 +1469196,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274
+      "probability_score": 0.00274,
+      "nvd": {
+        "cvss_v3_score": 7.0,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-157822",
@@ -1468169,7 +1469285,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157823",
@@ -1468235,7 +1469360,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00291
+      "probability_score": 0.00291,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-157824",
@@ -1468312,7 +1469446,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274
+      "probability_score": 0.00274,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-157825",
@@ -1468426,7 +1469569,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-157826",
@@ -1468540,7 +1469692,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-157827",
@@ -1468654,7 +1469815,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-157828",
@@ -1468732,7 +1469902,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157829",
@@ -1468810,7 +1469989,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157830",
@@ -1468876,7 +1470064,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274
+      "probability_score": 0.00274,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-157831",
@@ -1468954,7 +1470151,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157832",
@@ -1469032,7 +1470238,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157833",
@@ -1469146,7 +1470361,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-157834",
@@ -1469224,7 +1470448,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": 7.0,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157835",
@@ -1469338,7 +1470571,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-157836",
@@ -1469452,7 +1470694,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-157837",
@@ -1469566,7 +1470817,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00455
+      "probability_score": 0.00455,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-157838",
@@ -1469680,7 +1470940,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-157839",
@@ -1469746,7 +1471015,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00262
+      "probability_score": 0.00262,
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-157840",
@@ -1469860,7 +1471138,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00883
+      "probability_score": 0.00883,
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 11
+      }
     },
     {
       "cve_id": "CVE-2026-157841",
@@ -1469974,7 +1471261,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-157842",
@@ -1470040,7 +1471336,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274
+      "probability_score": 0.00274,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-157843",
@@ -1470118,7 +1471423,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157844",
@@ -1470196,7 +1471510,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157845",
@@ -1470274,7 +1471597,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157846",
@@ -1470340,7 +1471672,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274
+      "probability_score": 0.00274,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-157847",
@@ -1470418,7 +1471759,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157848",
@@ -1470496,7 +1471846,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00349
+      "probability_score": 0.00349,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-157849",
@@ -1470574,7 +1471933,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161595",
@@ -1470652,7 +1472020,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00273
+      "probability_score": 0.00273,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161596",
@@ -1470730,7 +1472107,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00273
+      "probability_score": 0.00273,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161597",
@@ -1470808,7 +1472194,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00333
+      "probability_score": 0.00333,
+      "nvd": {
+        "cvss_v3_score": 8.4,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161598",
@@ -1470886,7 +1472281,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00333
+      "probability_score": 0.00333,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161599",
@@ -1470964,7 +1472368,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00333
+      "probability_score": 0.00333,
+      "nvd": {
+        "cvss_v3_score": 8.4,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161600",
@@ -1471063,7 +1472476,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00312
+      "probability_score": 0.00312,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-161601",
@@ -1471141,7 +1472563,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00333
+      "probability_score": 0.00333,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161602",
@@ -1471219,7 +1472650,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00333
+      "probability_score": 0.00333,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161603",
@@ -1471333,7 +1472773,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00333
+      "probability_score": 0.00333,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161604",
@@ -1471465,7 +1472914,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00333
+      "probability_score": 0.00333,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161605",
@@ -1471543,7 +1473001,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00333
+      "probability_score": 0.00333,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161606",
@@ -1471621,7 +1473088,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00333
+      "probability_score": 0.00333,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161607",
@@ -1471699,7 +1473175,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00333
+      "probability_score": 0.00333,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161608",
@@ -1471765,7 +1473250,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00312
+      "probability_score": 0.00312,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-161609",
@@ -1471831,7 +1473325,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00312
+      "probability_score": 0.00312,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-161610",
@@ -1471897,7 +1473400,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00312
+      "probability_score": 0.00312,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-161611",
@@ -1471975,7 +1473487,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00333
+      "probability_score": 0.00333,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161612",
@@ -1472119,7 +1473640,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00333
+      "probability_score": 0.00333,
+      "nvd": {
+        "cvss_v3_score": 8.4,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161613",
@@ -1472197,7 +1473727,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00333
+      "probability_score": 0.00333,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161614",
@@ -1472275,7 +1473814,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00333
+      "probability_score": 0.00333,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161615",
@@ -1472353,7 +1473901,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00333
+      "probability_score": 0.00333,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161616",
@@ -1472431,7 +1473988,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00333
+      "probability_score": 0.00333,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161617",
@@ -1472497,7 +1474063,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00312
+      "probability_score": 0.00312,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-161618",
@@ -1472575,7 +1474150,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00333
+      "probability_score": 0.00333,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161619",
@@ -1472653,7 +1474237,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00333
+      "probability_score": 0.00333,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161620",
@@ -1472767,7 +1474360,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161621",
@@ -1472893,7 +1474495,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 7
+      }
     },
     {
       "cve_id": "CVE-2026-161622",
@@ -1472955,7 +1474566,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274
+      "probability_score": 0.00274,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-161623",
@@ -1473021,7 +1474641,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274
+      "probability_score": 0.00274,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-161624",
@@ -1473087,7 +1474716,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274
+      "probability_score": 0.00274,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-161625",
@@ -1473201,7 +1474839,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161626",
@@ -1473267,7 +1474914,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274
+      "probability_score": 0.00274,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-161627",
@@ -1473405,7 +1475061,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00311
+      "probability_score": 0.00311,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 8
+      }
     },
     {
       "cve_id": "CVE-2026-161628",
@@ -1473518,7 +1475183,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00296
+      "probability_score": 0.00296,
+      "nvd": {
+        "cvss_v3_score": 7.4,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 4
+      }
     },
     {
       "cve_id": "CVE-2026-161629",
@@ -1473678,7 +1475352,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00335
+      "probability_score": 0.00335,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 8
+      }
     },
     {
       "cve_id": "CVE-2026-161630",
@@ -1473756,7 +1475439,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161631",
@@ -1473905,7 +1475597,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00311
+      "probability_score": 0.00311,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 8
+      }
     },
     {
       "cve_id": "CVE-2026-161632",
@@ -1473995,7 +1475696,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00296
+      "probability_score": 0.00296,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 4
+      }
     },
     {
       "cve_id": "CVE-2026-161633",
@@ -1474085,7 +1475795,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00296
+      "probability_score": 0.00296,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 4
+      }
     },
     {
       "cve_id": "CVE-2026-161634",
@@ -1474219,7 +1475938,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161635",
@@ -1474357,7 +1476085,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00311
+      "probability_score": 0.00311,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 8
+      }
     },
     {
       "cve_id": "CVE-2026-161636",
@@ -1474495,7 +1476232,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00311
+      "probability_score": 0.00311,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 8
+      }
     },
     {
       "cve_id": "CVE-2026-161637",
@@ -1474561,7 +1476307,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274
+      "probability_score": 0.00274,
+      "nvd": {
+        "cvss_v3_score": 8.4,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-161638",
@@ -1474645,7 +1476400,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161639",
@@ -1474711,7 +1476475,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274
+      "probability_score": 0.00274,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-161640",
@@ -1474837,7 +1476610,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161641",
@@ -1474970,7 +1476752,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161642",
@@ -1475036,7 +1476827,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274
+      "probability_score": 0.00274,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-161643",
@@ -1475207,7 +1477007,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161644",
@@ -1475321,7 +1477130,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161645",
@@ -1475435,7 +1477253,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161646",
@@ -1475513,7 +1477340,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161647",
@@ -1475579,7 +1477415,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274
+      "probability_score": 0.00274,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-161648",
@@ -1475669,7 +1477514,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00296
+      "probability_score": 0.00296,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 4
+      }
     },
     {
       "cve_id": "CVE-2026-161649",
@@ -1475771,7 +1477625,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00296
+      "probability_score": 0.00296,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 5
+      }
     },
     {
       "cve_id": "CVE-2026-161650",
@@ -1475885,7 +1477748,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00318
+      "probability_score": 0.00318,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161651",
@@ -1475999,7 +1477871,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00328
+      "probability_score": 0.00328,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161652",
@@ -1476101,7 +1477982,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00296
+      "probability_score": 0.00296,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 5
+      }
     },
     {
       "cve_id": "CVE-2026-161653",
@@ -1476179,7 +1478069,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00349
+      "probability_score": 0.00349,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161654",
@@ -1476293,7 +1478192,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161655",
@@ -1476407,7 +1478315,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161656",
@@ -1476521,7 +1478438,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": 8.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161657",
@@ -1476635,7 +1478561,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161658",
@@ -1476749,7 +1478684,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161659",
@@ -1476839,7 +1478783,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00296
+      "probability_score": 0.00296,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 4
+      }
     },
     {
       "cve_id": "CVE-2026-161660",
@@ -1476958,7 +1478911,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00296
+      "probability_score": 0.00296,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 5
+      }
     },
     {
       "cve_id": "CVE-2026-161661",
@@ -1477072,7 +1479034,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161662",
@@ -1477138,7 +1479109,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274
+      "probability_score": 0.00274,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-161663",
@@ -1477252,7 +1479232,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161664",
@@ -1477330,7 +1479319,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161665",
@@ -1477408,7 +1479406,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161666",
@@ -1477488,7 +1479495,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161667",
@@ -1477661,7 +1479677,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00296
+      "probability_score": 0.00296,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 4
+      }
     },
     {
       "cve_id": "CVE-2026-161668",
@@ -1477816,7 +1479841,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161669",
@@ -1477930,7 +1479964,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161670",
@@ -1478044,7 +1480087,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161671",
@@ -1478122,7 +1480174,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161672",
@@ -1478188,7 +1480249,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274
+      "probability_score": 0.00274,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-161673",
@@ -1478254,7 +1480324,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274
+      "probability_score": 0.00274,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-161674",
@@ -1478320,7 +1480399,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274
+      "probability_score": 0.00274,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-161675",
@@ -1478397,7 +1480485,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274
+      "probability_score": 0.00274,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-161676",
@@ -1478463,7 +1480560,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274
+      "probability_score": 0.00274,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-161677",
@@ -1478552,7 +1480658,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161678",
@@ -1478642,7 +1480757,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00296
+      "probability_score": 0.00296,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 4
+      }
     },
     {
       "cve_id": "CVE-2026-161679",
@@ -1478756,7 +1480880,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161680",
@@ -1478870,7 +1481003,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": 7.7,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161681",
@@ -1478984,7 +1481126,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00363
+      "probability_score": 0.00363,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161682",
@@ -1479074,7 +1481225,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00296
+      "probability_score": 0.00296,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 4
+      }
     },
     {
       "cve_id": "CVE-2026-161683",
@@ -1479188,7 +1481348,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161684",
@@ -1479290,7 +1481459,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00296
+      "probability_score": 0.00296,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 5
+      }
     },
     {
       "cve_id": "CVE-2026-161685",
@@ -1479404,7 +1481582,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161686",
@@ -1479518,7 +1481705,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161687",
@@ -1479598,7 +1481794,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161688",
@@ -1479688,7 +1481893,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00296
+      "probability_score": 0.00296,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 4
+      }
     },
     {
       "cve_id": "CVE-2026-161689",
@@ -1479813,7 +1482027,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161690",
@@ -1479927,7 +1482150,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161691",
@@ -1480017,7 +1482249,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00296
+      "probability_score": 0.00296,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 4
+      }
     },
     {
       "cve_id": "CVE-2026-161692",
@@ -1480095,7 +1482336,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161693",
@@ -1480209,7 +1482459,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161694",
@@ -1480323,7 +1482582,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161695",
@@ -1480437,7 +1482705,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161696",
@@ -1480597,7 +1482874,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161697",
@@ -1480711,7 +1482997,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161698",
@@ -1480853,7 +1483148,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00296
+      "probability_score": 0.00296,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 5
+      }
     },
     {
       "cve_id": "CVE-2026-161699",
@@ -1481024,7 +1483328,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161700",
@@ -1481090,7 +1483403,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274
+      "probability_score": 0.00274,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-161701",
@@ -1481237,7 +1483559,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161702",
@@ -1481339,7 +1483670,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00296
+      "probability_score": 0.00296,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 4
+      }
     },
     {
       "cve_id": "CVE-2026-161703",
@@ -1481405,7 +1483745,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274
+      "probability_score": 0.00274,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-161704",
@@ -1481519,7 +1483868,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161705",
@@ -1481621,7 +1483979,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00296
+      "probability_score": 0.00296,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 5
+      }
     },
     {
       "cve_id": "CVE-2026-161706",
@@ -1481723,7 +1484090,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00296
+      "probability_score": 0.00296,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 5
+      }
     },
     {
       "cve_id": "CVE-2026-161707",
@@ -1481789,7 +1484165,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274
+      "probability_score": 0.00274,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-161708",
@@ -1481903,7 +1484288,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161709",
@@ -1482063,7 +1484457,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161710",
@@ -1482177,7 +1484580,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161711",
@@ -1482243,7 +1484655,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274
+      "probability_score": 0.00274,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-161712",
@@ -1482386,7 +1484807,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161713",
@@ -1482492,7 +1484922,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161714",
@@ -1482558,7 +1484997,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274
+      "probability_score": 0.00274,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-161715",
@@ -1482672,7 +1485120,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": 7.0,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161716",
@@ -1482786,7 +1485243,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161717",
@@ -1482864,7 +1485330,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00293
+      "probability_score": 0.00293,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161718",
@@ -1482978,7 +1485453,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161719",
@@ -1483044,7 +1485528,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274
+      "probability_score": 0.00274,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-161720",
@@ -1483158,7 +1485651,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00318
+      "probability_score": 0.00318,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161721",
@@ -1483260,7 +1485762,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00296
+      "probability_score": 0.00296,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 5
+      }
     },
     {
       "cve_id": "CVE-2026-161722",
@@ -1483374,7 +1485885,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161723",
@@ -1483488,7 +1486008,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161724",
@@ -1483602,7 +1486131,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161725",
@@ -1483692,7 +1486230,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00296
+      "probability_score": 0.00296,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 4
+      }
     },
     {
       "cve_id": "CVE-2026-161726",
@@ -1483806,7 +1486353,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161727",
@@ -1483920,7 +1486476,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161728",
@@ -1484034,7 +1486599,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00304
+      "probability_score": 0.00304,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161729",
@@ -1484084,7 +1486658,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00274
+      "probability_score": 0.00274,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-161730",
@@ -1484198,7 +1486781,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00283
+      "probability_score": 0.00283,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161731",
@@ -1484312,7 +1486904,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00283
+      "probability_score": 0.00283,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161732",
@@ -1484378,7 +1486979,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00255
+      "probability_score": 0.00255,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-161733",
@@ -1484455,7 +1487065,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00255
+      "probability_score": 0.00255,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-161734",
@@ -1484569,7 +1487188,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00283
+      "probability_score": 0.00283,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161735",
@@ -1484635,7 +1487263,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00255
+      "probability_score": 0.00255,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-161736",
@@ -1484749,7 +1487386,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00283
+      "probability_score": 0.00283,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161737",
@@ -1484815,7 +1487461,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00255
+      "probability_score": 0.00255,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-161738",
@@ -1484929,7 +1487584,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00283
+      "probability_score": 0.00283,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161739",
@@ -1485043,7 +1487707,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00283
+      "probability_score": 0.00283,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161740",
@@ -1485234,7 +1487907,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00283
+      "probability_score": 0.00283,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161741",
@@ -1485348,7 +1488030,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00283
+      "probability_score": 0.00283,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161742",
@@ -1485462,7 +1488153,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00283
+      "probability_score": 0.00283,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161743",
@@ -1485542,7 +1488242,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00273
+      "probability_score": 0.00273,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161744",
@@ -1485692,7 +1488401,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00273
+      "probability_score": 0.00273,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161745",
@@ -1485826,7 +1488544,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00297
+      "probability_score": 0.00297,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 4
+      }
     },
     {
       "cve_id": "CVE-2026-161746",
@@ -1485892,7 +1488619,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00255
+      "probability_score": 0.00255,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-161747",
@@ -1486006,7 +1488742,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00283
+      "probability_score": 0.00283,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161748",
@@ -1486120,7 +1488865,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00283
+      "probability_score": 0.00283,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 6
+      }
     },
     {
       "cve_id": "CVE-2026-161749",
@@ -1486198,7 +1488952,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": 0.00273
+      "probability_score": 0.00273,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-161750",
@@ -1486264,7 +1489027,16 @@
         "vendor:linux"
       ],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": null,
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-17523",
