@@ -1,31 +1,23 @@
 {
-  "generated_at": "2026-12-31T23:33:09+00:00",
-  "total_count": 24129,
-  "vendor_count": 6,
+  "generated_at": "2027-01-01T06:41:17+00:00",
+  "total_count": 21838,
+  "vendor_count": 4,
   "vendors": {
     "_other": {
       "file": "vendors/_other.json",
-      "count": 1716
-    },
-    "apple": {
-      "file": "vendors/apple.json",
-      "count": 56
-    },
-    "google": {
-      "file": "vendors/google.json",
-      "count": 52
+      "count": 1739
     },
     "linux": {
       "file": "vendors/linux.json",
-      "count": 21581
+      "count": 19398
     },
     "microsoft": {
       "file": "vendors/microsoft.json",
-      "count": 147
+      "count": 123
     },
     "red_hat": {
       "file": "vendors/red_hat.json",
-      "count": 577
+      "count": 578
     }
   }
 }
